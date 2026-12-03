@@ -1,807 +1,2318 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<bpmn:definitions xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" xmlns:cp="http://www.helict.de/bpmn4cp" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="sample-diagram" targetNamespace="http://bpmn.io/schema/bpmn" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd" xml:lang="de">
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" id="sample-diagram" targetNamespace="http://bpmn.io/schema/bpmn" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd" xml:lang="de">
   <bpmn:collaboration id="Collaboration_1cxznoy">
-    <bpmn:participant id="Participant_07gxczs" name="Behandlung" processRef="Process_1">
+    <bpmn:participant id="Participant_07gxczs" name="Klinik/Zentrum" processRef="Process_1">
       <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">Treatment - Lung Cancer</i18n:translation>
-        <i18n:translation xml:lang="de">Behandlung</i18n:translation>
+        <i18n:translation lang="en">Treatment - Lung Cancer</i18n:translation>
+        <i18n:translation lang="de">Klinik/Zentrum</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:participant>
-    <bpmn:textAnnotation id="TextAnnotation_02gcplv">
+    <bpmn:participant id="Participant_Patient" name="Patient:in" processRef="Process_Patient">
       <bpmn:extensionElements>
-        <i18n:translation target="@text" xml:lang="en">inclusive gateway activates one or more
-          branches, i.e. combined therapy</i18n:translation>
-        <i18n:translation target="@text" xml:lang="de">Inklusives Gateway aktiviert einen oder
-          mehrere Pfade, d. h. eine Kombinationstherapie</i18n:translation>
+        <i18n:translation lang="en">patient</i18n:translation>
+        <i18n:translation lang="de">Patient:in</i18n:translation>
       </bpmn:extensionElements>
-      <bpmn:text>Inklusives Gateway aktiviert einen oder
-          mehrere Pfade, d. h. eine Kombinationstherapie</bpmn:text>
-    </bpmn:textAnnotation>
-    <bpmn:textAnnotation id="TextAnnotation_1asddeq">
+    </bpmn:participant>
+    <bpmn:participant id="Participant_Hausarzt" name="Hausarzt:-ärztin" processRef="Process_Hausarzt">
       <bpmn:extensionElements>
-        <i18n:translation target="@text" xml:lang="en">e.g., in case of malignant pleural effusion,
-          hemoptysis, superior vena cava syndrome, tracheobronchial tumour obstruction; specific
-          treatment of metastases</i18n:translation>
-        <i18n:translation target="@text" xml:lang="de">z. B. bei malignem Pleuraerguss, Hämoptyse,
-          Vena-cava-superior-Syndrom, tracheobronchialer Tumorobstruktion; spezifische Behandlung
-          von Metastasen</i18n:translation>
+        <i18n:translation lang="en">general practitioner</i18n:translation>
+        <i18n:translation lang="de">Hausarzt:-ärztin</i18n:translation>
       </bpmn:extensionElements>
-      <bpmn:text>z. B. bei malignem Pleuraerguss, Hämoptyse,
-          Vena-cava-superior-Syndrom, tracheobronchialer Tumorobstruktion; spezifische Behandlung
-          von Metastasen</bpmn:text>
-    </bpmn:textAnnotation>
-    <bpmn:association id="Association_0348d32" sourceRef="Activity_1mvnvbc" targetRef="TextAnnotation_1asddeq" />
-    <bpmn:textAnnotation id="TextAnnotation_1ltbheu">
+    </bpmn:participant>
+    <bpmn:messageFlow id="MessageFlow_Beschwerden_HA" name="Beschwerden" sourceRef="Activity_Pat_Beschwerden" targetRef="Activity_HA_Mitbetreuung">
       <bpmn:extensionElements>
-        <i18n:translation target="@text" xml:lang="en">i.e., all
-          active incoming branches of the treatment plan must be
-          completed before merging</i18n:translation>
-        <i18n:translation target="@text" xml:lang="de">d. h. alle
-          aktiven eingehenden Pfade des Behandlungsplans müssen
-          vor dem Zusammenführen abgeschlossen sein</i18n:translation>
+        <i18n:translation lang="en">symptoms</i18n:translation>
+        <i18n:translation lang="de">Beschwerden</i18n:translation>
       </bpmn:extensionElements>
-      <bpmn:text>d. h. alle
-          aktiven eingehenden Pfade des Behandlungsplans müssen
-          vor dem Zusammenführen abgeschlossen sein</bpmn:text>
+    </bpmn:messageFlow>
+    <bpmn:messageFlow id="Flow_18zv2tw" sourceRef="Activity_1vyn60u" targetRef="Activity_HA_AAPV" />
+    <bpmn:messageFlow id="Flow_0uvj0bl" sourceRef="Activity_Pat_Einwilligung" targetRef="Activity_Studie" />
+    <bpmn:messageFlow id="Flow_1lkvypt" sourceRef="Activity_Studie" targetRef="Activity_Pat_Einwilligung" />
+    <bpmn:messageFlow id="Flow_0vgsjp2" sourceRef="Activity_Pat_Beschwerden" targetRef="Activity_Monitoring" />
+    <bpmn:messageFlow id="Flow_1nt8wvv" sourceRef="Activity_Pat_Beschwerden" targetRef="Activity_Funkt" />
+    <bpmn:messageFlow id="Flow_07ngi5e" sourceRef="Activity_Pat_Beschwerden" targetRef="Activity_Radiol" />
+    <bpmn:textAnnotation id="TextAnnotation_Ref_Resektion">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: rec. 8.8, 8.9, 8.13, 8.14, 8.15, 8.16, 8.17, 8.23 (EK), 8.24 (EK), 8.46 (A), 8.47 (A), 8.48 (A), 8.49 (A), 8.54 (B), 8.58 (EK)</i18n:translation>
+        <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 8.8, 8.9, 8.13, 8.14, 8.15, 8.16, 8.17, 8.23 (EK), 8.24 (EK), 8.46 (A), 8.47 (A), 8.48 (A), 8.49 (A), 8.54 (B), 8.58 (EK)</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>S3-Leitlinie v5.1: Empf. 8.8, 8.9, 8.13, 8.14, 8.15, 8.16, 8.17, 8.23 (EK), 8.24 (EK), 8.46 (A), 8.47 (A), 8.48 (A), 8.49 (A), 8.54 (B), 8.58 (EK)</bpmn:text>
     </bpmn:textAnnotation>
-    <bpmn:association id="Association_0m4nli6" sourceRef="Gateway_18pkxio" targetRef="TextAnnotation_02gcplv" />
-    <bpmn:association id="Association_1sv6uxf" sourceRef="Gateway_19kiq8e" targetRef="TextAnnotation_1ltbheu" />
+    <bpmn:textAnnotation id="TextAnnotation_Ref_pTNM">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: rec. 8.16 (A), 8.38 (A)</i18n:translation>
+        <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 8.16 (A), 8.38 (A)</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>S3-Leitlinie v5.1: Empf. 8.16 (A), 8.38 (A)</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Ref_RT">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: rec. 5.68 (A), 8.8 (A/0), 8.10 (A), 8.11, 8.23 (EK), 8.24 (EK), 8.51 (B), 8.56 (A), 8.62 (B), 8.72 (A), 8.73 (EK), 8.74 (B)</i18n:translation>
+        <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 5.68 (A), 8.8 (A/0), 8.10 (A), 8.11, 8.23 (EK), 8.24 (EK), 8.51 (B), 8.56 (A), 8.62 (B), 8.72 (A), 8.73 (EK), 8.74 (B)</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>S3-Leitlinie v5.1: Empf. 5.68 (A), 8.8 (A/0), 8.10 (A), 8.11, 8.23 (EK), 8.24 (EK), 8.51 (B), 8.56 (A), 8.62 (B), 8.72 (A), 8.73 (EK), 8.74 (B)</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Ref_Chemo">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: rec. 8.42 (A), 8.46 (A), 8.47 (A), 8.48 (A), 8.49 (A), 8.54 (B), 8.56 (A), 8.57 (B), 8.58 (EK), 8.75 (0), 8.82 (A), 8.85 (A), 8.91 (EK), 8.98 (A), 8.104 (A), 8.106 (B), 8.107 (B), 8.109 (EK), 8.117 (B), 8.121 (0), 8.122 (EK), 8.134 (B/0), 8.137 (EK), 8.141 (B), 8.148 (A), 8.149 (EK), 8.150 (B)</i18n:translation>
+        <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 8.42 (A), 8.46 (A), 8.47 (A), 8.48 (A), 8.49 (A), 8.54 (B), 8.56 (A), 8.57 (B), 8.58 (EK), 8.75 (0), 8.82 (A), 8.85 (A), 8.91 (EK), 8.98 (A), 8.104 (A), 8.106 (B), 8.107 (B), 8.109 (EK), 8.117 (B), 8.121 (0), 8.122 (EK), 8.134 (B/0), 8.137 (EK), 8.141 (B), 8.148 (A), 8.149 (EK), 8.150 (B)</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>S3-Leitlinie v5.1: Empf. 8.42 (A), 8.46 (A), 8.47 (A), 8.48 (A), 8.49 (A), 8.54 (B), 8.56 (A), 8.57 (B), 8.58 (EK), 8.75 (0), 8.82 (A), 8.85 (A), 8.91 (EK), 8.98 (A), 8.104 (A), 8.106 (B), 8.107 (B), 8.109 (EK), 8.117 (B), 8.121 (0), 8.122 (EK), 8.134 (B/0), 8.137 (EK), 8.141 (B), 8.148 (A), 8.149 (EK), 8.150 (B)</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Ref_Immun">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: rec. 8.49 (A), 8.54 (B), 8.58 (EK), 8.61 (0), 8.75 (0), 8.82 (A), 8.83 (A), 8.85 (A), 8.98 (A), 8.99 (A), 8.108 (EK), 8.121 (0), 8.134 (B/0), 8.141 (B), 8.148 (A), 8.149 (EK), 8.150 (B)</i18n:translation>
+        <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 8.49 (A), 8.54 (B), 8.58 (EK), 8.61 (0), 8.75 (0), 8.82 (A), 8.83 (A), 8.85 (A), 8.98 (A), 8.99 (A), 8.108 (EK), 8.121 (0), 8.134 (B/0), 8.141 (B), 8.148 (A), 8.149 (EK), 8.150 (B)</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>S3-Leitlinie v5.1: Empf. 8.49 (A), 8.54 (B), 8.58 (EK), 8.61 (0), 8.75 (0), 8.82 (A), 8.83 (A), 8.85 (A), 8.98 (A), 8.99 (A), 8.108 (EK), 8.121 (0), 8.134 (B/0), 8.141 (B), 8.148 (A), 8.149 (EK), 8.150 (B)</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Ref_Target">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: rec. 8.46 (A), 8.47 (A), 8.48 (A), 8.61 (0), 8.106 (B), 8.107 (B), 8.111 (A), 8.112 (A/B), 8.113 (EK), 8.114 (EK), 8.115 (B), 8.116 (A), 8.117 (B), 8.123 (A), 8.125 (A), 8.126 (A), 8.135 (A), 8.137 (EK), 8.141 (A/B), 8.144 (A), 8.146 (A), 8.148 (A), 8.149 (EK), 8.150 (B)</i18n:translation>
+        <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 8.46 (A), 8.47 (A), 8.48 (A), 8.61 (0), 8.106 (B), 8.107 (B), 8.111 (A), 8.112 (A/B), 8.113 (EK), 8.114 (EK), 8.115 (B), 8.116 (A), 8.117 (B), 8.123 (A), 8.125 (A), 8.126 (A), 8.135 (A), 8.137 (EK), 8.141 (A/B), 8.144 (A), 8.146 (A), 8.148 (A), 8.149 (EK), 8.150 (B)</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>S3-Leitlinie v5.1: Empf. 8.46 (A), 8.47 (A), 8.48 (A), 8.61 (0), 8.106 (B), 8.107 (B), 8.111 (A), 8.112 (A/B), 8.113 (EK), 8.114 (EK), 8.115 (B), 8.116 (A), 8.117 (B), 8.123 (A), 8.125 (A), 8.126 (A), 8.135 (A), 8.137 (EK), 8.141 (A/B), 8.144 (A), 8.146 (A), 8.148 (A), 8.149 (EK), 8.150 (B)</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Ref_Radiol">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: rec. 8.31 (EK), 8.84 (EK), 8.100 (EK), 8.120 (EK), 8.132 (EK), 8.139 (EK), 8.143 (EK), 8.145 (EK), 8.147 (EK)</i18n:translation>
+        <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 8.31 (EK), 8.84 (EK), 8.100 (EK), 8.120 (EK), 8.132 (EK), 8.139 (EK), 8.143 (EK), 8.145 (EK), 8.147 (EK)</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>S3-Leitlinie v5.1: Empf. 8.31 (EK), 8.84 (EK), 8.100 (EK), 8.120 (EK), 8.132 (EK), 8.139 (EK), 8.143 (EK), 8.145 (EK), 8.147 (EK)</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Ref_Funkt">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: rec. 8.31 (EK)</i18n:translation>
+        <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 8.31 (EK)</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>S3-Leitlinie v5.1: Empf. 8.31 (EK)</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Ref_Monitoring">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: rec. 8.87 (EK), 8.102 (EK)</i18n:translation>
+        <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 8.87 (EK), 8.102 (EK)</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>S3-Leitlinie v5.1: Empf. 8.87 (EK), 8.102 (EK)</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Ref_Resistenz">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: rec. 8.124 (EK), 8.127 (EK), 8.136 (EK); table 36</i18n:translation>
+        <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 8.124 (EK), 8.127 (EK), 8.136 (EK); Tabelle 36</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>S3-Leitlinie v5.1: Empf. 8.124 (EK), 8.127 (EK), 8.136 (EK); Tabelle 36</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Ref_Studie">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: rec. 8.119 (EK), 8.128 (EK), 8.131 (EK), 8.133 (EK), 8.151 (EK)</i18n:translation>
+        <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 8.119 (EK), 8.128 (EK), 8.131 (EK), 8.133 (EK), 8.151 (EK)</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>S3-Leitlinie v5.1: Empf. 8.119 (EK), 8.128 (EK), 8.131 (EK), 8.133 (EK), 8.151 (EK)</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Ref_Sonstige">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: rec. 8.78 (EK), 8.156 (B), 8.160 (EK)</i18n:translation>
+        <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 8.78 (EK), 8.156 (B), 8.160 (EK)</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>S3-Leitlinie v5.1: Empf. 8.78 (EK), 8.156 (B), 8.160 (EK)</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Ref_TB">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: rec. 8.18 (B), 8.24 (EK), 8.41 (A), 8.62 (B), 8.119 (EK), 8.128 (EK), 8.131 (EK), 8.133 (EK), 8.137 (EK), 8.138 (EK), 8.141 (B), 8.157 (A), 8.160 (EK)</i18n:translation>
+        <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 8.18 (B), 8.24 (EK), 8.41 (A), 8.62 (B), 8.119 (EK), 8.128 (EK), 8.131 (EK), 8.133 (EK), 8.137 (EK), 8.138 (EK), 8.141 (B), 8.157 (A), 8.160 (EK)</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>S3-Leitlinie v5.1: Empf. 8.18 (B), 8.24 (EK), 8.41 (A), 8.62 (B), 8.119 (EK), 8.128 (EK), 8.131 (EK), 8.133 (EK), 8.137 (EK), 8.138 (EK), 8.141 (B), 8.157 (A), 8.160 (EK)</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Ref_PG">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: rec. 8.42 (A), 8.46 (A), 8.47 (A), 8.48 (A), 8.49 (A), 8.50 (A), 8.58 (EK)</i18n:translation>
+        <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 8.42 (A), 8.46 (A), 8.47 (A), 8.48 (A), 8.49 (A), 8.50 (A), 8.58 (EK)</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>S3-Leitlinie v5.1: Empf. 8.42 (A), 8.46 (A), 8.47 (A), 8.48 (A), 8.49 (A), 8.50 (A), 8.58 (EK)</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Info_Radiol">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">radiology: e.g., CT with intravenous contrast after neoadjuvant therapy; follow-up after 2, at the latest 3 cycles; imaging incl. CNS MRI every 6–8 months during targeted therapy</i18n:translation>
+        <i18n:translation target="@text" lang="de">Radiologie: z. B. CT mit intravenösem Kontrastmittel nach neoadjuvanter Therapie; Verlaufskontrolle nach 2, spätestens 3 Zyklen; Bildgebung inkl. ZNS-MRT alle 6–8 Monate unter zielgerichteter Therapie</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>Radiologie: z. B. CT mit intravenösem Kontrastmittel nach neoadjuvanter Therapie; Verlaufskontrolle nach 2, spätestens 3 Zyklen; Bildgebung inkl. ZNS-MRT alle 6–8 Monate unter zielgerichteter Therapie</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Info_Funkt">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">pneumology: e.g., lung function before planned resection after neoadjuvant or induction therapy</i18n:translation>
+        <i18n:translation target="@text" lang="de">Pneumologie: z. B. Lungenfunktion vor geplanter Resektion nach neoadjuvanter bzw. Induktionstherapie</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>Pneumologie: z. B. Lungenfunktion vor geplanter Resektion nach neoadjuvanter bzw. Induktionstherapie</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Info_Resistenz">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">(molecular) pathology: biopsy or liquid biopsy to determine the resistance mechanism in acquired resistance</i18n:translation>
+        <i18n:translation target="@text" lang="de">(Molekular-)Pathologie: Biopsie bzw. Liquid Biopsy zur Bestimmung des Resistenzmechanismus bei erworbener Resistenz</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>(Molekular-)Pathologie: Biopsie bzw. Liquid Biopsy zur Bestimmung des Resistenzmechanismus bei erworbener Resistenz</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Info_Studie">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">alone or in addition to other therapy types, possible in any treatment phase/line</i18n:translation>
+        <i18n:translation target="@text" lang="de">allein oder ergänzend zu anderen Therapiearten, in jeder Therapiephase/-linie möglich</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>allein oder ergänzend zu anderen Therapiearten, in jeder Therapiephase/-linie möglich</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Info_Sonstige">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">incl. local measures and local ablative therapy, e.g., in oligometastatic disease</i18n:translation>
+        <i18n:translation target="@text" lang="de">inkl. lokale Maßnahmen und lokal ablative Therapie, z. B. bei Oligometastasierung</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>inkl. lokale Maßnahmen und lokal ablative Therapie, z. B. bei Oligometastasierung</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:textAnnotation id="TextAnnotation_Info_TB">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">evaluation of results and adjustment of the treatment plan, incl. re-resection, postoperative concept, resectability after induction and procedure on progression; check of trial eligibility; if applicable as molecular tumour board</i18n:translation>
+        <i18n:translation target="@text" lang="de">Bewertung der Ergebnisse und Anpassung des Behandlungsplans</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>Bewertung der Ergebnisse und Anpassung des Behandlungsplans</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:association id="Association_Ref_Resektion" sourceRef="Activity_1tnk1np" targetRef="TextAnnotation_Ref_Resektion" />
+    <bpmn:association id="Association_Ref_pTNM" sourceRef="Activity_pTNM" targetRef="TextAnnotation_Ref_pTNM" />
+    <bpmn:association id="Association_Ref_RT" sourceRef="Activity_0vb4x4m" targetRef="TextAnnotation_Ref_RT" />
+    <bpmn:association id="Association_Ref_Chemo" sourceRef="Activity_Chemo" targetRef="TextAnnotation_Ref_Chemo" />
+    <bpmn:association id="Association_Ref_Immun" sourceRef="Activity_Immun" targetRef="TextAnnotation_Ref_Immun" />
+    <bpmn:association id="Association_Ref_Target" sourceRef="Activity_Target" targetRef="TextAnnotation_Ref_Target" />
+    <bpmn:association id="Association_Ref_Radiol" sourceRef="Activity_Radiol" targetRef="TextAnnotation_Ref_Radiol" />
+    <bpmn:association id="Association_Ref_Funkt" sourceRef="Activity_Funkt" targetRef="TextAnnotation_Ref_Funkt" />
+    <bpmn:association id="Association_Ref_Monitoring" sourceRef="Activity_Monitoring" targetRef="TextAnnotation_Ref_Monitoring" />
+    <bpmn:association id="Association_Ref_Resistenz" sourceRef="Activity_Resistenz" targetRef="TextAnnotation_Ref_Resistenz" />
+    <bpmn:association id="Association_Ref_Studie" sourceRef="Activity_Studie" targetRef="TextAnnotation_Ref_Studie" />
+    <bpmn:association id="Association_Ref_Sonstige" sourceRef="Activity_1mvnvbc" targetRef="TextAnnotation_Ref_Sonstige" />
+    <bpmn:association id="Association_Ref_TB" sourceRef="Activity_Tumorboard" targetRef="TextAnnotation_Ref_TB" />
+    <bpmn:association id="Association_Ref_PG" sourceRef="Activity_PatGespr" targetRef="TextAnnotation_Ref_PG" />
+    <bpmn:association id="Association_Info_Radiol" sourceRef="Activity_Radiol" targetRef="TextAnnotation_Info_Radiol" />
+    <bpmn:association id="Association_Info_Funkt" sourceRef="Activity_Funkt" targetRef="TextAnnotation_Info_Funkt" />
+    <bpmn:association id="Association_Info_Resistenz" sourceRef="Activity_Resistenz" targetRef="TextAnnotation_Info_Resistenz" />
+    <bpmn:association id="Association_Info_Studie" sourceRef="Activity_Studie" targetRef="TextAnnotation_Info_Studie" />
+    <bpmn:association id="Association_Info_Sonstige" sourceRef="Activity_1mvnvbc" targetRef="TextAnnotation_Info_Sonstige" />
+    <bpmn:association id="Association_Info_TB" sourceRef="Activity_Tumorboard" targetRef="TextAnnotation_Info_TB" />
+    <bpmn:textAnnotation id="TextAnnotation_0nphrwg">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="de">ggf. an dieser Stelle löschen, da ggf. eigener Subprozess</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>ggf. an dieser Stelle löschen, da ggf. eigener Subprozess</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:association id="Association_0ay42wd" associationDirection="None" sourceRef="Activity_Studie" targetRef="TextAnnotation_0nphrwg" />
+    <bpmn:textAnnotation id="TextAnnotation_1f4gt45">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="de">ggf. an dieser Stelle löschen, da ggf. eigener Subprozess</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>ggf. an dieser Stelle löschen, da ggf. eigener Subprozess</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:association id="Association_01ewg8v" associationDirection="None" sourceRef="TextAnnotation_1f4gt45" targetRef="Activity_Pat_Einwilligung" />
+    <bpmn:textAnnotation id="TextAnnotation_10nl3mc">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="de">Wording korrekt?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>Wording korrekt?</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:association id="Association_1avnr2o" associationDirection="None" sourceRef="TextAnnotation_10nl3mc" targetRef="Activity_HA_AAPV" />
+    <bpmn:textAnnotation id="TextAnnotation_0dz02g8">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="en">pneumology: e.g., lung function before planned resection after neoadjuvant or induction therapy</i18n:translation>
+        <i18n:translation target="@text" lang="de">molekulares Tumorboard auch nochmal möglich?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:text>molekulares Tumorboard auch nochmal möglich?</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:association id="Association_1omlvaj" associationDirection="None" sourceRef="TextAnnotation_0dz02g8" targetRef="Activity_Tumorboard" />
   </bpmn:collaboration>
   <bpmn:process id="Process_1" isExecutable="false">
-    <cp:qualityIndicator id="QualityIndicator_0h9k0bp" name="#5&#10;          pathologische Diagnose – Tumorsubtyp" dataObjectRef="DataObject_0df1jaj">
+    <bpmn:task id="Activity_1tnk1np" name="Resektion durchführen">
       <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#5
-          pathological diagnosis – tumour subtype</i18n:translation>
-        <i18n:translation xml:lang="de">#5
-          pathologische Diagnose – Tumorsubtyp</i18n:translation>
+        <i18n:translation lang="en">perform resection</i18n:translation>
+        <i18n:translation lang="de">Resektion durchführen</i18n:translation>
       </bpmn:extensionElements>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_0df1jaj" />
-    <cp:qualityIndicator id="QualityIndicator_0jkrb8a" name="#4&#10;          pathologische Diagnose" dataObjectRef="DataObject_1pi5kx9">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#4
-          pathological diagnosis</i18n:translation>
-        <i18n:translation xml:lang="de">#4
-          pathologische Diagnose</i18n:translation>
-      </bpmn:extensionElements>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_1pi5kx9" />
-    <cp:qualityIndicator id="QualityIndicator_135vkyo" name="#20 Erhaltungstherapie nach definitiver&#10;          Radiochemotherapie" dataObjectRef="DataObject_0tskn8y">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#20 maintenance therapy after definitive
-          radiochemo-therapy</i18n:translation>
-        <i18n:translation xml:lang="de">#20 Erhaltungstherapie nach definitiver
-          Radiochemotherapie</i18n:translation>
-      </bpmn:extensionElements>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_0tskn8y" />
-    <cp:qualityIndicator id="QualityIndicator_01e3xuf" name="#16 interventionelle Bronchoskopie" dataObjectRef="DataObject_1ewy8q0">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#16 interventional bronchoscopy</i18n:translation>
-        <i18n:translation xml:lang="de">#16 interventionelle Bronchoskopie</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="text" text="Interventionelle Bronchoskopie (thermische Verfahren und Stenting) für jeden Leistungserbringer">
-        <bpmn:extensionElements>
-          <i18n:translation target="@text" xml:lang="en">Interventional bronchoscopy (thermal
-            procedures and stenting) for each service provider</i18n:translation>
-          <i18n:translation target="@text" xml:lang="de">Interventionelle Bronchoskopie (thermische
-            Verfahren und Stenting) für jeden Leistungserbringer</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_1ewy8q0" />
-    <cp:qualityIndicator id="QualityIndicator_1513laz" name="#17&#10;          Chemo-Immuntherapie bei SCLC" dataObjectRef="DataObject_0cddcd5">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#17
-          chemo-immunotherapy in SCLC</i18n:translation>
-        <i18n:translation xml:lang="de">#17
-          Chemo-Immuntherapie bei SCLC</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="ratio" numerator="Primärfälle des Denominators mit Kombination mit PD-L1-Antikörpertherapie (Atezolizumab oder Durvalumab)" denumerator="Primärfälle mit SCLC Stadium IV und Chemotherapie (Platin/Etoposid)">
-        <bpmn:extensionElements>
-          <i18n:translation target="@numerator" xml:lang="en">Primary cases of denominator with
-            combination with PD-L1 antibody therapy (atezolizumab or durvalumab)</i18n:translation>
-          <i18n:translation target="@numerator" xml:lang="de">Primärfälle des Denominators mit
-            Kombination mit PD-L1-Antikörpertherapie (Atezolizumab oder Durvalumab)</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="en">Primary cases with SCLC stad. IV and
-            chemotherapy (platinum/etoposide)</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="de">Primärfälle mit SCLC Stadium IV und
-            Chemotherapie (Platin/Etoposid)</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_0cddcd5" />
-    <cp:qualityIndicator id="QualityIndicator_0o2xqv5" name="#19&#10;          postoperative Bronchusstumpf-/Anastomoseninsuffizienz" dataObjectRef="DataObject_03nt4ks">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#19
-          post-operative bronchial stump/ anastomotic insufficiency</i18n:translation>
-        <i18n:translation xml:lang="de">#19
-          postoperative Bronchusstumpf-/Anastomoseninsuffizienz</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="ratio" numerator="Primärfälle des Denominators mit postoperativer Bronchusstumpf-/Anastomoseninsuffizienz" denumerator="Chirurgische Primärfälle pro Abteilung">
-        <bpmn:extensionElements>
-          <i18n:translation target="@numerator" xml:lang="en">Primary cases of the denominator with
-            postoperative bronchial stump/anastomotic insufficiency</i18n:translation>
-          <i18n:translation target="@numerator" xml:lang="de">Primärfälle des Denominators mit
-            postoperativer Bronchusstumpf-/Anastomoseninsuffizienz</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="en">Surgical primary cases for each
-            department</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="de">Chirurgische Primärfälle pro
-            Abteilung</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_03nt4ks" />
-    <cp:qualityIndicator id="QualityIndicator_19bmls8" name="#15&#10;          SABR bei inoperablem&#10;          Lungenkrebs im Stadium I" dataObjectRef="DataObject_051vpgx">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#15
-          SABR in inoperable
-          stage I lung cancer</i18n:translation>
-        <i18n:translation xml:lang="de">#15
-          SABR bei inoperablem
-          Lungenkrebs im Stadium I</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="ratio" numerator="Anzahl der Patienten mit Lungenkrebs im Stadium I ohne Operation, die SABR erhalten" denumerator="Patienten mit Lungenkrebs im Stadium I ohne Operation, ausgenommen Patienten mit kleinzelligem Lungenkrebs (SCLC), Patienten, die SABR ablehnen, und Patienten, die vor Behandlungsbeginn versterben">
-        <bpmn:extensionElements>
-          <i18n:translation target="@numerator" xml:lang="en">Number of patients with stage I Lung
-            Cancer not undergoing surgery who receive SABR</i18n:translation>
-          <i18n:translation target="@numerator" xml:lang="de">Anzahl der Patienten mit Lungenkrebs
-            im Stadium I ohne Operation, die SABR erhalten</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="en">patients with stage I Lung Cancer
-            not undergoing surgery Excluding Patients with small cell Lung Cancer (SCLC), Patients
-            who refuse SABR, and Patients who die prior to treatment</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="de">Patienten mit Lungenkrebs im Stadium
-            I ohne Operation, ausgenommen Patienten mit kleinzelligem Lungenkrebs (SCLC), Patienten,
-            die SABR ablehnen, und Patienten, die vor Behandlungsbeginn versterben</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_051vpgx" />
-    <cp:qualityIndicator id="QualityIndicator_0yorsug" name="#14 adjuvante cisplatinbasierte Chemotherapie&#10;          in den Stadien II-IIIA1/2" dataObjectRef="DataObject_1aaj848">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#14 adjuvant cisplatin-based chemotherapy
-          stages II-IIIA1/2</i18n:translation>
-        <i18n:translation xml:lang="de">#14 adjuvante cisplatinbasierte Chemotherapie
-          in den Stadien II-IIIA1/2</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="ratio" numerator="Primärfälle des Denominators mit cisplatinbasierter Chemotherapie" denumerator="R0- und lymphknotenresezierte NSCLC-Primärfälle mit anatomischer Lungenresektion (NSCLC, Stadium II-IIIA1/2, mit ECOG 0/1)">
-        <bpmn:extensionElements>
-          <i18n:translation target="@numerator" xml:lang="en">Primary cases of the denominator with
-            cisplatinbased chemotherapy</i18n:translation>
-          <i18n:translation target="@numerator" xml:lang="de">Primärfälle des Denominators mit
-            cisplatinbasierter Chemotherapie</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="en">R0 and lymph noderesected NSCLC
-            primary cases with anatomical lung resection (NSCLC, stage II-IIIA1/2, with ECOG 0/1)</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="de">R0- und lymphknotenresezierte
-            NSCLC-Primärfälle mit anatomischer Lungenresektion (NSCLC, Stadium II-IIIA1/2, mit ECOG
-            0/1)</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_1aaj848" />
-    <cp:qualityIndicator id="QualityIndicator_0mh5qam" name="#13&#10;          NSCLC-Patienten in Stadium II-III&#10;          mit Radiochemotherapie" dataObjectRef="DataObject_0k5hq14">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#13
-          stage II-III
-          NSCLC patients
-          receiving chemo-radiation</i18n:translation>
-        <i18n:translation xml:lang="de">#13
-          NSCLC-Patienten in Stadium II-III
-          mit Radiochemotherapie</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="ratio" numerator="Erhalt einer simultanen oder sequenziellen Radiochemotherapie" denumerator="NSCLC-Patienten im Stadium II-III, die nicht operiert wurden">
-        <bpmn:extensionElements>
-          <i18n:translation target="@numerator" xml:lang="en">Receiving concomitant or sequential
-            chemo-radiation</i18n:translation>
-          <i18n:translation target="@numerator" xml:lang="de">Erhalt einer simultanen oder
-            sequenziellen Radiochemotherapie</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="en">NSCLC patients in stage II-III that
-            did not receive surgery</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="de">NSCLC-Patienten im Stadium II-III,
-            die nicht operiert wurden</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_0k5hq14" />
-    <cp:qualityIndicator id="QualityIndicator_08izefg" name="#12&#10;          chirurgisches Lymphknoten-Staging &#62;=10 Lymphknoten bei Resektion" dataObjectRef="DataObject_1lb10e5">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#12
-          surgical lymph node staging &gt;=10 lymph nodes at resection</i18n:translation>
-        <i18n:translation xml:lang="de">#12
-          chirurgisches Lymphknoten-Staging &gt;=10 Lymphknoten bei Resektion</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="ratio" numerator="Patienten des Denominators mit Lymphknoten-Staging &#62;=10 Lymphknoten" denumerator="Alle NSCLC-Patienten im Stadium Ia-IIB mit chirurgischer Resektion einschließlich Lymphknoten-Staging">
-        <bpmn:extensionElements>
-          <i18n:translation target="@numerator" xml:lang="en">Patients of the denominator with lymph
-            node staging &gt;=10 lymph nodes</i18n:translation>
-          <i18n:translation target="@numerator" xml:lang="de">Patienten des Denominators mit
-            Lymphknoten-Staging &gt;=10 Lymphknoten</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="en">All NSCLC patients stage Ia-IIB with
-            surgical resection including lymph node staging</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="de">Alle NSCLC-Patienten im Stadium
-            Ia-IIB mit chirurgischer Resektion einschließlich Lymphknoten-Staging</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_1lb10e5" />
-    <cp:qualityIndicator id="QualityIndicator_178v666" name="#11&#10;          anatomische pulmonale&#10;          Resektion" dataObjectRef="DataObject_1p6w8eo">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#11
-          anatomical pulmonary
-          resection</i18n:translation>
-        <i18n:translation xml:lang="de">#11
-          anatomische pulmonale
-          Resektion</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="ratio" numerator="Patienten des Denominators mit anatomischer pulmonaler Resektion (keine Segmentektomie)" denumerator="Alle NSCLC-Patienten im Stadium I/II mit einem Tumor &#62;= 2 cm und Resektion">
-        <bpmn:extensionElements>
-          <i18n:translation target="@numerator" xml:lang="en">Patients of the denominator with
-            anatomical pulmonary resection (no segmentectomy)</i18n:translation>
-          <i18n:translation target="@numerator" xml:lang="de">Patienten des Denominators mit
-            anatomischer pulmonaler Resektion (keine Segmentektomie)</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="en">All NSCLC patients stage I/II, with
-            a tumour &gt;= 2cm and resection</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="de">Alle NSCLC-Patienten im Stadium I/II
-            mit einem Tumor &gt;= 2 cm und Resektion</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_1p6w8eo" />
-    <cp:qualityIndicator id="QualityIndicator_0un4v2r" name="#10&#10;          lokale R0-Resektionen in den Stadien IIIA/B" dataObjectRef="DataObject_1c7sxkz">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#10
-          local R0 resections in stages IIIA/B</i18n:translation>
-        <i18n:translation xml:lang="de">#10
-          lokale R0-Resektionen in den Stadien IIIA/B</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="ratio" numerator="Primärfälle des Denominators mit (lokalen) R0-Resektionen nach Abschluss der chirurgischen Behandlung" denumerator="Chirurgische Primärfälle in den Stadien IIIA/B mit anatomischer Lungenresektion">
-        <bpmn:extensionElements>
-          <i18n:translation target="@numerator" xml:lang="en">Primary cases of the denominator with
-            (local) R0 resections after completion of surgical treatment</i18n:translation>
-          <i18n:translation target="@numerator" xml:lang="de">Primärfälle des Denominators mit
-            (lokalen) R0-Resektionen nach Abschluss der chirurgischen Behandlung</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="en">Surgical primary cases in stages
-            IIIA/B with anatomical lung resection</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="de">Chirurgische Primärfälle in den
-            Stadien IIIA/B mit anatomischer Lungenresektion</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_1c7sxkz" />
-    <cp:qualityIndicator id="QualityIndicator_152kpit" name="#9&#10;          lokale R0-Resektionen in den Stadien IA/B und IIA/B" dataObjectRef="DataObject_1ghq0yf">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#9
-          local R0 resections in stages IA/B and IIA/B</i18n:translation>
-        <i18n:translation xml:lang="de">#9
-          lokale R0-Resektionen in den Stadien IA/B und IIA/B</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="ratio" numerator="Primärfälle des Denominators mit (lokalen) R0-Resektionen nach Abschluss der chirurgischen Behandlung" denumerator="Chirurgische Primärfälle in den Stadien IA/B und IIA/B mit anatomischer Lungenresektion">
-        <bpmn:extensionElements>
-          <i18n:translation target="@numerator" xml:lang="en">Primary cases of the denominator with
-            (local) R0 resections after completion of surgical treatment</i18n:translation>
-          <i18n:translation target="@numerator" xml:lang="de">Primärfälle des Denominators mit
-            (lokalen) R0-Resektionen nach Abschluss der chirurgischen Behandlung</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="en">Surgical primary cases in stages
-            IA/B and IIA/B with anatomical lung resection</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="de">Chirurgische Primärfälle in den
-            Stadien IA/B und IIA/B mit anatomischer Lungenresektion</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_1ghq0yf" />
-    <cp:qualityIndicator id="QualityIndicator_1gzyx9s" name="#8&#10;          VATS- und RATS-anatomische Resektionen" dataObjectRef="DataObject_0gaancu">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#8
-          VATS and RATS anatomical resections</i18n:translation>
-        <i18n:translation xml:lang="de">#8
-          VATS- und RATS-anatomische Resektionen</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="ratio" numerator="Operationen des Denominators, die videothorakoskopisch (VATS) und/oder roboterassistiert (RATS) durchgeführt wurden" denumerator="Chirurgische Primärfälle (Anzahl anatomischer Resektionen (ICD-10 C34.0-9, C78.0))">
-        <bpmn:extensionElements>
-          <i18n:translation target="@numerator" xml:lang="en">Operations of the denominator
-            performed videothoracoscopically (VATS) and/or robotassisted (RATS)</i18n:translation>
-          <i18n:translation target="@numerator" xml:lang="de">Operationen des Denominators, die
-            videothorakoskopisch (VATS) und/oder roboterassistiert (RATS) durchgeführt wurden</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="en">Surgical primary cases ( number of
-            anatomical resections (ICD-10 C34.0- 9, C78.0)</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="de">Chirurgische Primärfälle (Anzahl
-            anatomischer Resektionen (ICD-10 C34.0-9, C78.0))</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_0gaancu" />
-    <cp:qualityIndicator id="QualityIndicator_1cjd7kn" name="#7&#10;          chirurgische Expertise: Anzahl der Lungenresektionen" dataObjectRef="DataObject_11ftxz6">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#7
-          surgical expertise: number of lung resections</i18n:translation>
-        <i18n:translation xml:lang="de">#7
-          chirurgische Expertise: Anzahl der Lungenresektionen</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="text" text="Chirurgische Expertise, Anzahl anatomischer Resektionen (ICD-10 C34.0-9, C78.0)">
-        <bpmn:extensionElements>
-          <i18n:translation target="@text" xml:lang="en">Surgical expertise, number anatomical
-            resections (ICD-10 C34.0-9, C78.0)</i18n:translation>
-          <i18n:translation target="@text" xml:lang="de">Chirurgische Expertise, Anzahl anatomischer
-            Resektionen (ICD-10 C34.0-9, C78.0)</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_11ftxz6" />
-    <cp:qualityIndicator id="QualityIndicator_1dhf0or" name="#3&#10;          PD-L1-Testung bei NSCLC im Stadium III mit Radiochemotherapie" dataObjectRef="DataObject_14hj1rz">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#3
-          PD-L1 testing for NSCLC in stage III with radio-chemotherapy</i18n:translation>
-        <i18n:translation xml:lang="de">#3
-          PD-L1-Testung bei NSCLC im Stadium III mit Radiochemotherapie</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="ratio" numerator="Primärfälle des Denominators mit PD-L1-Testung vor Beginn der Radiochemotherapie" denumerator="Primärfälle mit NSCLC Stadium III unter Radiochemotherapie">
-        <bpmn:extensionElements>
-          <i18n:translation target="@numerator" xml:lang="en">Primary cases of the denominator with
-            PD-L1 testing before starting radio-chemotherapy</i18n:translation>
-          <i18n:translation target="@numerator" xml:lang="de">Primärfälle des Denominators mit
-            PD-L1-Testung vor Beginn der Radiochemotherapie</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="en">Primary cases with NSCLC stage III
-            with radio-chemotherapy</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="de">Primärfälle mit NSCLC Stadium III
-            unter Radiochemotherapie</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_14hj1rz" />
-    <bpmn:task id="Activity_1vyn60u" name="Versorgung am Lebensende / Best Supportive&#10;          Care">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">end-of-life care / best supportive care</i18n:translation>
-        <i18n:translation xml:lang="de">Versorgung am Lebensende / Best Supportive
-          Care</i18n:translation>
-      </bpmn:extensionElements>
-      <bpmn:incoming>Flow_197q463</bpmn:incoming>
-      <bpmn:outgoing>Flow_1khlgzy</bpmn:outgoing>
-      <bpmn:property id="Property_1jhfz3n" name="__targetRef_placeholder" />
-      <bpmn:dataInputAssociation id="DataInputAssociation_0mvpvoj">
+      <bpmn:incoming>Flow_Res_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_1tnk1np_pTNM</bpmn:outgoing>
+      <bpmn:property id="Property_Activity_1tnk1np" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="DataInputAssociation_Activity_1tnk1np">
         <bpmn:sourceRef>DataObjectReference_0m7dszd</bpmn:sourceRef>
-        <bpmn:targetRef>Property_1jhfz3n</bpmn:targetRef>
+        <bpmn:targetRef>Property_Activity_1tnk1np</bpmn:targetRef>
       </bpmn:dataInputAssociation>
     </bpmn:task>
-    <bpmn:task id="Activity_1mvnvbc" name="Sonstige Therapie">
+    <bpmn:task id="Activity_pTNM" name="pTNM-Staging durchführen">
       <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">other therapy</i18n:translation>
-        <i18n:translation xml:lang="de">Sonstige Therapie</i18n:translation>
+        <i18n:translation lang="en">perform pTNM staging</i18n:translation>
+        <i18n:translation lang="de">pTNM-Staging durchführen</i18n:translation>
       </bpmn:extensionElements>
-      <bpmn:incoming>Flow_1qfpve4</bpmn:incoming>
-      <bpmn:outgoing>Flow_1yinlre</bpmn:outgoing>
-      <bpmn:property id="Property_0nwcvdi" name="__targetRef_placeholder" />
-      <bpmn:dataInputAssociation id="DataInputAssociation_1svlhbp">
+      <bpmn:incoming>Flow_1tnk1np_pTNM</bpmn:incoming>
+      <bpmn:outgoing>Flow_Res_M</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Activity_0vb4x4m" name="Radiotherapie durchführen [LC SoS 6.1]">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">perform radiotherapy [LC SoS 6.1]</i18n:translation>
+        <i18n:translation lang="de">Radiotherapie durchführen [LC SoS 6.1]</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_RT_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_RT_M</bpmn:outgoing>
+      <bpmn:property id="Property_Activity_0vb4x4m" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="DataInputAssociation_Activity_0vb4x4m">
         <bpmn:sourceRef>DataObjectReference_0m7dszd</bpmn:sourceRef>
-        <bpmn:targetRef>Property_0nwcvdi</bpmn:targetRef>
+        <bpmn:targetRef>Property_Activity_0vb4x4m</bpmn:targetRef>
       </bpmn:dataInputAssociation>
     </bpmn:task>
-    <bpmn:task id="Activity_0vb4x4m" name="Radio(chemo)therapie &#10;          [LC SoS 6.1]">
+    <bpmn:task id="Activity_Chemo" name="Chemotherapie durchführen">
       <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">radio(chemo)-therapy 
-          [LC SoS 6.1]</i18n:translation>
-        <i18n:translation xml:lang="de">Radio(chemo)therapie 
-          [LC SoS 6.1]</i18n:translation>
+        <i18n:translation lang="en">perform chemotherapy</i18n:translation>
+        <i18n:translation lang="de">Chemotherapie durchführen</i18n:translation>
       </bpmn:extensionElements>
-      <bpmn:incoming>Flow_0tqhe2w</bpmn:incoming>
-      <bpmn:outgoing>Flow_014jrkw</bpmn:outgoing>
-      <bpmn:property id="Property_0ev6izv" name="__targetRef_placeholder" />
-      <bpmn:dataInputAssociation id="DataInputAssociation_0a47686">
+      <bpmn:incoming>Flow_Chemo_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_Chemo_M</bpmn:outgoing>
+      <bpmn:property id="Property_Activity_Chemo" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="DataInputAssociation_Activity_Chemo">
         <bpmn:sourceRef>DataObjectReference_0m7dszd</bpmn:sourceRef>
-        <bpmn:targetRef>Property_0ev6izv</bpmn:targetRef>
+        <bpmn:targetRef>Property_Activity_Chemo</bpmn:targetRef>
       </bpmn:dataInputAssociation>
     </bpmn:task>
-    <bpmn:task id="Activity_1fc895b" name="Systemtherapie&#10;          [LC SoS 6.1]">
+    <bpmn:task id="Activity_Immun" name="Immuntherapie durchführen">
       <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">systemic therapy
-          [LC SoS 6.1]</i18n:translation>
-        <i18n:translation xml:lang="de">Systemtherapie
-          [LC SoS 6.1]</i18n:translation>
+        <i18n:translation lang="en">perform immunotherapy</i18n:translation>
+        <i18n:translation lang="de">Immuntherapie durchführen</i18n:translation>
       </bpmn:extensionElements>
-      <bpmn:incoming>Flow_1cncnz2</bpmn:incoming>
-      <bpmn:outgoing>Flow_0t3sp60</bpmn:outgoing>
-      <bpmn:property id="Property_1u9s9xz" name="__targetRef_placeholder" />
-      <bpmn:dataInputAssociation id="DataInputAssociation_1pwok00">
+      <bpmn:incoming>Flow_Immun_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_Immun_M</bpmn:outgoing>
+      <bpmn:property id="Property_Activity_Immun" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="DataInputAssociation_Activity_Immun">
         <bpmn:sourceRef>DataObjectReference_0m7dszd</bpmn:sourceRef>
-        <bpmn:targetRef>Property_1u9s9xz</bpmn:targetRef>
+        <bpmn:targetRef>Property_Activity_Immun</bpmn:targetRef>
       </bpmn:dataInputAssociation>
     </bpmn:task>
-    <bpmn:task id="Activity_1tnk1np" name="Chirurgie&#10;          [LC SoS 5.1]">
+    <bpmn:task id="Activity_Target" name="zielgerichtete Therapie durchführen">
       <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">surgery
-          [LC SoS 5.1]</i18n:translation>
-        <i18n:translation xml:lang="de">Chirurgie
-          [LC SoS 5.1]</i18n:translation>
+        <i18n:translation lang="en">perform targeted therapy</i18n:translation>
+        <i18n:translation lang="de">zielgerichtete Therapie durchführen</i18n:translation>
       </bpmn:extensionElements>
-      <bpmn:incoming>Flow_1u2qdgn</bpmn:incoming>
-      <bpmn:outgoing>Flow_0z2ew4o</bpmn:outgoing>
-      <bpmn:property id="Property_1mojhlk" name="__targetRef_placeholder" />
-      <bpmn:dataInputAssociation id="DataInputAssociation_0zef1um">
+      <bpmn:incoming>Flow_Target_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_Target_M</bpmn:outgoing>
+      <bpmn:property id="Property_Activity_Target" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="DataInputAssociation_Activity_Target">
         <bpmn:sourceRef>DataObjectReference_0m7dszd</bpmn:sourceRef>
-        <bpmn:targetRef>Property_1mojhlk</bpmn:targetRef>
+        <bpmn:targetRef>Property_Activity_Target</bpmn:targetRef>
       </bpmn:dataInputAssociation>
+    </bpmn:task>
+    <bpmn:task id="Activity_Radiol" name="radiologische Verlaufskontrolle durchführen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">perform radiological follow-up</i18n:translation>
+        <i18n:translation lang="de">radiologische Verlaufskontrolle durchführen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Radiol_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_Radiol_M</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Activity_Funkt" name="funktionelle Operabilität überprüfen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">check functional operability</i18n:translation>
+        <i18n:translation lang="de">funktionelle Operabilität überprüfen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Funkt_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_Funkt_M</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Activity_Monitoring" name="Monitoring (während Immun-(Kombinations-)Therapie) durchführen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">perform monitoring (during immuno(-combination) therapy)</i18n:translation>
+        <i18n:translation lang="de">Monitoring (während Immun-(Kombinations-)Therapie) durchführen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Monit_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_Monit_M</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Activity_Resistenz" name="umfassende Resistenztestung durchführen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">perform comprehensive resistance testing</i18n:translation>
+        <i18n:translation lang="de">umfassende Resistenztestung durchführen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Prog_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_Resistenz_Join</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Activity_Studie" name="Studien-einschluss durchführen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">perform trial enrolment</i18n:translation>
+        <i18n:translation lang="de">Studien-einschluss durchführen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Studie_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_Studie_M</bpmn:outgoing>
+      <bpmn:property id="Property_Activity_Studie" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="DataInputAssociation_Activity_Studie">
+        <bpmn:sourceRef>DataObjectReference_0m7dszd</bpmn:sourceRef>
+        <bpmn:targetRef>Property_Activity_Studie</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+    </bpmn:task>
+    <bpmn:task id="Activity_1mvnvbc" name="Sonstige Therapie durchführen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">perform other therapy</i18n:translation>
+        <i18n:translation lang="de">Sonstige Therapie durchführen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Sonst_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_Sonst_M</bpmn:outgoing>
+      <bpmn:property id="Property_Activity_1mvnvbc" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="DataInputAssociation_Activity_1mvnvbc">
+        <bpmn:sourceRef>DataObjectReference_0m7dszd</bpmn:sourceRef>
+        <bpmn:targetRef>Property_Activity_1mvnvbc</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+    </bpmn:task>
+    <bpmn:task id="Activity_1vyn60u" name="Versorgung am Lebensende / Best Supportive Care durchführen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">perform end-of-life care / best supportive care</i18n:translation>
+        <i18n:translation lang="de">Versorgung am Lebensende / Best Supportive Care durchführen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_BSC_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_BSC_M</bpmn:outgoing>
+      <bpmn:property id="Property_Activity_1vyn60u" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="DataInputAssociation_Activity_1vyn60u">
+        <bpmn:sourceRef>DataObjectReference_0m7dszd</bpmn:sourceRef>
+        <bpmn:targetRef>Property_Activity_1vyn60u</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+    </bpmn:task>
+    <bpmn:task id="Activity_Tumorboard" name="Thorax-Onkologisches Tumorboard durchführen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">conduct thoracic oncology tumour board</i18n:translation>
+        <i18n:translation lang="de">Thorax-Onkologisches Tumorboard durchführen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_0gxbwg6</bpmn:incoming>
+      <bpmn:outgoing>Flow_TB_PG</bpmn:outgoing>
+      <bpmn:dataOutputAssociation id="DataOutputAssociation_TB">
+        <bpmn:targetRef>DataObjectReference_PlanTB</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:task>
+    <bpmn:task id="Activity_PatGespr" name="Patienten-gespräch führen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">conduct patient consultation</i18n:translation>
+        <i18n:translation lang="de">Patienten-gespräch führen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_TB_PG</bpmn:incoming>
+      <bpmn:outgoing>Flow_PG_Weiter</bpmn:outgoing>
     </bpmn:task>
     <bpmn:dataObjectReference id="DataObjectReference_0m7dszd" name="Behandlungsplan" dataObjectRef="DataObject_1nbszs6">
       <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">treatment plan</i18n:translation>
-        <i18n:translation xml:lang="de">Behandlungsplan</i18n:translation>
+        <i18n:translation lang="en">treatment plan</i18n:translation>
+        <i18n:translation lang="de">Behandlungsplan</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
-    <bpmn:dataObject id="DataObject_1nbszs6" />
-    <bpmn:sequenceFlow id="Flow_197q463" sourceRef="Gateway_18pkxio" targetRef="Activity_1vyn60u" />
-    <bpmn:sequenceFlow id="Flow_1khlgzy" sourceRef="Activity_1vyn60u" targetRef="Gateway_19kiq8e" />
-    <bpmn:sequenceFlow id="Flow_1qfpve4" sourceRef="Gateway_18pkxio" targetRef="Activity_1mvnvbc" />
-    <bpmn:sequenceFlow id="Flow_1yinlre" sourceRef="Activity_1mvnvbc" targetRef="Gateway_19kiq8e" />
-    <bpmn:sequenceFlow id="Flow_0tqhe2w" sourceRef="Gateway_18pkxio" targetRef="Activity_0vb4x4m" />
-    <bpmn:sequenceFlow id="Flow_014jrkw" sourceRef="Activity_0vb4x4m" targetRef="Gateway_19kiq8e" />
-    <bpmn:sequenceFlow id="Flow_1cncnz2" sourceRef="Gateway_18pkxio" targetRef="Activity_1fc895b" />
-    <bpmn:sequenceFlow id="Flow_0t3sp60" sourceRef="Activity_1fc895b" targetRef="Gateway_19kiq8e" />
-    <bpmn:sequenceFlow id="Flow_1u2qdgn" sourceRef="Gateway_18pkxio" targetRef="Activity_1tnk1np" />
-    <bpmn:sequenceFlow id="Flow_0z2ew4o" sourceRef="Activity_1tnk1np" targetRef="Gateway_19kiq8e" />
-    <bpmn:sequenceFlow id="Flow_0nwqknl" sourceRef="Event_0g57y3w" targetRef="Gateway_18pkxio" />
-    <bpmn:sequenceFlow id="Flow_0gxbwg6" sourceRef="Gateway_19kiq8e" targetRef="Event_1462a1h" />
-    <bpmn:inclusiveGateway id="Gateway_18pkxio">
+    <bpmn:exclusiveGateway id="Gateway_Loop">
       <bpmn:incoming>Flow_0nwqknl</bpmn:incoming>
-      <bpmn:outgoing>Flow_197q463</bpmn:outgoing>
-      <bpmn:outgoing>Flow_1qfpve4</bpmn:outgoing>
-      <bpmn:outgoing>Flow_0tqhe2w</bpmn:outgoing>
-      <bpmn:outgoing>Flow_1cncnz2</bpmn:outgoing>
+      <bpmn:incoming>Flow_Weiter_Loop</bpmn:incoming>
+      <bpmn:outgoing>Flow_Loop_Split</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:parallelGateway id="Gateway_18pkxio">
+      <bpmn:incoming>Flow_Loop_Split</bpmn:incoming>
       <bpmn:outgoing>Flow_1u2qdgn</bpmn:outgoing>
-    </bpmn:inclusiveGateway>
-    <bpmn:inclusiveGateway id="Gateway_19kiq8e">
-      <bpmn:incoming>Flow_1khlgzy</bpmn:incoming>
-      <bpmn:incoming>Flow_1yinlre</bpmn:incoming>
-      <bpmn:incoming>Flow_014jrkw</bpmn:incoming>
+      <bpmn:outgoing>Flow_1cncnz2</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Split_Studie</bpmn:outgoing>
+      <bpmn:outgoing>Flow_1qfpve4</bpmn:outgoing>
+      <bpmn:outgoing>Flow_197q463</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:exclusiveGateway id="Gateway_Res_S" name="Resektion in Behandlungsplan vorgesehen?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">resection intended in treatment plan?</i18n:translation>
+        <i18n:translation lang="de">Resektion in Behandlungsplan vorgesehen?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_1u2qdgn</bpmn:incoming>
+      <bpmn:outgoing>Flow_Res_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Res_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Res_M">
+      <bpmn:incoming>Flow_Res_Nein</bpmn:incoming>
+      <bpmn:incoming>Flow_Res_M</bpmn:incoming>
+      <bpmn:outgoing>Flow_pTNM_Join</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Blk_S" name="Radio-/Systemtherapie in Behandlungsplan vorgesehen?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">radio-/systemic therapy intended in treatment plan?</i18n:translation>
+        <i18n:translation lang="de">Radio-/Systemtherapie in Behandlungsplan vorgesehen?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_1cncnz2</bpmn:incoming>
+      <bpmn:outgoing>Flow_Blk_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Blk_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Blk_M">
+      <bpmn:incoming>Flow_Blk_Nein</bpmn:incoming>
       <bpmn:incoming>Flow_0t3sp60</bpmn:incoming>
-      <bpmn:incoming>Flow_0z2ew4o</bpmn:incoming>
+      <bpmn:incoming>Flow_Resistenz_Join</bpmn:incoming>
+      <bpmn:outgoing>Flow_Blk_Join</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_SysMerge">
+      <bpmn:incoming>Flow_Blk_Ja</bpmn:incoming>
+      <bpmn:incoming>Flow_Fort_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_Sys02</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:parallelGateway id="Gateway_SysSplit">
+      <bpmn:incoming>Flow_Sys02</bpmn:incoming>
+      <bpmn:outgoing>Flow_Split_RT</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Split_Chemo</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Split_Immun</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Split_Target</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:parallelGateway id="Gateway_ReJoin">
+      <bpmn:incoming>Flow_RT_ReJoin</bpmn:incoming>
+      <bpmn:incoming>Flow_Chemo_ReJoin</bpmn:incoming>
+      <bpmn:incoming>Flow_Immun_ReJoin</bpmn:incoming>
+      <bpmn:incoming>Flow_Target_ReJoin</bpmn:incoming>
+      <bpmn:outgoing>Flow_Re01</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:exclusiveGateway id="Gateway_RT_S" name="Radiotherapie in Behandlungsplan vorgesehen?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">radiotherapy intended in treatment plan?</i18n:translation>
+        <i18n:translation lang="de">Radiotherapie in Behandlungsplan vorgesehen?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Split_RT</bpmn:incoming>
+      <bpmn:outgoing>Flow_RT_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_RT_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_RT_M">
+      <bpmn:incoming>Flow_RT_Nein</bpmn:incoming>
+      <bpmn:incoming>Flow_RT_M</bpmn:incoming>
+      <bpmn:outgoing>Flow_RT_ReJoin</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Chemo_S" name="Chemotherapie in Behandlungsplan vorgesehen?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">chemotherapy intended in treatment plan?</i18n:translation>
+        <i18n:translation lang="de">Chemotherapie in Behandlungsplan vorgesehen?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Split_Chemo</bpmn:incoming>
+      <bpmn:outgoing>Flow_Chemo_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Chemo_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Chemo_M">
+      <bpmn:incoming>Flow_Chemo_Nein</bpmn:incoming>
+      <bpmn:incoming>Flow_Chemo_M</bpmn:incoming>
+      <bpmn:outgoing>Flow_Chemo_ReJoin</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Immun_S" name="Immuntherapie in Behandlungsplan vorgesehen?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">immunotherapy intended in treatment plan?</i18n:translation>
+        <i18n:translation lang="de">Immuntherapie in Behandlungsplan vorgesehen?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Split_Immun</bpmn:incoming>
+      <bpmn:outgoing>Flow_Immun_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Immun_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Immun_M">
+      <bpmn:incoming>Flow_Immun_Nein</bpmn:incoming>
+      <bpmn:incoming>Flow_Immun_M</bpmn:incoming>
+      <bpmn:outgoing>Flow_Immun_ReJoin</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Target_S" name="zielgerichtete Therapie in Behandlungsplan vorgesehen?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">targeted therapy intended in treatment plan?</i18n:translation>
+        <i18n:translation lang="de">zielgerichtete Therapie in Behandlungsplan vorgesehen?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Split_Target</bpmn:incoming>
+      <bpmn:outgoing>Flow_Target_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Target_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Target_M">
+      <bpmn:incoming>Flow_Target_Nein</bpmn:incoming>
+      <bpmn:incoming>Flow_Target_M</bpmn:incoming>
+      <bpmn:outgoing>Flow_Target_ReJoin</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:parallelGateway id="Gateway_ReSplit">
+      <bpmn:incoming>Flow_Re01</bpmn:incoming>
+      <bpmn:outgoing>Flow_Split_Radiol</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Split_Funkt</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Split_Monit</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:parallelGateway id="Gateway_ReJoin2">
+      <bpmn:incoming>Flow_Radiol_ReJoin2</bpmn:incoming>
+      <bpmn:incoming>Flow_Funkt_ReJoin2</bpmn:incoming>
+      <bpmn:incoming>Flow_Monit_ReJoin2</bpmn:incoming>
+      <bpmn:outgoing>Flow_Re08</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:exclusiveGateway id="Gateway_Radiol_S" name="radiologische Verlaufs-kontrolle notwendig?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">radiological follow-up intended in treatment plan?</i18n:translation>
+        <i18n:translation lang="de">radiologische Verlaufs-kontrolle notwendig?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Split_Radiol</bpmn:incoming>
+      <bpmn:outgoing>Flow_Radiol_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Radiol_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Radiol_M">
+      <bpmn:incoming>Flow_Radiol_Nein</bpmn:incoming>
+      <bpmn:incoming>Flow_Radiol_M</bpmn:incoming>
+      <bpmn:outgoing>Flow_Radiol_ReJoin2</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Funkt_S" name="Überprüfung der funktionellen Operabilität notwendig?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">check of functional operability intended in treatment plan?</i18n:translation>
+        <i18n:translation lang="de">Überprüfung der funktionellen Operabilität notwendig?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Split_Funkt</bpmn:incoming>
+      <bpmn:outgoing>Flow_Funkt_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Funkt_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Funkt_M">
+      <bpmn:incoming>Flow_Funkt_Nein</bpmn:incoming>
+      <bpmn:incoming>Flow_Funkt_M</bpmn:incoming>
+      <bpmn:outgoing>Flow_Funkt_ReJoin2</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Monit_S" name="Monitoring in Behandlungsplan vorgesehen?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">monitoring intended in treatment plan?</i18n:translation>
+        <i18n:translation lang="de">Monitoring in Behandlungsplan vorgesehen?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Split_Monit</bpmn:incoming>
+      <bpmn:outgoing>Flow_Monit_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Monit_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Monit_M">
+      <bpmn:incoming>Flow_Monit_Nein</bpmn:incoming>
+      <bpmn:incoming>Flow_Monit_M</bpmn:incoming>
+      <bpmn:outgoing>Flow_Monit_ReJoin2</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Fortsetzen" name="Systemtherapie fortsetzen?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">continue systemic therapy?</i18n:translation>
+        <i18n:translation lang="de">Systemtherapie fortsetzen?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Re08</bpmn:incoming>
+      <bpmn:outgoing>Flow_Fort_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Fort_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Progress" name="Progress unter zielgerichteter Therapie?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">progression under targeted therapy?</i18n:translation>
+        <i18n:translation lang="de">Progress unter zielgerichteter Therapie?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Fort_Nein</bpmn:incoming>
+      <bpmn:outgoing>Flow_Prog_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_0t3sp60</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Studie_S" name="Studien-einschluss in Behandlungsplan vorgesehen?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">trial enrolment intended in treatment plan?</i18n:translation>
+        <i18n:translation lang="de">Studien-einschluss in Behandlungsplan vorgesehen?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Split_Studie</bpmn:incoming>
+      <bpmn:outgoing>Flow_Studie_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Studie_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Studie_M">
+      <bpmn:incoming>Flow_Studie_Nein</bpmn:incoming>
+      <bpmn:incoming>Flow_Studie_M</bpmn:incoming>
+      <bpmn:outgoing>Flow_Studie_Join</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Sonst_S" name="Sonstige Therapie in Behandlungsplan vorgesehen?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">other therapy intended in treatment plan?</i18n:translation>
+        <i18n:translation lang="de">Sonstige Therapie in Behandlungsplan vorgesehen?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_1qfpve4</bpmn:incoming>
+      <bpmn:outgoing>Flow_Sonst_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Sonst_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Sonst_M">
+      <bpmn:incoming>Flow_Sonst_Nein</bpmn:incoming>
+      <bpmn:incoming>Flow_Sonst_M</bpmn:incoming>
+      <bpmn:outgoing>Flow_1yinlre</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_BSC_S" name="Versorgung am Lebensende / BSC in Behandlungsplan vorgesehen?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">end-of-life care / BSC intended in treatment plan?</i18n:translation>
+        <i18n:translation lang="de">Versorgung am Lebensende / BSC in Behandlungsplan vorgesehen?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_197q463</bpmn:incoming>
+      <bpmn:outgoing>Flow_BSC_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_BSC_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_BSC_M">
+      <bpmn:incoming>Flow_BSC_Nein</bpmn:incoming>
+      <bpmn:incoming>Flow_BSC_M</bpmn:incoming>
+      <bpmn:outgoing>Flow_1khlgzy</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:parallelGateway id="Gateway_19kiq8e">
+      <bpmn:incoming>Flow_pTNM_Join</bpmn:incoming>
+      <bpmn:incoming>Flow_Blk_Join</bpmn:incoming>
+      <bpmn:incoming>Flow_Studie_Join</bpmn:incoming>
+      <bpmn:incoming>Flow_1yinlre</bpmn:incoming>
+      <bpmn:incoming>Flow_1khlgzy</bpmn:incoming>
       <bpmn:outgoing>Flow_0gxbwg6</bpmn:outgoing>
-    </bpmn:inclusiveGateway>
+    </bpmn:parallelGateway>
+    <bpmn:exclusiveGateway id="Gateway_Weiter" name="weitere Therapiephase / -linie?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">further treatment phase / line?</i18n:translation>
+        <i18n:translation lang="de">weitere Therapiephase / -linie?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_PG_Weiter</bpmn:incoming>
+      <bpmn:outgoing>Flow_Weiter_Loop</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Weiter_Ende</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
     <bpmn:startEvent id="Event_0g57y3w" name="Beginn der Behandlungsphase">
       <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">beginning of treatment phase</i18n:translation>
-        <i18n:translation xml:lang="de">Beginn der Behandlungsphase</i18n:translation>
+        <i18n:translation lang="en">beginning of treatment phase</i18n:translation>
+        <i18n:translation lang="de">Beginn der Behandlungsphase</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:outgoing>Flow_0nwqknl</bpmn:outgoing>
     </bpmn:startEvent>
-    <bpmn:endEvent id="Event_1462a1h" name="Ende der Behandlungsphase">
+    <bpmn:sequenceFlow id="Flow_0nwqknl" sourceRef="Event_0g57y3w" targetRef="Gateway_Loop" />
+    <bpmn:sequenceFlow id="Flow_Loop_Split" sourceRef="Gateway_Loop" targetRef="Gateway_18pkxio" />
+    <bpmn:sequenceFlow id="Flow_1u2qdgn" sourceRef="Gateway_18pkxio" targetRef="Gateway_Res_S" />
+    <bpmn:sequenceFlow id="Flow_1tnk1np_pTNM" sourceRef="Activity_1tnk1np" targetRef="Activity_pTNM" />
+    <bpmn:sequenceFlow id="Flow_Res_Ja" name="Ja" sourceRef="Gateway_Res_S" targetRef="Activity_1tnk1np">
       <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">end of treatment phase</i18n:translation>
-        <i18n:translation xml:lang="de">Ende der Behandlungsphase</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
       </bpmn:extensionElements>
-      <bpmn:incoming>Flow_0gxbwg6</bpmn:incoming>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Res_Nein" name="Nein" sourceRef="Gateway_Res_S" targetRef="Gateway_Res_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Res_M" sourceRef="Activity_pTNM" targetRef="Gateway_Res_M" />
+    <bpmn:sequenceFlow id="Flow_pTNM_Join" sourceRef="Gateway_Res_M" targetRef="Gateway_19kiq8e" />
+    <bpmn:sequenceFlow id="Flow_1cncnz2" sourceRef="Gateway_18pkxio" targetRef="Gateway_Blk_S" />
+    <bpmn:sequenceFlow id="Flow_Blk_Ja" name="Ja" sourceRef="Gateway_Blk_S" targetRef="Gateway_SysMerge">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Blk_Nein" name="Nein" sourceRef="Gateway_Blk_S" targetRef="Gateway_Blk_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Sys02" sourceRef="Gateway_SysMerge" targetRef="Gateway_SysSplit" />
+    <bpmn:sequenceFlow id="Flow_Split_RT" sourceRef="Gateway_SysSplit" targetRef="Gateway_RT_S" />
+    <bpmn:sequenceFlow id="Flow_RT_Ja" name="Ja" sourceRef="Gateway_RT_S" targetRef="Activity_0vb4x4m">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_RT_Nein" name="Nein" sourceRef="Gateway_RT_S" targetRef="Gateway_RT_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_RT_M" sourceRef="Activity_0vb4x4m" targetRef="Gateway_RT_M" />
+    <bpmn:sequenceFlow id="Flow_RT_ReJoin" sourceRef="Gateway_RT_M" targetRef="Gateway_ReJoin" />
+    <bpmn:sequenceFlow id="Flow_Split_Chemo" sourceRef="Gateway_SysSplit" targetRef="Gateway_Chemo_S" />
+    <bpmn:sequenceFlow id="Flow_Chemo_Ja" name="Ja" sourceRef="Gateway_Chemo_S" targetRef="Activity_Chemo">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Chemo_Nein" name="Nein" sourceRef="Gateway_Chemo_S" targetRef="Gateway_Chemo_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Chemo_M" sourceRef="Activity_Chemo" targetRef="Gateway_Chemo_M" />
+    <bpmn:sequenceFlow id="Flow_Chemo_ReJoin" sourceRef="Gateway_Chemo_M" targetRef="Gateway_ReJoin" />
+    <bpmn:sequenceFlow id="Flow_Split_Immun" sourceRef="Gateway_SysSplit" targetRef="Gateway_Immun_S" />
+    <bpmn:sequenceFlow id="Flow_Immun_Ja" name="Ja" sourceRef="Gateway_Immun_S" targetRef="Activity_Immun">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Immun_Nein" name="Nein" sourceRef="Gateway_Immun_S" targetRef="Gateway_Immun_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Immun_M" sourceRef="Activity_Immun" targetRef="Gateway_Immun_M" />
+    <bpmn:sequenceFlow id="Flow_Immun_ReJoin" sourceRef="Gateway_Immun_M" targetRef="Gateway_ReJoin" />
+    <bpmn:sequenceFlow id="Flow_Split_Target" sourceRef="Gateway_SysSplit" targetRef="Gateway_Target_S" />
+    <bpmn:sequenceFlow id="Flow_Target_Ja" name="Ja" sourceRef="Gateway_Target_S" targetRef="Activity_Target">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Target_Nein" name="Nein" sourceRef="Gateway_Target_S" targetRef="Gateway_Target_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Target_M" sourceRef="Activity_Target" targetRef="Gateway_Target_M" />
+    <bpmn:sequenceFlow id="Flow_Target_ReJoin" sourceRef="Gateway_Target_M" targetRef="Gateway_ReJoin" />
+    <bpmn:sequenceFlow id="Flow_Re01" sourceRef="Gateway_ReJoin" targetRef="Gateway_ReSplit" />
+    <bpmn:sequenceFlow id="Flow_Split_Radiol" sourceRef="Gateway_ReSplit" targetRef="Gateway_Radiol_S" />
+    <bpmn:sequenceFlow id="Flow_Radiol_ReJoin2" sourceRef="Gateway_Radiol_M" targetRef="Gateway_ReJoin2" />
+    <bpmn:sequenceFlow id="Flow_Radiol_Ja" name="Ja" sourceRef="Gateway_Radiol_S" targetRef="Activity_Radiol">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Radiol_Nein" name="Nein" sourceRef="Gateway_Radiol_S" targetRef="Gateway_Radiol_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Radiol_M" sourceRef="Activity_Radiol" targetRef="Gateway_Radiol_M" />
+    <bpmn:sequenceFlow id="Flow_Split_Funkt" sourceRef="Gateway_ReSplit" targetRef="Gateway_Funkt_S" />
+    <bpmn:sequenceFlow id="Flow_Funkt_ReJoin2" sourceRef="Gateway_Funkt_M" targetRef="Gateway_ReJoin2" />
+    <bpmn:sequenceFlow id="Flow_Funkt_Ja" name="Ja" sourceRef="Gateway_Funkt_S" targetRef="Activity_Funkt">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Funkt_Nein" name="Nein" sourceRef="Gateway_Funkt_S" targetRef="Gateway_Funkt_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Funkt_M" sourceRef="Activity_Funkt" targetRef="Gateway_Funkt_M" />
+    <bpmn:sequenceFlow id="Flow_Split_Monit" sourceRef="Gateway_ReSplit" targetRef="Gateway_Monit_S" />
+    <bpmn:sequenceFlow id="Flow_Monit_ReJoin2" sourceRef="Gateway_Monit_M" targetRef="Gateway_ReJoin2" />
+    <bpmn:sequenceFlow id="Flow_Monit_Ja" name="Ja" sourceRef="Gateway_Monit_S" targetRef="Activity_Monitoring">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Monit_Nein" name="Nein" sourceRef="Gateway_Monit_S" targetRef="Gateway_Monit_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Monit_M" sourceRef="Activity_Monitoring" targetRef="Gateway_Monit_M" />
+    <bpmn:sequenceFlow id="Flow_Re08" sourceRef="Gateway_ReJoin2" targetRef="Gateway_Fortsetzen" />
+    <bpmn:sequenceFlow id="Flow_Fort_Ja" name="Ja" sourceRef="Gateway_Fortsetzen" targetRef="Gateway_SysMerge">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Fort_Nein" name="Nein" sourceRef="Gateway_Fortsetzen" targetRef="Gateway_Progress">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Prog_Ja" name="Ja" sourceRef="Gateway_Progress" targetRef="Activity_Resistenz">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_0t3sp60" name="Nein" sourceRef="Gateway_Progress" targetRef="Gateway_Blk_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Resistenz_Join" sourceRef="Activity_Resistenz" targetRef="Gateway_Blk_M" />
+    <bpmn:sequenceFlow id="Flow_Blk_Join" sourceRef="Gateway_Blk_M" targetRef="Gateway_19kiq8e" />
+    <bpmn:sequenceFlow id="Flow_Split_Studie" sourceRef="Gateway_18pkxio" targetRef="Gateway_Studie_S" />
+    <bpmn:sequenceFlow id="Flow_Studie_Ja" name="Ja" sourceRef="Gateway_Studie_S" targetRef="Activity_Studie">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Studie_Nein" name="Nein" sourceRef="Gateway_Studie_S" targetRef="Gateway_Studie_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Studie_M" sourceRef="Activity_Studie" targetRef="Gateway_Studie_M" />
+    <bpmn:sequenceFlow id="Flow_Studie_Join" sourceRef="Gateway_Studie_M" targetRef="Gateway_19kiq8e" />
+    <bpmn:sequenceFlow id="Flow_1qfpve4" sourceRef="Gateway_18pkxio" targetRef="Gateway_Sonst_S" />
+    <bpmn:sequenceFlow id="Flow_Sonst_Ja" name="Ja" sourceRef="Gateway_Sonst_S" targetRef="Activity_1mvnvbc">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Sonst_Nein" name="Nein" sourceRef="Gateway_Sonst_S" targetRef="Gateway_Sonst_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Sonst_M" sourceRef="Activity_1mvnvbc" targetRef="Gateway_Sonst_M" />
+    <bpmn:sequenceFlow id="Flow_1yinlre" sourceRef="Gateway_Sonst_M" targetRef="Gateway_19kiq8e" />
+    <bpmn:sequenceFlow id="Flow_197q463" sourceRef="Gateway_18pkxio" targetRef="Gateway_BSC_S" />
+    <bpmn:sequenceFlow id="Flow_BSC_Ja" name="Ja" sourceRef="Gateway_BSC_S" targetRef="Activity_1vyn60u">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_BSC_Nein" name="Nein" sourceRef="Gateway_BSC_S" targetRef="Gateway_BSC_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_BSC_M" sourceRef="Activity_1vyn60u" targetRef="Gateway_BSC_M" />
+    <bpmn:sequenceFlow id="Flow_1khlgzy" sourceRef="Gateway_BSC_M" targetRef="Gateway_19kiq8e" />
+    <bpmn:sequenceFlow id="Flow_0gxbwg6" sourceRef="Gateway_19kiq8e" targetRef="Activity_Tumorboard" />
+    <bpmn:sequenceFlow id="Flow_TB_PG" sourceRef="Activity_Tumorboard" targetRef="Activity_PatGespr" />
+    <bpmn:sequenceFlow id="Flow_PG_Weiter" sourceRef="Activity_PatGespr" targetRef="Gateway_Weiter" />
+    <bpmn:sequenceFlow id="Flow_Weiter_Loop" name="Ja" sourceRef="Gateway_Weiter" targetRef="Gateway_Loop">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Weiter_Ende" name="Nein" sourceRef="Gateway_Weiter" targetRef="Event_1462a1h">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:endEvent id="Event_1462a1h" name="Ende der Behandlungsphase (Übergang in Nachsorge)">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">end of treatment phase (transition to follow-up care)</i18n:translation>
+        <i18n:translation lang="de">Ende der Behandlungsphase (Übergang in Nachsorge)</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Weiter_Ende</bpmn:incoming>
     </bpmn:endEvent>
-    <bpmn:association id="Association_19i52op" sourceRef="Activity_1tnk1np" targetRef="QualityIndicator_0h9k0bp" />
-    <bpmn:association id="Association_1f06h2l" sourceRef="Activity_1tnk1np" targetRef="QualityIndicator_0jkrb8a" />
-    <bpmn:association id="Association_1m1jqkd" sourceRef="Activity_0vb4x4m" targetRef="QualityIndicator_135vkyo" />
-    <bpmn:association id="Association_196uaxl" sourceRef="Activity_1mvnvbc" targetRef="QualityIndicator_01e3xuf" />
-    <bpmn:association id="Association_0vgaoy6" sourceRef="Activity_1fc895b" targetRef="QualityIndicator_1513laz" />
-    <bpmn:association id="Association_1il0ksf" sourceRef="Activity_1tnk1np" targetRef="QualityIndicator_0o2xqv5" />
-    <bpmn:association id="Association_05gd8yl" sourceRef="Activity_0vb4x4m" targetRef="QualityIndicator_19bmls8" />
-    <bpmn:association id="Association_0osful5" sourceRef="Activity_1fc895b" targetRef="QualityIndicator_0yorsug" />
-    <bpmn:association id="Association_1n4l7mk" sourceRef="Activity_0vb4x4m" targetRef="QualityIndicator_0mh5qam" />
-    <bpmn:association id="Association_13zxdqj" sourceRef="Activity_1tnk1np" targetRef="QualityIndicator_08izefg" />
-    <bpmn:association id="Association_1gfjyjn" sourceRef="Activity_1tnk1np" targetRef="QualityIndicator_178v666" />
-    <bpmn:association id="Association_0fwgjf3" sourceRef="Activity_1tnk1np" targetRef="QualityIndicator_0un4v2r" />
-    <bpmn:association id="Association_03hn066" sourceRef="Activity_1tnk1np" targetRef="QualityIndicator_152kpit" />
-    <bpmn:association id="Association_1qeyqth" sourceRef="Activity_1tnk1np" targetRef="QualityIndicator_1gzyx9s" />
-    <bpmn:association id="Association_0affxqc" sourceRef="Activity_1tnk1np" targetRef="QualityIndicator_1cjd7kn" />
-    <bpmn:association id="Association_1qnl7vm" sourceRef="Activity_0vb4x4m" targetRef="QualityIndicator_1dhf0or" />
+    <bpmn:dataObjectReference id="DataObjectReference_PlanTB" name="Behandlungsplan [aktualisiert]" dataObjectRef="DataObject_1nbszs6">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">treatment plan [updated]</i18n:translation>
+        <i18n:translation lang="de">Behandlungsplan [aktualisiert]</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:dataObjectReference>
+    <bpmn:dataObject id="DataObject_1nbszs6" />
+  </bpmn:process>
+  <bpmn:process id="Process_Patient" isExecutable="false">
+    <bpmn:startEvent id="Event_Pat_Start" name="Beginn der Behandlungsphase">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">beginning of treatment phase</i18n:translation>
+        <i18n:translation lang="de">Beginn der Behandlungsphase</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:outgoing>Flow_Pat_01</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:exclusiveGateway id="Gateway_Pat_Loop">
+      <bpmn:incoming>Flow_Pat_01</bpmn:incoming>
+      <bpmn:incoming>Flow_Pat_Weiter_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_Pat_02</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Pat_Studie_S" name="Studienteilnahme angeboten?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">trial participation offered?</i18n:translation>
+        <i18n:translation lang="de">Studienteilnahme angeboten?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Pat_02</bpmn:incoming>
+      <bpmn:outgoing>Flow_Pat_Studie_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Pat_Studie_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="Activity_Pat_Einwilligung" name="Einwilligung zur Studienteilnahme erteilen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">give consent to trial participation</i18n:translation>
+        <i18n:translation lang="de">Einwilligung zur Studienteilnahme erteilen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Pat_Studie_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_Pat_04</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="Gateway_Pat_Studie_M">
+      <bpmn:incoming>Flow_Pat_Studie_Nein</bpmn:incoming>
+      <bpmn:incoming>Flow_Pat_04</bpmn:incoming>
+      <bpmn:outgoing>Flow_Pat_05</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:parallelGateway id="Gateway_Pat_Split">
+      <bpmn:incoming>Flow_Pat_05</bpmn:incoming>
+      <bpmn:outgoing>Flow_Pat_06</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Pat_08</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:task id="Activity_Pat_Beschwerden" name="an Kontroll-/Monitoringtermin(en) teilnehmen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">attend follow-up/monitoring appointment(s)</i18n:translation>
+        <i18n:translation lang="de">an Kontroll-/Monitoringtermin(en) teilnehmen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Pat_08</bpmn:incoming>
+      <bpmn:outgoing>Flow_Pat_09</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:parallelGateway id="Gateway_Pat_Join">
+      <bpmn:incoming>Flow_Pat_09</bpmn:incoming>
+      <bpmn:incoming>Flow_1j5skzq</bpmn:incoming>
+      <bpmn:outgoing>Flow_Pat_10</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:task id="Activity_Pat_Gespraech" name="an Patienten-gespräch teilnehmen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">participate in patient consultation</i18n:translation>
+        <i18n:translation lang="de">an Patienten-gespräch teilnehmen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Pat_10</bpmn:incoming>
+      <bpmn:outgoing>Flow_Pat_11</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="Gateway_Pat_Weiter" name="weitere Therapiephase / -linie vereinbart?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">further treatment phase / line agreed?</i18n:translation>
+        <i18n:translation lang="de">weitere Therapiephase / -linie vereinbart?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Pat_11</bpmn:incoming>
+      <bpmn:outgoing>Flow_Pat_Weiter_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_Pat_Weiter_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:endEvent id="Event_Pat_Ende" name="Übergang in Nachsorge">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">transition to follow-up care</i18n:translation>
+        <i18n:translation lang="de">Übergang in Nachsorge</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Pat_Weiter_Nein</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="Activity_10yzvbq" name="an Behandlungs-termin(en) teilnehmen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">an Behandlungs-termin(en) teilnehmen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_Pat_06</bpmn:incoming>
+      <bpmn:outgoing>Flow_1j5skzq</bpmn:outgoing>
+      <bpmn:standardLoopCharacteristics />
+    </bpmn:task>
+    <bpmn:sequenceFlow id="Flow_Pat_01" sourceRef="Event_Pat_Start" targetRef="Gateway_Pat_Loop" />
+    <bpmn:sequenceFlow id="Flow_Pat_Weiter_Ja" name="Ja" sourceRef="Gateway_Pat_Weiter" targetRef="Gateway_Pat_Loop">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Pat_02" sourceRef="Gateway_Pat_Loop" targetRef="Gateway_Pat_Studie_S" />
+    <bpmn:sequenceFlow id="Flow_Pat_Studie_Ja" name="Ja" sourceRef="Gateway_Pat_Studie_S" targetRef="Activity_Pat_Einwilligung">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Pat_Studie_Nein" name="Nein" sourceRef="Gateway_Pat_Studie_S" targetRef="Gateway_Pat_Studie_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_Pat_04" sourceRef="Activity_Pat_Einwilligung" targetRef="Gateway_Pat_Studie_M" />
+    <bpmn:sequenceFlow id="Flow_Pat_05" sourceRef="Gateway_Pat_Studie_M" targetRef="Gateway_Pat_Split" />
+    <bpmn:sequenceFlow id="Flow_Pat_06" sourceRef="Gateway_Pat_Split" targetRef="Activity_10yzvbq" />
+    <bpmn:sequenceFlow id="Flow_Pat_08" sourceRef="Gateway_Pat_Split" targetRef="Activity_Pat_Beschwerden" />
+    <bpmn:sequenceFlow id="Flow_Pat_09" sourceRef="Activity_Pat_Beschwerden" targetRef="Gateway_Pat_Join" />
+    <bpmn:sequenceFlow id="Flow_1j5skzq" sourceRef="Activity_10yzvbq" targetRef="Gateway_Pat_Join" />
+    <bpmn:sequenceFlow id="Flow_Pat_10" sourceRef="Gateway_Pat_Join" targetRef="Activity_Pat_Gespraech" />
+    <bpmn:sequenceFlow id="Flow_Pat_11" sourceRef="Activity_Pat_Gespraech" targetRef="Gateway_Pat_Weiter" />
+    <bpmn:sequenceFlow id="Flow_Pat_Weiter_Nein" name="Nein" sourceRef="Gateway_Pat_Weiter" targetRef="Event_Pat_Ende">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+  </bpmn:process>
+  <bpmn:process id="Process_Hausarzt" isExecutable="false">
+    <bpmn:startEvent id="Event_HA_Start" name="Beginn der Behandlungsphase">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">beginning of treatment phase</i18n:translation>
+        <i18n:translation lang="de">Beginn der Behandlungsphase</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:outgoing>Flow_HA_01</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:exclusiveGateway id="Gateway_HA_Loop">
+      <bpmn:incoming>Flow_HA_01</bpmn:incoming>
+      <bpmn:incoming>Flow_HA_Weiter_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_HA_02</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:parallelGateway id="Gateway_HA_Split">
+      <bpmn:incoming>Flow_HA_02</bpmn:incoming>
+      <bpmn:outgoing>Flow_HA_03</bpmn:outgoing>
+      <bpmn:outgoing>Flow_HA_06</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:exclusiveGateway id="Gateway_HA_Pall_S" name="Palliativversorgung vorgesehen?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">palliative care intended?</i18n:translation>
+        <i18n:translation lang="de">Palliativversorgung vorgesehen?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_HA_03</bpmn:incoming>
+      <bpmn:outgoing>Flow_HA_Pall_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_HA_Pall_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="Activity_HA_AAPV" name="allgemeine ambulante Palliativversorgung durchführen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">provide general outpatient palliative care</i18n:translation>
+        <i18n:translation lang="de">allgemeine ambulante Palliativversorgung durchführen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_HA_Pall_Ja</bpmn:incoming>
+      <bpmn:outgoing>Flow_HA_04</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="Gateway_HA_Pall_M">
+      <bpmn:incoming>Flow_HA_Pall_Nein</bpmn:incoming>
+      <bpmn:incoming>Flow_HA_04</bpmn:incoming>
+      <bpmn:outgoing>Flow_HA_05</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="Activity_HA_Mitbetreuung" name="hausärztliche Mitbetreuung durchführen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">provide concomitant GP care</i18n:translation>
+        <i18n:translation lang="de">hausärztliche Mitbetreuung durchführen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_HA_06</bpmn:incoming>
+      <bpmn:outgoing>Flow_HA_07</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:parallelGateway id="Gateway_HA_Join">
+      <bpmn:incoming>Flow_HA_05</bpmn:incoming>
+      <bpmn:incoming>Flow_HA_07</bpmn:incoming>
+      <bpmn:outgoing>Flow_HA_08</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:task id="Activity_HA_Arztbrief" name="Weiterbetreuung abstimmen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">receive discharge letter and coordinate further care</i18n:translation>
+        <i18n:translation lang="de">Weiterbetreuung abstimmen</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_HA_08</bpmn:incoming>
+      <bpmn:outgoing>Flow_HA_09</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="Gateway_HA_Weiter" name="weitere Therapiephase / -linie?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">further treatment phase / line?</i18n:translation>
+        <i18n:translation lang="de">weitere Therapiephase / -linie?</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_HA_09</bpmn:incoming>
+      <bpmn:outgoing>Flow_HA_Weiter_Ja</bpmn:outgoing>
+      <bpmn:outgoing>Flow_HA_Weiter_Nein</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:endEvent id="Event_HA_Ende" name="Übergang in Nachsorge">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">transition to follow-up care</i18n:translation>
+        <i18n:translation lang="de">Übergang in Nachsorge</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_HA_Weiter_Nein</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_HA_01" sourceRef="Event_HA_Start" targetRef="Gateway_HA_Loop" />
+    <bpmn:sequenceFlow id="Flow_HA_Weiter_Ja" name="Ja" sourceRef="Gateway_HA_Weiter" targetRef="Gateway_HA_Loop">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_HA_02" sourceRef="Gateway_HA_Loop" targetRef="Gateway_HA_Split" />
+    <bpmn:sequenceFlow id="Flow_HA_03" sourceRef="Gateway_HA_Split" targetRef="Gateway_HA_Pall_S" />
+    <bpmn:sequenceFlow id="Flow_HA_06" sourceRef="Gateway_HA_Split" targetRef="Activity_HA_Mitbetreuung" />
+    <bpmn:sequenceFlow id="Flow_HA_Pall_Ja" name="Ja" sourceRef="Gateway_HA_Pall_S" targetRef="Activity_HA_AAPV">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_HA_Pall_Nein" name="Nein" sourceRef="Gateway_HA_Pall_S" targetRef="Gateway_HA_Pall_M">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_HA_04" sourceRef="Activity_HA_AAPV" targetRef="Gateway_HA_Pall_M" />
+    <bpmn:sequenceFlow id="Flow_HA_05" sourceRef="Gateway_HA_Pall_M" targetRef="Gateway_HA_Join" />
+    <bpmn:sequenceFlow id="Flow_HA_07" sourceRef="Activity_HA_Mitbetreuung" targetRef="Gateway_HA_Join" />
+    <bpmn:sequenceFlow id="Flow_HA_08" sourceRef="Gateway_HA_Join" targetRef="Activity_HA_Arztbrief" />
+    <bpmn:sequenceFlow id="Flow_HA_09" sourceRef="Activity_HA_Arztbrief" targetRef="Gateway_HA_Weiter" />
+    <bpmn:sequenceFlow id="Flow_HA_Weiter_Nein" name="Nein" sourceRef="Gateway_HA_Weiter" targetRef="Event_HA_Ende">
+      <bpmn:extensionElements>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">Nein</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
   </bpmn:process>
   <bpmndi:BPMNDiagram id="BPMNDiagram_1">
     <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Collaboration_1cxznoy">
       <bpmndi:BPMNShape id="Participant_07gxczs_di" bpmnElement="Participant_07gxczs" isHorizontal="true">
-        <dc:Bounds x="110" y="140" width="1090" height="830" />
+        <dc:Bounds x="60" y="20" width="3700" height="2770" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_1fq21ca" bpmnElement="QualityIndicator_0h9k0bp" bioc:fill="#dfcfe2" color:background-color="#dfcfe2">
-        <dc:Bounds x="392" y="262" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="371" y="305" width="80" height="53" />
-        </bpmndi:BPMNLabel>
+      <bpmndi:BPMNShape id="Activity_1tnk1np_di" bpmnElement="Activity_1tnk1np">
+        <dc:Bounds x="760" y="260" width="100" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_1egpmpw" bpmnElement="QualityIndicator_0jkrb8a" bioc:fill="#e0d1e4" color:background-color="#e0d1e4">
-        <dc:Bounds x="302" y="262" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="286" y="305" width="71" height="40" />
-        </bpmndi:BPMNLabel>
+      <bpmndi:BPMNShape id="Activity_pTNM_di" bpmnElement="Activity_pTNM">
+        <dc:Bounds x="1700" y="260" width="100" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_011amul" bpmnElement="QualityIndicator_135vkyo" bioc:fill="#dad3e0" color:background-color="#dad3e0">
-        <dc:Bounds x="825" y="482" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="801" y="525" width="87" height="66" />
-        </bpmndi:BPMNLabel>
+      <bpmndi:BPMNShape id="Activity_0vb4x4m_di" bpmnElement="Activity_0vb4x4m">
+        <dc:Bounds x="760" y="620" width="100" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_088g0ou" bpmnElement="QualityIndicator_01e3xuf" bioc:fill="#dbd1e0" color:background-color="#dbd1e0">
-        <dc:Bounds x="562" y="812" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="542" y="855" width="78" height="40" />
-        </bpmndi:BPMNLabel>
+      <bpmndi:BPMNShape id="Activity_Chemo_di" bpmnElement="Activity_Chemo">
+        <dc:Bounds x="760" y="990" width="100" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_0bfhfny" bpmnElement="QualityIndicator_1513laz" bioc:stroke="#000000" bioc:fill="#d9d3e0" color:background-color="#d9d3e0" color:border-color="#000000">
-        <dc:Bounds x="772" y="662" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="759" y="705" width="67" height="53" />
-        </bpmndi:BPMNLabel>
+      <bpmndi:BPMNShape id="Activity_Immun_di" bpmnElement="Activity_Immun">
+        <dc:Bounds x="760" y="1360" width="100" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_0dak565" bpmnElement="QualityIndicator_0o2xqv5" bioc:fill="#decee2" color:background-color="#decee2">
-        <dc:Bounds x="962" y="262" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="939" y="305" width="85" height="80" />
-        </bpmndi:BPMNLabel>
+      <bpmndi:BPMNShape id="Activity_Target_di" bpmnElement="Activity_Target">
+        <dc:Bounds x="760" y="1730" width="100" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_1ljcs4v" bpmnElement="QualityIndicator_19bmls8" bioc:fill="#d9d2e0" color:background-color="#d9d2e0">
-        <dc:Bounds x="712" y="482" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="696" y="523" width="72" height="66" />
-        </bpmndi:BPMNLabel>
+      <bpmndi:BPMNShape id="Activity_Radiol_di" bpmnElement="Activity_Radiol">
+        <dc:Bounds x="1660" y="805" width="100" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_0enn9k4" bpmnElement="QualityIndicator_0yorsug" bioc:stroke="#000000" bioc:fill="#d9d1e0" color:background-color="#d9d1e0" color:border-color="#000000">
-        <dc:Bounds x="542" y="662" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="521" y="707" width="79" height="66" />
-        </bpmndi:BPMNLabel>
+      <bpmndi:BPMNShape id="Activity_Funkt_di" bpmnElement="Activity_Funkt">
+        <dc:Bounds x="1660" y="1175" width="100" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_03bbno0" bpmnElement="QualityIndicator_0mh5qam" bioc:fill="#dad0e0" color:background-color="#dad0e0">
-        <dc:Bounds x="602" y="482" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="576" y="525" width="90" height="66" />
-        </bpmndi:BPMNLabel>
+      <bpmndi:BPMNShape id="Activity_Monitoring_di" bpmnElement="Activity_Monitoring">
+        <dc:Bounds x="1660" y="1545" width="150" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_1qua8aa" bpmnElement="QualityIndicator_08izefg" bioc:fill="#decee2" color:background-color="#decee2">
-        <dc:Bounds x="872" y="262" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="848" y="305" width="87" height="93" />
-        </bpmndi:BPMNLabel>
+      <bpmndi:BPMNShape id="Activity_Resistenz_di" bpmnElement="Activity_Resistenz">
+        <dc:Bounds x="2330" y="805" width="100" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_03b229a" bpmnElement="QualityIndicator_178v666" bioc:fill="#decee2" color:background-color="#decee2">
-        <dc:Bounds x="802" y="262" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="785" y="305" width="72" height="53" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_12n8hiu" bpmnElement="QualityIndicator_0un4v2r" bioc:fill="#decee2" color:background-color="#decee2">
-        <dc:Bounds x="732" y="262" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="706" y="305" width="90" height="53" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_1j5vw4f" bpmnElement="QualityIndicator_152kpit" bioc:fill="#decee2" color:background-color="#decee2">
-        <dc:Bounds x="652" y="262" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="629" y="305" width="86" height="66" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_09g1nlr" bpmnElement="QualityIndicator_1gzyx9s" bioc:fill="#decee2" color:background-color="#decee2">
-        <dc:Bounds x="572" y="262" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="559" y="305" width="66" height="66" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_0n6v4z8" bpmnElement="QualityIndicator_1cjd7kn" bioc:fill="#decee2" color:background-color="#decee2">
-        <dc:Bounds x="482" y="262" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="461" y="305" width="82" height="80" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_1poiuwb" bpmnElement="QualityIndicator_1dhf0or" bioc:fill="#dbcee0" color:background-color="#dbcee0">
-        <dc:Bounds x="492" y="482" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="467" y="525" width="87" height="93" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_0pvqu80" bpmnElement="Activity_1vyn60u" bioc:stroke="#ff9200" color:border-color="#ff9200">
-        <dc:Bounds x="620" y="870" width="100" height="80" />
+      <bpmndi:BPMNShape id="Activity_Studie_di" bpmnElement="Activity_Studie">
+        <dc:Bounds x="760" y="2000" width="100" height="80" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_1e1rbtu" bpmnElement="Activity_1mvnvbc" bioc:stroke="#ff9200" color:border-color="#ff9200">
-        <dc:Bounds x="620" y="740" width="100" height="80" />
-        <bpmndi:BPMNLabel />
+      <bpmndi:BPMNShape id="Activity_1mvnvbc_di" bpmnElement="Activity_1mvnvbc">
+        <dc:Bounds x="760" y="2270" width="100" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_01jkxyb" bpmnElement="Activity_0vb4x4m" bioc:stroke="#ff9200" color:border-color="#ff9200">
-        <dc:Bounds x="620" y="380" width="100" height="80" />
-        <bpmndi:BPMNLabel />
+      <bpmndi:BPMNShape id="Activity_1vyn60u_di" bpmnElement="Activity_1vyn60u">
+        <dc:Bounds x="760" y="2640" width="100" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_1nmffbj" bpmnElement="Activity_1fc895b" bioc:stroke="#ff9200" color:border-color="#ff9200">
-        <dc:Bounds x="620" y="610" width="100" height="80" />
-        <bpmndi:BPMNLabel />
+      <bpmndi:BPMNShape id="Activity_Tumorboard_di" bpmnElement="Activity_Tumorboard">
+        <dc:Bounds x="2760" y="1175" width="100" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_0ao16xb" bpmnElement="Activity_1tnk1np" bioc:stroke="#ff9200" color:border-color="#ff9200">
-        <dc:Bounds x="620" y="160" width="100" height="80" />
+      <bpmndi:BPMNShape id="Activity_PatGespr_di" bpmnElement="Activity_PatGespr">
+        <dc:Bounds x="2960" y="1175" width="100" height="80" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="DataObjectReference_0m7dszd_di" bpmnElement="DataObjectReference_0m7dszd">
-        <dc:Bounds x="352" y="515" width="36" height="50" />
+        <dc:Bounds x="180" y="1295" width="36" height="50" />
         <bpmndi:BPMNLabel>
-          <dc:Bounds x="327" y="573" width="86" height="14" />
+          <dc:Bounds x="155" y="1350" width="86" height="14" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_0551xeg" bpmnElement="Gateway_18pkxio">
-        <dc:Bounds x="235" y="515" width="50" height="50" />
+      <bpmndi:BPMNShape id="Gateway_Loop_di" bpmnElement="Gateway_Loop" isMarkerVisible="true">
+        <dc:Bounds x="230" y="1190" width="50" height="50" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_057nbb8" bpmnElement="Gateway_19kiq8e">
-        <dc:Bounds x="1015" y="515" width="50" height="50" />
+      <bpmndi:BPMNShape id="Gateway_18pkxio_di" bpmnElement="Gateway_18pkxio">
+        <dc:Bounds x="320" y="1190" width="50" height="50" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_10u51qx" bpmnElement="Event_0g57y3w">
-        <dc:Bounds x="172" y="522" width="36" height="36" />
+      <bpmndi:BPMNShape id="Gateway_Res_S_di" bpmnElement="Gateway_Res_S" isMarkerVisible="true">
+        <dc:Bounds x="420" y="275" width="50" height="50" />
         <bpmndi:BPMNLabel>
-          <dc:Bounds x="150" y="565" width="83" height="40" />
+          <dc:Bounds x="403" y="224" width="86" height="40" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_08juvch" bpmnElement="Event_1462a1h">
-        <dc:Bounds x="1102" y="522" width="36" height="36" />
+      <bpmndi:BPMNShape id="Gateway_Res_M_di" bpmnElement="Gateway_Res_M" isMarkerVisible="true">
+        <dc:Bounds x="2535" y="275" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Blk_S_di" bpmnElement="Gateway_Blk_S" isMarkerVisible="true">
+        <dc:Bounds x="420" y="1190" width="50" height="50" />
         <bpmndi:BPMNLabel>
-          <dc:Bounds x="1081" y="565" width="83" height="40" />
+          <dc:Bounds x="400" y="1115" width="92" height="66" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNEdge id="BPMNEdge_1x9vz50" bpmnElement="Flow_197q463">
-        <di:waypoint x="260" y="565" />
-        <di:waypoint x="260" y="930" />
-        <di:waypoint x="620" y="930" />
+      <bpmndi:BPMNShape id="Gateway_Blk_M_di" bpmnElement="Gateway_Blk_M" isMarkerVisible="true">
+        <dc:Bounds x="2535" y="1190" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_SysMerge_di" bpmnElement="Gateway_SysMerge" isMarkerVisible="true">
+        <dc:Bounds x="500" y="1190" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_SysSplit_di" bpmnElement="Gateway_SysSplit">
+        <dc:Bounds x="580" y="1190" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_ReJoin_di" bpmnElement="Gateway_ReJoin">
+        <dc:Bounds x="1395" y="1190" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_RT_S_di" bpmnElement="Gateway_RT_S" isMarkerVisible="true">
+        <dc:Bounds x="660" y="635" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="644" y="588" width="86" height="40" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_RT_M_di" bpmnElement="Gateway_RT_M" isMarkerVisible="true">
+        <dc:Bounds x="1315" y="635" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Chemo_S_di" bpmnElement="Gateway_Chemo_S" isMarkerVisible="true">
+        <dc:Bounds x="660" y="1005" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="641" y="942" width="87" height="53" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Chemo_M_di" bpmnElement="Gateway_Chemo_M" isMarkerVisible="true">
+        <dc:Bounds x="1315" y="1005" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Immun_S_di" bpmnElement="Gateway_Immun_S" isMarkerVisible="true">
+        <dc:Bounds x="660" y="1375" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="642" y="1312" width="86" height="53" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Immun_M_di" bpmnElement="Gateway_Immun_M" isMarkerVisible="true">
+        <dc:Bounds x="1315" y="1375" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Target_S_di" bpmnElement="Gateway_Target_S" isMarkerVisible="true">
+        <dc:Bounds x="660" y="1745" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="644" y="1686" width="86" height="53" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Target_M_di" bpmnElement="Gateway_Target_M" isMarkerVisible="true">
+        <dc:Bounds x="1315" y="1745" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_ReSplit_di" bpmnElement="Gateway_ReSplit">
+        <dc:Bounds x="1475" y="1190" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_ReJoin2_di" bpmnElement="Gateway_ReJoin2">
+        <dc:Bounds x="2055" y="1190" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Radiol_S_di" bpmnElement="Gateway_Radiol_S" isMarkerVisible="true">
+        <dc:Bounds x="1555" y="820" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1538" y="763" width="85" height="53" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Radiol_M_di" bpmnElement="Gateway_Radiol_M" isMarkerVisible="true">
+        <dc:Bounds x="1975" y="820" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Funkt_S_di" bpmnElement="Gateway_Funkt_S" isMarkerVisible="true">
+        <dc:Bounds x="1555" y="1190" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1539" y="1133" width="81" height="53" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Funkt_M_di" bpmnElement="Gateway_Funkt_M" isMarkerVisible="true">
+        <dc:Bounds x="1975" y="1190" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Monit_S_di" bpmnElement="Gateway_Monit_S" isMarkerVisible="true">
+        <dc:Bounds x="1555" y="1560" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1537" y="1510" width="86" height="40" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Monit_M_di" bpmnElement="Gateway_Monit_M" isMarkerVisible="true">
+        <dc:Bounds x="1975" y="1560" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Fortsetzen_di" bpmnElement="Gateway_Fortsetzen" isMarkerVisible="true">
+        <dc:Bounds x="2135" y="1190" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="2122" y="1155" width="77" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Progress_di" bpmnElement="Gateway_Progress" isMarkerVisible="true">
+        <dc:Bounds x="2225" y="1190" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="2213" y="1247" width="73" height="40" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Studie_S_di" bpmnElement="Gateway_Studie_S" isMarkerVisible="true">
+        <dc:Bounds x="420" y="2015" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="403" y="1953" width="86" height="53" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Studie_M_di" bpmnElement="Gateway_Studie_M" isMarkerVisible="true">
+        <dc:Bounds x="2535" y="2015" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Sonst_S_di" bpmnElement="Gateway_Sonst_S" isMarkerVisible="true">
+        <dc:Bounds x="420" y="2285" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="403" y="2227" width="97" height="53" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Sonst_M_di" bpmnElement="Gateway_Sonst_M" isMarkerVisible="true">
+        <dc:Bounds x="2535" y="2285" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_BSC_S_di" bpmnElement="Gateway_BSC_S" isMarkerVisible="true">
+        <dc:Bounds x="420" y="2655" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="401" y="2582" width="97" height="66" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_BSC_M_di" bpmnElement="Gateway_BSC_M" isMarkerVisible="true">
+        <dc:Bounds x="2535" y="2655" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_19kiq8e_di" bpmnElement="Gateway_19kiq8e">
+        <dc:Bounds x="2635" y="1190" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Weiter_di" bpmnElement="Gateway_Weiter" isMarkerVisible="true">
+        <dc:Bounds x="3160" y="1190" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="3145" y="1245" width="80" height="40" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_0g57y3w_di" bpmnElement="Event_0g57y3w">
+        <dc:Bounds x="152" y="1197" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="130" y="1240" width="83" height="40" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_1462a1h_di" bpmnElement="Event_1462a1h">
+        <dc:Bounds x="3292" y="1197" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="3263" y="1240" width="95" height="53" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DataObjectReference_PlanTB_di" bpmnElement="DataObjectReference_PlanTB">
+        <dc:Bounds x="2812" y="1295" width="36" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="2787" y="1349" width="86" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_0nwqknl_di" bpmnElement="Flow_0nwqknl">
+        <di:waypoint x="188" y="1215" />
+        <di:waypoint x="230" y="1215" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_1wezlsx" bpmnElement="Flow_1khlgzy">
-        <di:waypoint x="720" y="910" />
-        <di:waypoint x="1040" y="910" />
-        <di:waypoint x="1040" y="565" />
+      <bpmndi:BPMNEdge id="Flow_Loop_Split_di" bpmnElement="Flow_Loop_Split">
+        <di:waypoint x="280" y="1215" />
+        <di:waypoint x="320" y="1215" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_14ocju1" bpmnElement="Flow_1qfpve4">
-        <di:waypoint x="260" y="565" />
-        <di:waypoint x="260" y="790" />
-        <di:waypoint x="620" y="790" />
+      <bpmndi:BPMNEdge id="Flow_1u2qdgn_di" bpmnElement="Flow_1u2qdgn">
+        <di:waypoint x="345" y="1190" />
+        <di:waypoint x="345" y="300" />
+        <di:waypoint x="420" y="300" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_119v5ln" bpmnElement="Flow_1yinlre">
-        <di:waypoint x="720" y="780" />
-        <di:waypoint x="1040" y="780" />
-        <di:waypoint x="1040" y="565" />
+      <bpmndi:BPMNEdge id="Flow_1tnk1np_pTNM_di" bpmnElement="Flow_1tnk1np_pTNM">
+        <di:waypoint x="860" y="300" />
+        <di:waypoint x="1700" y="300" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_1lfv97m" bpmnElement="Flow_0tqhe2w">
-        <di:waypoint x="260" y="515" />
-        <di:waypoint x="260" y="410" />
-        <di:waypoint x="620" y="410" />
+      <bpmndi:BPMNEdge id="Flow_Res_Ja_di" bpmnElement="Flow_Res_Ja">
+        <di:waypoint x="470" y="300" />
+        <di:waypoint x="760" y="300" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="478" y="282" width="12" height="14" />
+        </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_1ln4kdm" bpmnElement="Flow_014jrkw">
-        <di:waypoint x="720" y="420" />
-        <di:waypoint x="1040" y="420" />
-        <di:waypoint x="1040" y="515" />
+      <bpmndi:BPMNEdge id="Flow_Res_Nein_di" bpmnElement="Flow_Res_Nein">
+        <di:waypoint x="445" y="325" />
+        <di:waypoint x="445" y="370" />
+        <di:waypoint x="2560" y="370" />
+        <di:waypoint x="2560" y="325" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="454" y="349" width="23" height="14" />
+        </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_0h5i8nj" bpmnElement="Flow_1cncnz2">
-        <di:waypoint x="260" y="565" />
-        <di:waypoint x="260" y="660" />
-        <di:waypoint x="620" y="660" />
+      <bpmndi:BPMNEdge id="Flow_Res_M_di" bpmnElement="Flow_Res_M">
+        <di:waypoint x="1800" y="300" />
+        <di:waypoint x="2535" y="300" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_1kfyvd6" bpmnElement="Flow_0t3sp60">
-        <di:waypoint x="720" y="650" />
-        <di:waypoint x="1040" y="650" />
-        <di:waypoint x="1040" y="565" />
+      <bpmndi:BPMNEdge id="Flow_pTNM_Join_di" bpmnElement="Flow_pTNM_Join">
+        <di:waypoint x="2585" y="300" />
+        <di:waypoint x="2660" y="300" />
+        <di:waypoint x="2660" y="1190" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_1jesill" bpmnElement="Flow_1u2qdgn">
-        <di:waypoint x="260" y="515" />
-        <di:waypoint x="260" y="190" />
-        <di:waypoint x="620" y="190" />
+      <bpmndi:BPMNEdge id="Flow_1cncnz2_di" bpmnElement="Flow_1cncnz2">
+        <di:waypoint x="370" y="1215" />
+        <di:waypoint x="420" y="1215" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_1gaelb6" bpmnElement="Flow_0z2ew4o">
-        <di:waypoint x="720" y="200" />
-        <di:waypoint x="1040" y="200" />
-        <di:waypoint x="1040" y="515" />
+      <bpmndi:BPMNEdge id="Flow_Blk_Ja_di" bpmnElement="Flow_Blk_Ja">
+        <di:waypoint x="470" y="1215" />
+        <di:waypoint x="500" y="1215" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="476" y="1197" width="12" height="14" />
+        </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_0i4aar4" bpmnElement="Flow_0nwqknl">
-        <di:waypoint x="208" y="540" />
-        <di:waypoint x="235" y="540" />
+      <bpmndi:BPMNEdge id="Flow_Blk_Nein_di" bpmnElement="Flow_Blk_Nein">
+        <di:waypoint x="445" y="1240" />
+        <di:waypoint x="445" y="1900" />
+        <di:waypoint x="2560" y="1900" />
+        <di:waypoint x="2560" y="1240" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="454" y="1883" width="23" height="14" />
+        </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_0di9uzk" bpmnElement="Flow_0gxbwg6">
-        <di:waypoint x="1065" y="540" />
-        <di:waypoint x="1102" y="540" />
+      <bpmndi:BPMNEdge id="Flow_Sys02_di" bpmnElement="Flow_Sys02">
+        <di:waypoint x="550" y="1215" />
+        <di:waypoint x="580" y="1215" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_0878sxm" bpmnElement="Association_19i52op">
-        <di:waypoint x="620" y="215" />
-        <di:waypoint x="428" y="274" />
+      <bpmndi:BPMNEdge id="Flow_Split_RT_di" bpmnElement="Flow_Split_RT">
+        <di:waypoint x="605" y="1190" />
+        <di:waypoint x="605" y="660" />
+        <di:waypoint x="660" y="660" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_0rzln17" bpmnElement="Association_1f06h2l">
-        <di:waypoint x="620" y="212" />
-        <di:waypoint x="338" y="276" />
+      <bpmndi:BPMNEdge id="Flow_RT_Ja_di" bpmnElement="Flow_RT_Ja">
+        <di:waypoint x="710" y="660" />
+        <di:waypoint x="760" y="660" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="718" y="642" width="12" height="14" />
+        </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_1r7t2um" bpmnElement="Association_1m1jqkd">
-        <di:waypoint x="720" y="443" />
-        <di:waypoint x="825" y="492" />
+      <bpmndi:BPMNEdge id="Flow_RT_Nein_di" bpmnElement="Flow_RT_Nein">
+        <di:waypoint x="685" y="685" />
+        <di:waypoint x="685" y="730" />
+        <di:waypoint x="1340" y="730" />
+        <di:waypoint x="1340" y="685" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="694" y="713" width="23" height="14" />
+        </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_0bqm9co" bpmnElement="Association_196uaxl">
-        <di:waypoint x="620" y="808" />
-        <di:waypoint x="598" y="820" />
+      <bpmndi:BPMNEdge id="Flow_RT_M_di" bpmnElement="Flow_RT_M">
+        <di:waypoint x="860" y="660" />
+        <di:waypoint x="1315" y="660" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_1tsvr6g" bpmnElement="Association_0vgaoy6">
-        <di:waypoint x="720" y="659" />
-        <di:waypoint x="772" y="675" />
+      <bpmndi:BPMNEdge id="Flow_RT_ReJoin_di" bpmnElement="Flow_RT_ReJoin">
+        <di:waypoint x="1365" y="660" />
+        <di:waypoint x="1420" y="660" />
+        <di:waypoint x="1420" y="1190" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_1infkc3" bpmnElement="Association_1il0ksf">
-        <di:waypoint x="720" y="213" />
-        <di:waypoint x="962" y="275" />
+      <bpmndi:BPMNEdge id="Flow_Split_Chemo_di" bpmnElement="Flow_Split_Chemo">
+        <di:waypoint x="605" y="1190" />
+        <di:waypoint x="605" y="1030" />
+        <di:waypoint x="660" y="1030" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_0l3nxw4" bpmnElement="Association_05gd8yl">
-        <di:waypoint x="700" y="460" />
-        <di:waypoint x="717" y="482" />
+      <bpmndi:BPMNEdge id="Flow_Chemo_Ja_di" bpmnElement="Flow_Chemo_Ja">
+        <di:waypoint x="710" y="1030" />
+        <di:waypoint x="760" y="1030" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="718" y="1012" width="12" height="14" />
+        </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_0neewgy" bpmnElement="Association_0osful5">
-        <di:waypoint x="620" y="664" />
-        <di:waypoint x="578" y="675" />
+      <bpmndi:BPMNEdge id="Flow_Chemo_Nein_di" bpmnElement="Flow_Chemo_Nein">
+        <di:waypoint x="685" y="1055" />
+        <di:waypoint x="685" y="1110" />
+        <di:waypoint x="1340" y="1110" />
+        <di:waypoint x="1340" y="1055" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="694" y="1094" width="23" height="14" />
+        </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_08ek0xl" bpmnElement="Association_1n4l7mk">
-        <di:waypoint x="645" y="460" />
-        <di:waypoint x="631" y="482" />
+      <bpmndi:BPMNEdge id="Flow_Chemo_M_di" bpmnElement="Flow_Chemo_M">
+        <di:waypoint x="860" y="1030" />
+        <di:waypoint x="1315" y="1030" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_01v316x" bpmnElement="Association_13zxdqj">
-        <di:waypoint x="720" y="218" />
-        <di:waypoint x="872" y="273" />
+      <bpmndi:BPMNEdge id="Flow_Chemo_ReJoin_di" bpmnElement="Flow_Chemo_ReJoin">
+        <di:waypoint x="1365" y="1030" />
+        <di:waypoint x="1420" y="1030" />
+        <di:waypoint x="1420" y="1190" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_1ahud3m" bpmnElement="Association_1gfjyjn">
-        <di:waypoint x="720" y="227" />
-        <di:waypoint x="802" y="270" />
+      <bpmndi:BPMNEdge id="Flow_Split_Immun_di" bpmnElement="Flow_Split_Immun">
+        <di:waypoint x="605" y="1240" />
+        <di:waypoint x="605" y="1400" />
+        <di:waypoint x="660" y="1400" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_0fo4ijc" bpmnElement="Association_0fwgjf3">
-        <di:waypoint x="710" y="240" />
-        <di:waypoint x="732" y="262" />
+      <bpmndi:BPMNEdge id="Flow_Immun_Ja_di" bpmnElement="Flow_Immun_Ja">
+        <di:waypoint x="710" y="1400" />
+        <di:waypoint x="760" y="1400" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="718" y="1382" width="12" height="14" />
+        </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_026krwc" bpmnElement="Association_03hn066">
-        <di:waypoint x="670" y="240" />
-        <di:waypoint x="670" y="262" />
+      <bpmndi:BPMNEdge id="Flow_Immun_Nein_di" bpmnElement="Flow_Immun_Nein">
+        <di:waypoint x="685" y="1425" />
+        <di:waypoint x="685" y="1480" />
+        <di:waypoint x="1340" y="1480" />
+        <di:waypoint x="1340" y="1425" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="694" y="1463" width="23" height="14" />
+        </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_06whd3s" bpmnElement="Association_1qeyqth">
-        <di:waypoint x="630" y="240" />
-        <di:waypoint x="608" y="262" />
+      <bpmndi:BPMNEdge id="Flow_Immun_M_di" bpmnElement="Flow_Immun_M">
+        <di:waypoint x="860" y="1400" />
+        <di:waypoint x="1315" y="1400" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_0mmrwcm" bpmnElement="Association_0affxqc">
-        <di:waypoint x="620" y="224" />
-        <di:waypoint x="518" y="272" />
+      <bpmndi:BPMNEdge id="Flow_Immun_ReJoin_di" bpmnElement="Flow_Immun_ReJoin">
+        <di:waypoint x="1365" y="1400" />
+        <di:waypoint x="1420" y="1400" />
+        <di:waypoint x="1420" y="1240" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_0en51yr" bpmnElement="Association_1qnl7vm">
-        <di:waypoint x="620" y="445" />
-        <di:waypoint x="528" y="491" />
+      <bpmndi:BPMNEdge id="Flow_Split_Target_di" bpmnElement="Flow_Split_Target">
+        <di:waypoint x="605" y="1240" />
+        <di:waypoint x="605" y="1770" />
+        <di:waypoint x="660" y="1770" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNShape id="BPMNShape_0z062d6" bpmnElement="TextAnnotation_02gcplv" bioc:stroke="#0000ff" color:border-color="#0000ff">
-        <dc:Bounds x="160" y="350" width="90" height="140" />
+      <bpmndi:BPMNEdge id="Flow_Target_Ja_di" bpmnElement="Flow_Target_Ja">
+        <di:waypoint x="710" y="1770" />
+        <di:waypoint x="760" y="1770" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="718" y="1752" width="12" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Target_Nein_di" bpmnElement="Flow_Target_Nein">
+        <di:waypoint x="685" y="1795" />
+        <di:waypoint x="685" y="1830" />
+        <di:waypoint x="1340" y="1830" />
+        <di:waypoint x="1340" y="1795" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="694" y="1813" width="23" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Target_M_di" bpmnElement="Flow_Target_M">
+        <di:waypoint x="860" y="1770" />
+        <di:waypoint x="1315" y="1770" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Target_ReJoin_di" bpmnElement="Flow_Target_ReJoin">
+        <di:waypoint x="1365" y="1770" />
+        <di:waypoint x="1420" y="1770" />
+        <di:waypoint x="1420" y="1240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Re01_di" bpmnElement="Flow_Re01">
+        <di:waypoint x="1445" y="1215" />
+        <di:waypoint x="1475" y="1215" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Split_Radiol_di" bpmnElement="Flow_Split_Radiol">
+        <di:waypoint x="1500" y="1190" />
+        <di:waypoint x="1500" y="845" />
+        <di:waypoint x="1555" y="845" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Radiol_ReJoin2_di" bpmnElement="Flow_Radiol_ReJoin2">
+        <di:waypoint x="2025" y="845" />
+        <di:waypoint x="2080" y="845" />
+        <di:waypoint x="2080" y="1190" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Radiol_Ja_di" bpmnElement="Flow_Radiol_Ja">
+        <di:waypoint x="1605" y="845" />
+        <di:waypoint x="1660" y="845" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1613" y="827" width="12" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Radiol_Nein_di" bpmnElement="Flow_Radiol_Nein">
+        <di:waypoint x="1580" y="870" />
+        <di:waypoint x="1580" y="920" />
+        <di:waypoint x="2000" y="920" />
+        <di:waypoint x="2000" y="870" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1589" y="903" width="23" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Radiol_M_di" bpmnElement="Flow_Radiol_M">
+        <di:waypoint x="1760" y="845" />
+        <di:waypoint x="1975" y="845" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Split_Funkt_di" bpmnElement="Flow_Split_Funkt">
+        <di:waypoint x="1525" y="1215" />
+        <di:waypoint x="1555" y="1215" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Funkt_ReJoin2_di" bpmnElement="Flow_Funkt_ReJoin2">
+        <di:waypoint x="2025" y="1215" />
+        <di:waypoint x="2055" y="1215" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Funkt_Ja_di" bpmnElement="Flow_Funkt_Ja">
+        <di:waypoint x="1605" y="1215" />
+        <di:waypoint x="1660" y="1215" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1613" y="1197" width="12" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Funkt_Nein_di" bpmnElement="Flow_Funkt_Nein">
+        <di:waypoint x="1580" y="1240" />
+        <di:waypoint x="1580" y="1290" />
+        <di:waypoint x="2000" y="1290" />
+        <di:waypoint x="2000" y="1240" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1589" y="1273" width="23" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Funkt_M_di" bpmnElement="Flow_Funkt_M">
+        <di:waypoint x="1760" y="1215" />
+        <di:waypoint x="1975" y="1215" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Split_Monit_di" bpmnElement="Flow_Split_Monit">
+        <di:waypoint x="1500" y="1240" />
+        <di:waypoint x="1500" y="1585" />
+        <di:waypoint x="1555" y="1585" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Monit_ReJoin2_di" bpmnElement="Flow_Monit_ReJoin2">
+        <di:waypoint x="2025" y="1585" />
+        <di:waypoint x="2080" y="1585" />
+        <di:waypoint x="2080" y="1240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Monit_Ja_di" bpmnElement="Flow_Monit_Ja">
+        <di:waypoint x="1605" y="1585" />
+        <di:waypoint x="1660" y="1585" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1613" y="1567" width="12" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Monit_Nein_di" bpmnElement="Flow_Monit_Nein">
+        <di:waypoint x="1580" y="1610" />
+        <di:waypoint x="1580" y="1670" />
+        <di:waypoint x="2000" y="1670" />
+        <di:waypoint x="2000" y="1610" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1589" y="1653" width="23" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Monit_M_di" bpmnElement="Flow_Monit_M">
+        <di:waypoint x="1810" y="1585" />
+        <di:waypoint x="1975" y="1585" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Re08_di" bpmnElement="Flow_Re08">
+        <di:waypoint x="2105" y="1215" />
+        <di:waypoint x="2135" y="1215" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Fort_Ja_di" bpmnElement="Flow_Fort_Ja">
+        <di:waypoint x="2160" y="1240" />
+        <di:waypoint x="2160" y="1860" />
+        <di:waypoint x="525" y="1860" />
+        <di:waypoint x="525" y="1240" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="2169" y="1840" width="12" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Fort_Nein_di" bpmnElement="Flow_Fort_Nein">
+        <di:waypoint x="2185" y="1215" />
+        <di:waypoint x="2225" y="1215" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="2189" y="1197" width="23" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Prog_Ja_di" bpmnElement="Flow_Prog_Ja">
+        <di:waypoint x="2250" y="1190" />
+        <di:waypoint x="2250" y="845" />
+        <di:waypoint x="2330" y="845" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="2259" y="1155" width="12" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0t3sp60_di" bpmnElement="Flow_0t3sp60">
+        <di:waypoint x="2275" y="1215" />
+        <di:waypoint x="2535" y="1215" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="2283" y="1197" width="23" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Resistenz_Join_di" bpmnElement="Flow_Resistenz_Join">
+        <di:waypoint x="2430" y="845" />
+        <di:waypoint x="2560" y="845" />
+        <di:waypoint x="2560" y="1190" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Blk_Join_di" bpmnElement="Flow_Blk_Join">
+        <di:waypoint x="2585" y="1215" />
+        <di:waypoint x="2635" y="1215" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Split_Studie_di" bpmnElement="Flow_Split_Studie">
+        <di:waypoint x="345" y="1240" />
+        <di:waypoint x="345" y="2040" />
+        <di:waypoint x="420" y="2040" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Studie_Ja_di" bpmnElement="Flow_Studie_Ja">
+        <di:waypoint x="470" y="2040" />
+        <di:waypoint x="760" y="2040" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="478" y="2022" width="12" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Studie_Nein_di" bpmnElement="Flow_Studie_Nein">
+        <di:waypoint x="445" y="2065" />
+        <di:waypoint x="445" y="2110" />
+        <di:waypoint x="2560" y="2110" />
+        <di:waypoint x="2560" y="2065" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="454" y="2093" width="23" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Studie_M_di" bpmnElement="Flow_Studie_M">
+        <di:waypoint x="860" y="2040" />
+        <di:waypoint x="2535" y="2040" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Studie_Join_di" bpmnElement="Flow_Studie_Join">
+        <di:waypoint x="2585" y="2040" />
+        <di:waypoint x="2660" y="2040" />
+        <di:waypoint x="2660" y="1240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1qfpve4_di" bpmnElement="Flow_1qfpve4">
+        <di:waypoint x="345" y="1240" />
+        <di:waypoint x="345" y="2310" />
+        <di:waypoint x="420" y="2310" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Sonst_Ja_di" bpmnElement="Flow_Sonst_Ja">
+        <di:waypoint x="470" y="2310" />
+        <di:waypoint x="760" y="2310" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="478" y="2292" width="12" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Sonst_Nein_di" bpmnElement="Flow_Sonst_Nein">
+        <di:waypoint x="445" y="2335" />
+        <di:waypoint x="445" y="2380" />
+        <di:waypoint x="2560" y="2380" />
+        <di:waypoint x="2560" y="2335" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="454" y="2361" width="23" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Sonst_M_di" bpmnElement="Flow_Sonst_M">
+        <di:waypoint x="860" y="2310" />
+        <di:waypoint x="2535" y="2310" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1yinlre_di" bpmnElement="Flow_1yinlre">
+        <di:waypoint x="2585" y="2310" />
+        <di:waypoint x="2660" y="2310" />
+        <di:waypoint x="2660" y="1240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_197q463_di" bpmnElement="Flow_197q463">
+        <di:waypoint x="345" y="1240" />
+        <di:waypoint x="345" y="2680" />
+        <di:waypoint x="420" y="2680" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_BSC_Ja_di" bpmnElement="Flow_BSC_Ja">
+        <di:waypoint x="470" y="2680" />
+        <di:waypoint x="760" y="2680" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="478" y="2662" width="12" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_BSC_Nein_di" bpmnElement="Flow_BSC_Nein">
+        <di:waypoint x="445" y="2705" />
+        <di:waypoint x="445" y="2750" />
+        <di:waypoint x="2560" y="2750" />
+        <di:waypoint x="2560" y="2705" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="454" y="2731" width="23" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_BSC_M_di" bpmnElement="Flow_BSC_M">
+        <di:waypoint x="860" y="2680" />
+        <di:waypoint x="2535" y="2680" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1khlgzy_di" bpmnElement="Flow_1khlgzy">
+        <di:waypoint x="2585" y="2680" />
+        <di:waypoint x="2660" y="2680" />
+        <di:waypoint x="2660" y="1240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0gxbwg6_di" bpmnElement="Flow_0gxbwg6">
+        <di:waypoint x="2685" y="1215" />
+        <di:waypoint x="2760" y="1215" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_TB_PG_di" bpmnElement="Flow_TB_PG">
+        <di:waypoint x="2860" y="1215" />
+        <di:waypoint x="2960" y="1215" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_PG_Weiter_di" bpmnElement="Flow_PG_Weiter">
+        <di:waypoint x="3060" y="1215" />
+        <di:waypoint x="3160" y="1215" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Weiter_Loop_di" bpmnElement="Flow_Weiter_Loop">
+        <di:waypoint x="3185" y="1190" />
+        <di:waypoint x="3185" y="60" />
+        <di:waypoint x="255" y="60" />
+        <di:waypoint x="255" y="1190" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="3194" y="1165" width="12" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Weiter_Ende_di" bpmnElement="Flow_Weiter_Ende">
+        <di:waypoint x="3210" y="1215" />
+        <di:waypoint x="3292" y="1215" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="3237" y="1197" width="23" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="Participant_Patient_di" bpmnElement="Participant_Patient" isHorizontal="true">
+        <dc:Bounds x="60" y="2860" width="3700" height="360" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_Pat_Start_di" bpmnElement="Event_Pat_Start">
+        <dc:Bounds x="182" y="3022" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="158" y="3062" width="85" height="40" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Pat_Loop_di" bpmnElement="Gateway_Pat_Loop" isMarkerVisible="true">
+        <dc:Bounds x="250" y="3015" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Pat_Studie_S_di" bpmnElement="Gateway_Pat_Studie_S" isMarkerVisible="true">
+        <dc:Bounds x="430" y="3015" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="400" y="2976" width="110" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_Pat_Einwilligung_di" bpmnElement="Activity_Pat_Einwilligung">
+        <dc:Bounds x="1370" y="3000" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Pat_Studie_M_di" bpmnElement="Gateway_Pat_Studie_M" isMarkerVisible="true">
+        <dc:Bounds x="1535" y="3015" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Pat_Split_di" bpmnElement="Gateway_Pat_Split">
+        <dc:Bounds x="1625" y="3015" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_Pat_Beschwerden_di" bpmnElement="Activity_Pat_Beschwerden">
+        <dc:Bounds x="1850" y="3100" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Pat_Join_di" bpmnElement="Gateway_Pat_Join">
+        <dc:Bounds x="2675" y="3015" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_Pat_Gespraech_di" bpmnElement="Activity_Pat_Gespraech">
+        <dc:Bounds x="3120" y="3000" width="100" height="80" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_0kxyph2" bpmnElement="TextAnnotation_1asddeq" bioc:stroke="#000000" color:border-color="#000000">
-        <dc:Bounds x="750" y="790" width="185" height="111" />
+      <bpmndi:BPMNShape id="Gateway_Pat_Weiter_di" bpmnElement="Gateway_Pat_Weiter" isMarkerVisible="true">
+        <dc:Bounds x="3275" y="3015" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="3242" y="2984" width="115" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_Pat_Ende_di" bpmnElement="Event_Pat_Ende">
+        <dc:Bounds x="3392" y="3022" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="3380" y="3062" width="60" height="40" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_10yzvbq_di" bpmnElement="Activity_10yzvbq">
+        <dc:Bounds x="1750" y="2900" width="100" height="80" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_1vddz0f" bpmnElement="TextAnnotation_1ltbheu" bioc:stroke="#0000ff" color:border-color="#0000ff">
-        <dc:Bounds x="1070" y="350" width="120" height="140" />
+      <bpmndi:BPMNEdge id="Flow_Pat_01_di" bpmnElement="Flow_Pat_01">
+        <di:waypoint x="218" y="3040" />
+        <di:waypoint x="250" y="3040" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Pat_Weiter_Ja_di" bpmnElement="Flow_Pat_Weiter_Ja">
+        <di:waypoint x="3300" y="3065" />
+        <di:waypoint x="3300" y="3200" />
+        <di:waypoint x="275" y="3200" />
+        <di:waypoint x="275" y="3065" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="3306" y="3075" width="18" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Pat_02_di" bpmnElement="Flow_Pat_02">
+        <di:waypoint x="300" y="3040" />
+        <di:waypoint x="430" y="3040" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Pat_Studie_Ja_di" bpmnElement="Flow_Pat_Studie_Ja">
+        <di:waypoint x="480" y="3040" />
+        <di:waypoint x="1370" y="3040" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="488" y="3022" width="18" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Pat_Studie_Nein_di" bpmnElement="Flow_Pat_Studie_Nein">
+        <di:waypoint x="455" y="3065" />
+        <di:waypoint x="455" y="3110" />
+        <di:waypoint x="1560" y="3110" />
+        <di:waypoint x="1560" y="3065" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="463" y="3093" width="24" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Pat_04_di" bpmnElement="Flow_Pat_04">
+        <di:waypoint x="1470" y="3040" />
+        <di:waypoint x="1535" y="3040" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Pat_05_di" bpmnElement="Flow_Pat_05">
+        <di:waypoint x="1585" y="3040" />
+        <di:waypoint x="1625" y="3040" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Pat_06_di" bpmnElement="Flow_Pat_06">
+        <di:waypoint x="1650" y="3015" />
+        <di:waypoint x="1650" y="2940" />
+        <di:waypoint x="1750" y="2940" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Pat_08_di" bpmnElement="Flow_Pat_08">
+        <di:waypoint x="1650" y="3065" />
+        <di:waypoint x="1650" y="3140" />
+        <di:waypoint x="1850" y="3140" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Pat_09_di" bpmnElement="Flow_Pat_09">
+        <di:waypoint x="1950" y="3140" />
+        <di:waypoint x="2700" y="3140" />
+        <di:waypoint x="2700" y="3065" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1j5skzq_di" bpmnElement="Flow_1j5skzq">
+        <di:waypoint x="1850" y="2940" />
+        <di:waypoint x="2700" y="2940" />
+        <di:waypoint x="2700" y="3015" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Pat_10_di" bpmnElement="Flow_Pat_10">
+        <di:waypoint x="2725" y="3040" />
+        <di:waypoint x="3120" y="3040" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Pat_11_di" bpmnElement="Flow_Pat_11">
+        <di:waypoint x="3220" y="3040" />
+        <di:waypoint x="3275" y="3040" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_Pat_Weiter_Nein_di" bpmnElement="Flow_Pat_Weiter_Nein">
+        <di:waypoint x="3325" y="3040" />
+        <di:waypoint x="3392" y="3040" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="3341" y="3022" width="24" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="Participant_Hausarzt_di" bpmnElement="Participant_Hausarzt" isHorizontal="true">
+        <dc:Bounds x="60" y="3290" width="3700" height="350" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_HA_Start_di" bpmnElement="Event_HA_Start">
+        <dc:Bounds x="182" y="3442" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="158" y="3482" width="85" height="40" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_HA_Loop_di" bpmnElement="Gateway_HA_Loop" isMarkerVisible="true">
+        <dc:Bounds x="250" y="3435" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_HA_Split_di" bpmnElement="Gateway_HA_Split">
+        <dc:Bounds x="340" y="3435" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_HA_Pall_S_di" bpmnElement="Gateway_HA_Pall_S" isMarkerVisible="true">
+        <dc:Bounds x="430" y="3345" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="400" y="3316" width="110" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_HA_AAPV_di" bpmnElement="Activity_HA_AAPV">
+        <dc:Bounds x="760" y="3330" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_HA_Pall_M_di" bpmnElement="Gateway_HA_Pall_M" isMarkerVisible="true">
+        <dc:Bounds x="2220" y="3345" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_HA_Mitbetreuung_di" bpmnElement="Activity_HA_Mitbetreuung">
+        <dc:Bounds x="1850" y="3500" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_HA_Join_di" bpmnElement="Gateway_HA_Join">
+        <dc:Bounds x="2375" y="3435" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_HA_Arztbrief_di" bpmnElement="Activity_HA_Arztbrief">
+        <dc:Bounds x="3450" y="3420" width="100" height="80" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNEdge id="DataInputAssociation_0mvpvoj_di" bpmnElement="DataInputAssociation_0mvpvoj">
-        <di:waypoint x="370" y="565" />
-        <di:waypoint x="370" y="900" />
-        <di:waypoint x="620" y="900" />
+      <bpmndi:BPMNShape id="Gateway_HA_Weiter_di" bpmnElement="Gateway_HA_Weiter" isMarkerVisible="true">
+        <dc:Bounds x="3585" y="3435" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="3552" y="3403" width="115" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_HA_Ende_di" bpmnElement="Event_HA_Ende">
+        <dc:Bounds x="3702" y="3442" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="3690" y="3482" width="60" height="40" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_HA_01_di" bpmnElement="Flow_HA_01">
+        <di:waypoint x="218" y="3460" />
+        <di:waypoint x="250" y="3460" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="DataInputAssociation_1svlhbp_di" bpmnElement="DataInputAssociation_1svlhbp">
-        <di:waypoint x="370" y="565" />
-        <di:waypoint x="370" y="770" />
-        <di:waypoint x="620" y="770" />
+      <bpmndi:BPMNEdge id="Flow_HA_Weiter_Ja_di" bpmnElement="Flow_HA_Weiter_Ja">
+        <di:waypoint x="3610" y="3485" />
+        <di:waypoint x="3610" y="3615" />
+        <di:waypoint x="275" y="3615" />
+        <di:waypoint x="275" y="3485" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="3616" y="3495" width="18" height="14" />
+        </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="DataInputAssociation_0a47686_di" bpmnElement="DataInputAssociation_0a47686">
-        <di:waypoint x="370" y="515" />
-        <di:waypoint x="370" y="430" />
-        <di:waypoint x="620" y="430" />
+      <bpmndi:BPMNEdge id="Flow_HA_02_di" bpmnElement="Flow_HA_02">
+        <di:waypoint x="300" y="3460" />
+        <di:waypoint x="340" y="3460" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="DataInputAssociation_1pwok00_di" bpmnElement="DataInputAssociation_1pwok00">
-        <di:waypoint x="370" y="565" />
-        <di:waypoint x="370" y="640" />
-        <di:waypoint x="620" y="640" />
+      <bpmndi:BPMNEdge id="Flow_HA_03_di" bpmnElement="Flow_HA_03">
+        <di:waypoint x="365" y="3435" />
+        <di:waypoint x="365" y="3370" />
+        <di:waypoint x="430" y="3370" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="DataInputAssociation_0zef1um_di" bpmnElement="DataInputAssociation_0zef1um">
-        <di:waypoint x="370" y="515" />
-        <di:waypoint x="370" y="210" />
-        <di:waypoint x="620" y="210" />
+      <bpmndi:BPMNEdge id="Flow_HA_06_di" bpmnElement="Flow_HA_06">
+        <di:waypoint x="365" y="3485" />
+        <di:waypoint x="365" y="3540" />
+        <di:waypoint x="1850" y="3540" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_1pft8s8" bpmnElement="Association_0348d32">
-        <di:waypoint x="720" y="801" />
-        <di:waypoint x="750" y="815" />
+      <bpmndi:BPMNEdge id="Flow_HA_Pall_Ja_di" bpmnElement="Flow_HA_Pall_Ja">
+        <di:waypoint x="480" y="3370" />
+        <di:waypoint x="760" y="3370" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="488" y="3352" width="18" height="14" />
+        </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_06pq1c8" bpmnElement="Association_0m4nli6">
-        <di:waypoint x="249" y="526" />
-        <di:waypoint x="225" y="490" />
+      <bpmndi:BPMNEdge id="Flow_HA_Pall_Nein_di" bpmnElement="Flow_HA_Pall_Nein">
+        <di:waypoint x="455" y="3395" />
+        <di:waypoint x="455" y="3450" />
+        <di:waypoint x="2245" y="3450" />
+        <di:waypoint x="2245" y="3395" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="463" y="3433" width="24" height="14" />
+        </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_1fv89qv" bpmnElement="Association_1sv6uxf">
-        <di:waypoint x="1046" y="521" />
-        <di:waypoint x="1070" y="463" />
+      <bpmndi:BPMNEdge id="Flow_HA_04_di" bpmnElement="Flow_HA_04">
+        <di:waypoint x="860" y="3370" />
+        <di:waypoint x="2220" y="3370" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_HA_05_di" bpmnElement="Flow_HA_05">
+        <di:waypoint x="2270" y="3370" />
+        <di:waypoint x="2400" y="3370" />
+        <di:waypoint x="2400" y="3435" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_HA_07_di" bpmnElement="Flow_HA_07">
+        <di:waypoint x="1950" y="3540" />
+        <di:waypoint x="2400" y="3540" />
+        <di:waypoint x="2400" y="3485" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_HA_08_di" bpmnElement="Flow_HA_08">
+        <di:waypoint x="2425" y="3460" />
+        <di:waypoint x="3450" y="3460" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_HA_09_di" bpmnElement="Flow_HA_09">
+        <di:waypoint x="3550" y="3460" />
+        <di:waypoint x="3585" y="3460" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_HA_Weiter_Nein_di" bpmnElement="Flow_HA_Weiter_Nein">
+        <di:waypoint x="3635" y="3460" />
+        <di:waypoint x="3702" y="3460" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="3651" y="3442" width="24" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="TextAnnotation_Ref_Resektion_di" bpmnElement="TextAnnotation_Ref_Resektion">
+        <dc:Bounds x="745" y="174" width="300" height="57" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Ref_pTNM_di" bpmnElement="TextAnnotation_Ref_pTNM">
+        <dc:Bounds x="1685" y="204" width="240" height="40" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Ref_RT_di" bpmnElement="TextAnnotation_Ref_RT">
+        <dc:Bounds x="745" y="534" width="300" height="57" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Ref_Chemo_di" bpmnElement="TextAnnotation_Ref_Chemo">
+        <dc:Bounds x="745" y="874" width="420" height="86" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Ref_Immun_di" bpmnElement="TextAnnotation_Ref_Immun">
+        <dc:Bounds x="745" y="1274" width="420" height="57" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Ref_Target_di" bpmnElement="TextAnnotation_Ref_Target">
+        <dc:Bounds x="745" y="1629" width="420" height="72" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Ref_Radiol_di" bpmnElement="TextAnnotation_Ref_Radiol">
+        <dc:Bounds x="1645" y="940" width="300" height="57" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Ref_Funkt_di" bpmnElement="TextAnnotation_Ref_Funkt">
+        <dc:Bounds x="1645" y="1310" width="200" height="40" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Ref_Monitoring_di" bpmnElement="TextAnnotation_Ref_Monitoring">
+        <dc:Bounds x="1645" y="1470" width="220" height="43" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Ref_Resistenz_di" bpmnElement="TextAnnotation_Ref_Resistenz">
+        <dc:Bounds x="2315" y="917" width="210" height="43" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Ref_Studie_di" bpmnElement="TextAnnotation_Ref_Studie">
+        <dc:Bounds x="745" y="2120" width="420" height="43" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Ref_Sonstige_di" bpmnElement="TextAnnotation_Ref_Sonstige">
+        <dc:Bounds x="745" y="2410" width="135" height="57" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Ref_TB_di" bpmnElement="TextAnnotation_Ref_TB">
+        <dc:Bounds x="2700" y="1413" width="190" height="100" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Ref_PG_di" bpmnElement="TextAnnotation_Ref_PG">
+        <dc:Bounds x="2945" y="1355" width="210" height="57" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Info_Radiol_di" bpmnElement="TextAnnotation_Info_Radiol">
+        <dc:Bounds x="1645" y="690" width="320" height="72" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Info_Funkt_di" bpmnElement="TextAnnotation_Info_Funkt" bioc:stroke="#ffae00" bioc:fill="#ff7b00" color:background-color="#ff7b00" color:border-color="#ffae00">
+        <dc:Bounds x="1645" y="1072" width="220" height="57" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Info_Resistenz_di" bpmnElement="TextAnnotation_Info_Resistenz">
+        <dc:Bounds x="2315" y="710" width="210" height="72" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Info_Studie_di" bpmnElement="TextAnnotation_Info_Studie" bioc:stroke="#ffa200" bioc:fill="#ff7b00" color:background-color="#ff7b00" color:border-color="#ffa200">
+        <dc:Bounds x="745" y="1930" width="420" height="43" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Info_Sonstige_di" bpmnElement="TextAnnotation_Info_Sonstige">
+        <dc:Bounds x="760" y="2190" width="300" height="43" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_Info_TB_di" bpmnElement="TextAnnotation_Info_TB">
+        <dc:Bounds x="2740" y="1080" width="185" height="57" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_0nphrwg_di" bpmnElement="TextAnnotation_0nphrwg" bioc:stroke="#ff0000" color:border-color="#ff0000">
+        <dc:Bounds x="960" y="1960" width="100" height="72" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="BPMNShape_1mtyxaj" bpmnElement="TextAnnotation_1f4gt45" bioc:stroke="#ff0000" color:border-color="#ff0000">
+        <dc:Bounds x="1230" y="2910" width="100" height="72" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="BPMNShape_1req4r4" bpmnElement="TextAnnotation_10nl3mc" bioc:stroke="#ff0000" color:border-color="#ff0000">
+        <dc:Bounds x="890" y="3300" width="100" height="43" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="BPMNShape_1x784wa" bpmnElement="TextAnnotation_0dz02g8" bioc:stroke="#ffae00" bioc:fill="#ff7b00" color:background-color="#ff7b00" color:border-color="#ffae00">
+        <dc:Bounds x="2940" y="1079" width="220" height="43" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="DataInputAssociation_Activity_1tnk1np_di" bpmnElement="DataInputAssociation_Activity_1tnk1np">
+        <di:waypoint x="216" y="1320" />
+        <di:waypoint x="398" y="1320" />
+        <di:waypoint x="398" y="332" />
+        <di:waypoint x="760" y="332" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DataInputAssociation_Activity_0vb4x4m_di" bpmnElement="DataInputAssociation_Activity_0vb4x4m">
+        <di:waypoint x="216" y="1320" />
+        <di:waypoint x="398" y="1320" />
+        <di:waypoint x="398" y="692" />
+        <di:waypoint x="760" y="692" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DataInputAssociation_Activity_Chemo_di" bpmnElement="DataInputAssociation_Activity_Chemo">
+        <di:waypoint x="216" y="1320" />
+        <di:waypoint x="398" y="1320" />
+        <di:waypoint x="398" y="1062" />
+        <di:waypoint x="760" y="1062" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DataInputAssociation_Activity_Immun_di" bpmnElement="DataInputAssociation_Activity_Immun">
+        <di:waypoint x="216" y="1320" />
+        <di:waypoint x="398" y="1320" />
+        <di:waypoint x="398" y="1432" />
+        <di:waypoint x="760" y="1432" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DataInputAssociation_Activity_Target_di" bpmnElement="DataInputAssociation_Activity_Target">
+        <di:waypoint x="216" y="1320" />
+        <di:waypoint x="398" y="1320" />
+        <di:waypoint x="398" y="1802" />
+        <di:waypoint x="760" y="1802" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DataInputAssociation_Activity_Studie_di" bpmnElement="DataInputAssociation_Activity_Studie">
+        <di:waypoint x="216" y="1320" />
+        <di:waypoint x="398" y="1320" />
+        <di:waypoint x="398" y="2072" />
+        <di:waypoint x="760" y="2072" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DataInputAssociation_Activity_1mvnvbc_di" bpmnElement="DataInputAssociation_Activity_1mvnvbc">
+        <di:waypoint x="216" y="1320" />
+        <di:waypoint x="398" y="1320" />
+        <di:waypoint x="398" y="2342" />
+        <di:waypoint x="760" y="2342" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DataInputAssociation_Activity_1vyn60u_di" bpmnElement="DataInputAssociation_Activity_1vyn60u">
+        <di:waypoint x="216" y="1320" />
+        <di:waypoint x="398" y="1320" />
+        <di:waypoint x="398" y="2712" />
+        <di:waypoint x="760" y="2712" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DataOutputAssociation_TB_di" bpmnElement="DataOutputAssociation_TB">
+        <di:waypoint x="2830" y="1260" />
+        <di:waypoint x="2830" y="1295" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="MessageFlow_Beschwerden_HA_di" bpmnElement="MessageFlow_Beschwerden_HA">
+        <di:waypoint x="1900" y="3180" />
+        <di:waypoint x="1900" y="3500" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1906" y="3245" width="90" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_18zv2tw_di" bpmnElement="Flow_18zv2tw">
+        <di:waypoint x="810" y="2720" />
+        <di:waypoint x="810" y="3330" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0uvj0bl_di" bpmnElement="Flow_0uvj0bl">
+        <di:waypoint x="1420" y="3000" />
+        <di:waypoint x="1420" y="2070" />
+        <di:waypoint x="860" y="2070" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1lkvypt_di" bpmnElement="Flow_1lkvypt">
+        <di:waypoint x="860" y="2060" />
+        <di:waypoint x="1440" y="2060" />
+        <di:waypoint x="1440" y="3000" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0vgsjp2_di" bpmnElement="Flow_0vgsjp2">
+        <di:waypoint x="1900" y="3100" />
+        <di:waypoint x="1900" y="1610" />
+        <di:waypoint x="1810" y="1610" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1nt8wvv_di" bpmnElement="Flow_1nt8wvv">
+        <di:waypoint x="1900" y="3100" />
+        <di:waypoint x="1900" y="1230" />
+        <di:waypoint x="1760" y="1230" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_07ngi5e_di" bpmnElement="Flow_07ngi5e">
+        <di:waypoint x="1900" y="3100" />
+        <di:waypoint x="1900" y="860" />
+        <di:waypoint x="1760" y="860" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Ref_Resektion_di" bpmnElement="Association_Ref_Resektion">
+        <di:waypoint x="810" y="260" />
+        <di:waypoint x="810" y="231" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Ref_pTNM_di" bpmnElement="Association_Ref_pTNM">
+        <di:waypoint x="1750" y="260" />
+        <di:waypoint x="1750" y="244" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Ref_RT_di" bpmnElement="Association_Ref_RT">
+        <di:waypoint x="810" y="620" />
+        <di:waypoint x="810" y="591" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Ref_Chemo_di" bpmnElement="Association_Ref_Chemo">
+        <di:waypoint x="810" y="990" />
+        <di:waypoint x="810" y="960" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Ref_Immun_di" bpmnElement="Association_Ref_Immun">
+        <di:waypoint x="810" y="1360" />
+        <di:waypoint x="810" y="1331" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Ref_Target_di" bpmnElement="Association_Ref_Target">
+        <di:waypoint x="810" y="1730" />
+        <di:waypoint x="810" y="1701" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Ref_Radiol_di" bpmnElement="Association_Ref_Radiol">
+        <di:waypoint x="1710" y="885" />
+        <di:waypoint x="1710" y="940" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Ref_Funkt_di" bpmnElement="Association_Ref_Funkt">
+        <di:waypoint x="1710" y="1255" />
+        <di:waypoint x="1710" y="1310" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Ref_Monitoring_di" bpmnElement="Association_Ref_Monitoring">
+        <di:waypoint x="1735" y="1545" />
+        <di:waypoint x="1735" y="1513" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Ref_Resistenz_di" bpmnElement="Association_Ref_Resistenz">
+        <di:waypoint x="2380" y="885" />
+        <di:waypoint x="2380" y="917" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Ref_Studie_di" bpmnElement="Association_Ref_Studie">
+        <di:waypoint x="810" y="2080" />
+        <di:waypoint x="810" y="2120" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Ref_Sonstige_di" bpmnElement="Association_Ref_Sonstige">
+        <di:waypoint x="810" y="2350" />
+        <di:waypoint x="810" y="2410" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Ref_TB_di" bpmnElement="Association_Ref_TB">
+        <di:waypoint x="2765" y="1254" />
+        <di:waypoint x="2765" y="1413" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Ref_PG_di" bpmnElement="Association_Ref_PG">
+        <di:waypoint x="3010" y="1255" />
+        <di:waypoint x="3010" y="1355" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Info_Radiol_di" bpmnElement="Association_Info_Radiol">
+        <di:waypoint x="1710" y="805" />
+        <di:waypoint x="1710" y="762" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Info_Funkt_di" bpmnElement="Association_Info_Funkt">
+        <di:waypoint x="1710" y="1175" />
+        <di:waypoint x="1710" y="1129" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Info_Resistenz_di" bpmnElement="Association_Info_Resistenz">
+        <di:waypoint x="2380" y="805" />
+        <di:waypoint x="2380" y="782" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Info_Studie_di" bpmnElement="Association_Info_Studie">
+        <di:waypoint x="810" y="2000" />
+        <di:waypoint x="810" y="1973" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Info_Sonstige_di" bpmnElement="Association_Info_Sonstige">
+        <di:waypoint x="810" y="2270" />
+        <di:waypoint x="810" y="2233" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_Info_TB_di" bpmnElement="Association_Info_TB">
+        <di:waypoint x="2808" y="1175" />
+        <di:waypoint x="2806" y="1137" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_0ay42wd_di" bpmnElement="Association_0ay42wd">
+        <di:waypoint x="860" y="2025" />
+        <di:waypoint x="960" y="1995" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_01ewg8v_di" bpmnElement="Association_01ewg8v">
+        <di:waypoint x="1321" y="2982" />
+        <di:waypoint x="1370" y="3026" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_1avnr2o_di" bpmnElement="Association_1avnr2o">
+        <di:waypoint x="890" y="3340" />
+        <di:waypoint x="860" y="3352" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_1omlvaj_di" bpmnElement="Association_1omlvaj">
+        <di:waypoint x="3005" y="1122" />
+        <di:waypoint x="2860" y="1190" />
       </bpmndi:BPMNEdge>
     </bpmndi:BPMNPlane>
   </bpmndi:BPMNDiagram>
