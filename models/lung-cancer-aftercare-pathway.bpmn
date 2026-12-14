@@ -19,10 +19,10 @@
     <bpmn2:textAnnotation id="TextAnnotation_0qmicxk">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">Medikationsplan ggf. aus ePA abrufen, falls
-Zugriffs-berechtigung durch Patient nicht entzogen</i18n:translation>
+Zugriffs-berechtigung durch Patient:in nicht entzogen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Medikationsplan ggf. aus ePA abrufen, falls
-Zugriffs-berechtigung durch Patient nicht entzogen</bpmn2:text>
+Zugriffs-berechtigung durch Patient:in nicht entzogen</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_1gi9dkd">
       <bpmn2:extensionElements>
@@ -73,9 +73,9 @@ Symptomen und Nachsorgeplan</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_073gqs1">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="de">Z.B. Dokument mit QR-Code für Patient</i18n:translation>
+        <i18n:translation target="@text" lang="de">Z.B. Dokument mit QR-Code für Patient:in</i18n:translation>
       </bpmn2:extensionElements>
-      <bpmn2:text>Z.B. Dokument mit QR-Code für Patient</bpmn2:text>
+      <bpmn2:text>Z.B. Dokument mit QR-Code für Patient:in</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_1ek9j74">
       <bpmn2:extensionElements>
@@ -123,9 +123,9 @@ Rauchstopp-Zeitpunkt, Pack-Years (optional, keine klinische Relevanz)</bpmn2:tex
   </bpmn2:collaboration>
   <bpmn2:process id="Process_lung-cancer-aftercare-pathway" name="Lungenkrebs Teilpfad Nachsorge" isExecutable="false">
     <bpmn2:laneSet id="LaneSet_0cbd6qk">
-      <bpmn2:lane id="Lane_0jp9v0c" name="Nachsorger (Hausarzt / Niedergelassene Pulmologen / Onkologen)">
+      <bpmn2:lane id="Lane_0jp9v0c" name="Nachsorgende Praxis (hausärztlich, pneumologisch, onkologisch)">
         <bpmn2:extensionElements>
-          <i18n:translation lang="de">Nachsorger (Hausarzt / Niedergelassene Pulmologen / Onkologen)</i18n:translation>
+          <i18n:translation lang="de">Nachsorgende Praxis (hausärztlich, pneumologisch, onkologisch)</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:flowNodeRef>Activity_0nwl5wt</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Activity_0m3qr65</bpmn2:flowNodeRef>
@@ -156,9 +156,9 @@ Rauchstopp-Zeitpunkt, Pack-Years (optional, keine klinische Relevanz)</bpmn2:tex
         <bpmn2:flowNodeRef>Gateway_06y9iu2</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Gateway_0g6v69y</bpmn2:flowNodeRef>
       </bpmn2:lane>
-      <bpmn2:lane id="Lane_0agggag" name="Patient">
+      <bpmn2:lane id="Lane_0agggag" name="Patient:in">
         <bpmn2:extensionElements>
-          <i18n:translation lang="de">Patient</i18n:translation>
+          <i18n:translation lang="de">Patient:in</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:flowNodeRef>Event_0tfriws</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Activity_1n9pq6v</bpmn2:flowNodeRef>
@@ -296,9 +296,9 @@ zustand oder Beschwerden</i18n:translation>
       <bpmn2:incoming>Flow_0evmvoo</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0dba7eu</bpmn2:outgoing>
     </bpmn2:exclusiveGateway>
-    <bpmn2:exclusiveGateway id="Gateway_1wtdudc" name="Patient bereits in Nachsorge aufgenommen?">
+    <bpmn2:exclusiveGateway id="Gateway_1wtdudc" name="Patient:in bereits in Nachsorge aufgenommen?">
       <bpmn2:extensionElements>
-        <i18n:translation lang="de">Patient bereits in Nachsorge aufgenommen?</i18n:translation>
+        <i18n:translation lang="de">Patient:in bereits in Nachsorge aufgenommen?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_19qpjlh</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0zgp4r2</bpmn2:outgoing>
@@ -320,9 +320,9 @@ vereinbaren</i18n:translation>
       <bpmn2:incoming>Flow_0c8lenn</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0c39xrp</bpmn2:outgoing>
     </bpmn2:task>
-    <bpmn2:startEvent id="Event_0tfriws" name="Patient nach kurativer Therapie">
+    <bpmn2:startEvent id="Event_0tfriws" name="Patient:in nach kurativer Therapie">
       <bpmn2:extensionElements>
-        <i18n:translation lang="de">Patient nach kurativer Therapie</i18n:translation>
+        <i18n:translation lang="de">Patient:in nach kurativer Therapie</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:outgoing>Flow_0c8lenn</bpmn2:outgoing>
     </bpmn2:startEvent>
@@ -389,9 +389,9 @@ vereinbaren</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_0pwmyrz" />
-    <bpmn2:task id="Activity_10xvgu6" name="Patient&#10;aufnehmen">
+    <bpmn2:task id="Activity_10xvgu6" name="Patient:in&#10;aufnehmen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="de">Patient
+        <i18n:translation lang="de">Patient:in
 aufnehmen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0zgp4r2</bpmn2:incoming>
@@ -468,11 +468,11 @@ Langzeitüberlebender</i18n:translation>
         <i18n:translation lang="de">eRezept (TI)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataStoreReference>
-    <bpmn2:dataObjectReference id="DataObjectReference_0n5pk32" name="Überweisung&#10;          Radiologe/&#10;          Internist&#10;          (Papier)" dataObjectRef="DataObject_0fx5nzd">
+    <bpmn2:dataObjectReference id="DataObjectReference_0n5pk32" name="Überweisung&#10;          Radiologie/&#10;          Innere Medizin&#10;          (Papier)" dataObjectRef="DataObject_0fx5nzd">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Überweisung
-          Radiologe/
-          Internist
+          Radiologie/
+          Innere Medizin
           (Papier)</i18n:translation>
         <i18n:translation lang="en">Überweisung
 Radiologe/
