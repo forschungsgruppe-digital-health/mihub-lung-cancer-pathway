@@ -2,14 +2,14 @@
 English translation of `abnahme-protokoll-bpmn-patientenpfad.md` (German is the original/authoritative source).
 Provided for reference; keep both language versions in sync and at the same version.
 Status: draft — not final, likely to change. Change history: docs/governance/CHANGELOG.md.
-Basis (criteria & rationale): abnahme-checkliste-bpmn-patientenpfad.en.md (instrument v0.3.1),
+Basis (criteria & rationale): abnahme-checkliste-bpmn-patientenpfad.en.md (instrument v0.4.0),
 abnahme-handout-bpmn-patientenpfad.en.md
-Protocol template version: 1.0 | Language: EN (criteria basis: instrument v0.3.1)
+Protocol template version: 1.0 | Language: EN (criteria basis: instrument v0.4.0)
 -->
 
 # Acceptance-Test Protocol — BPMN-modelled patient pathway
 
-*To be filled in during the acceptance-test meeting. Criteria basis: Instrument v0.3.1 (IDs identical). If a criterion is unclear, see the handout.*
+*To be filled in during the acceptance-test meeting. Criteria basis: Instrument v0.4.0 (IDs identical). If a criterion is unclear, see the handout.*
 
 ## 0. General data
 
@@ -20,7 +20,8 @@ Protocol template version: 1.0 | Language: EN (criteria basis: instrument v0.3.1
 | Artifact / repository link | |
 | Target conformance class | ☐ Descriptive ☐ Analytic ☐ Common Executable |
 | Date / location of acceptance test | |
-| Criteria basis | Acceptance-test instrument v0.3.1 |
+| Procedure | ☐ Meeting ☐ Commenting procedure (deadline: ____) |
+| Criteria basis | Acceptance-test instrument v0.4.0 |
 | Protocol ID | |
 
 ### Participants
@@ -130,6 +131,6 @@ _____________________________________________________________
 - ☐ Model export / diagram (file, version)
 - ☐ Soundness / analysis report (tool, date)
 - ☐ Minutes of the clinical validation session(s) (evidence for SEM-6)
-- ☐ Acceptance-test instrument v0.3.1 · ☐ accompanying handout
+- ☐ Acceptance-test instrument v0.4.0 · ☐ accompanying handout
 
 *This protocol documents a single acceptance test. Earlier acceptance tests of the same pathway are retained as separate protocols (version traceability).*

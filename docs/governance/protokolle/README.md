@@ -2,23 +2,28 @@
 
 Dieser Ordner hält fest, was zur Abnahme der einzelnen Modelle dokumentiert ist
 ([#144](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/144)).
+Er ist Teil des Release-Archivs.
 
-**Regeln**
+## Konventionen
 
-- Keine personenbezogenen Angaben und keine Namen von Einrichtungen der Partner. Beteiligte werden nur nach Rolle und Zahl genannt.
-- Jede Datei nennt Modell, Version, Verfahren, Kriteriengrundlage, Ergebnis je Kriterium und die Quelle.
-- Ein Übertrag aus der Projektdokumentation ist als solcher gekennzeichnet. Die Entscheidung über eine Abnahme treffen Menschen, kein Werkzeug und kein Agent (`AGENTS.md`).
-- Neue Abnahmetests nutzen die Vorlage [`../abnahme-protokoll-bpmn-patientenpfad.md`](../abnahme-protokoll-bpmn-patientenpfad.md) (Kriteriengrundlage v0.3.1).
+- **Ablage:** eine Datei je Modell und Abnahme in diesem Ordner. Abgeschlossene Abnahmen heißen `JJJJ-MM-TT-<phase>.md` mit dem Datum der Entscheidung, Skelette heißen `<phase>.md`.
+- **Keine Namen, keine Unterschriften.** Beteiligte werden nur mit Organisation und Funktion genannt.
+- **Pflichtangaben:** Modell, Version mit Commit, Verfahren (Termin oder Kommentierungsverfahren mit Frist), Kriteriengrundlage, Ergebnis je Kriterium, Auswertung der drei Gates, Auflagen mit Maßnahme, Verantwortung und Frist, Entscheidung, Quelle.
+- **Kriteriengrundlage:** [Abnahmetest-Instrument v0.4.0](../abnahme-checkliste-bpmn-patientenpfad.md), Verfahren und Nachweise nach § 3a. Vorlage für Termine: [`../abnahme-protokoll-bpmn-patientenpfad.md`](../abnahme-protokoll-bpmn-patientenpfad.md).
+- **Die Entscheidung treffen Menschen.** Werkzeuge und Agenten liefern Belege und übertragen Dokumentation, sie stempeln keine Abnahme (`AGENTS.md`).
+- **Übernommene Modelle** (Patientengespräch, Tumorboard, molekulares Tumorboard, Studieneinschluss) durchlaufen keinen Abnahmetest und haben hier keine Datei.
 
-**Stand am 14.12.2026**
+## Stand am 14.12.2026
 
-| Modell | Dokument | Verfahren | Status laut Projektdokumentation |
+| Modell | Dokument | Verfahren | Status |
 |---|---|---|---|
-| Screening | [`2026-11-16-screening.md`](2026-11-16-screening.md) | Kommentierung mit früherer Checkliste, Frist 16.11.2026 | abgenommen |
-| Initialer Einstieg | [`2026-11-16-initial-entry.md`](2026-11-16-initial-entry.md) | Kommentierung mit früherer Checkliste, Frist 16.11.2026 | abgenommen |
-| Diagnostik, Behandlungsplanung, Behandlung, Nachsorge | keines | Kommentierung und Workshop, keine Abnahme dokumentiert | nicht abgenommen |
-| Palliativversorgung | keines | keine formale Abnahme vorgesehen, kurzes Review geplant | keine Abnahme |
-| Patientengespräch, Tumorboard, molekulares Tumorboard, Studieneinschluss | keines | aus Vorarbeiten übernommen, keine formale Abnahme vorgesehen | keine Abnahme |
-| Übergreifender Pfad | keines | Abnahme vorbereitet ([#118](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/118)) | offen |
+| Screening | [`2026-11-16-screening.md`](2026-11-16-screening.md) | Kommentierungsverfahren, Frist 16.11.2026 | abgenommen, Auflagen offen |
+| Initialer Einstieg | [`2026-11-16-initial-entry.md`](2026-11-16-initial-entry.md) | Kommentierungsverfahren, Frist 16.11.2026 | abgenommen, Auflagen offen |
+| Diagnostik | [`diagnostic.md`](diagnostic.md) | offen | in Abnahme |
+| Behandlungsplanung | [`treatment-planning.md`](treatment-planning.md) | offen | in Abnahme |
+| Behandlung | [`treatment.md`](treatment.md) | offen | in Abnahme |
+| Nachsorge | [`aftercare.md`](aftercare.md) | offen | nicht abgenommen |
+| Palliativversorgung | [`palliative-care.md`](palliative-care.md) | Review | keine formale Abnahme vorgesehen |
+| Übergreifender Pfad | [`overarching.md`](overarching.md) | folgt den Teilpfaden | offen ([#118](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/118)) |
 
 Die englische Fassung dieser Dokumente steht aus.

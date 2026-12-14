@@ -64,7 +64,7 @@ Run `npm ci` once (Node ≥ 18), then `npm run check:conformance`. To register a
 ## Acceptance Test (the human + tool gate)
 
 Formal sign-off of a model uses the **Acceptance Test instrument** in
-[`docs/governance/`](docs/governance/) — the Checkliste (the instrument, v0.3.1) plus the Handout (v0.2, same criteria IDs) and the Protokoll template (v1.0, criteria basis: instrument v0.3.1).
+[`docs/governance/`](docs/governance/) — the Checkliste (the instrument, v0.4.0) plus the Handout (v0.2, same criteria IDs) and the Protokoll template (v1.0, criteria basis: instrument v0.4.0).
 Method column: **A** = automatable tool (the gate above), **R** = review, **K** =
 consensus. The automatable criteria (SYN-1/2/4/5, STR-1..4) are tooled; the clinical
 (SEM) and pragmatic (PRA) criteria, the three gates, and the overall decision are
