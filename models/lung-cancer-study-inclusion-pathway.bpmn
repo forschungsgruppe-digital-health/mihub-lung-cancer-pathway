@@ -161,10 +161,10 @@
         <bpmn:flowNodeRef>Event_0mmhcuw</bpmn:flowNodeRef>
         <bpmn:flowNodeRef>Event_1sc3dyi</bpmn:flowNodeRef>
       </bpmn:lane>
-      <bpmn:lane id="Lane_13xeccf" name="Zuweisende Ärztin / zuweisender Arzt">
+      <bpmn:lane id="Lane_13xeccf" name="Zuweiser:in">
         <bpmn:extensionElements>
           <i18n:translation lang="en">Referring Physician</i18n:translation>
-          <i18n:translation lang="de">Zuweisende Ärztin / zuweisender Arzt</i18n:translation>
+          <i18n:translation lang="de">Zuweiser:in</i18n:translation>
         </bpmn:extensionElements>
         <bpmn:flowNodeRef>Task_1e12kk7</bpmn:flowNodeRef>
         <bpmn:flowNodeRef>StartEvent_1g5hubb</bpmn:flowNodeRef>
@@ -475,10 +475,10 @@
     <bpmn:sequenceFlow id="Flow_0qzbatx" sourceRef="Gateway_1owzre3" targetRef="Activity_1hilaxr" />
     <bpmn:sequenceFlow id="Flow_0gm76q2" sourceRef="Activity_1hilaxr" targetRef="Event_0acir53" />
     <bpmn:sequenceFlow id="Flow_02kgqsv" sourceRef="Activity_01hx24v" targetRef="Activity_04dfrbf" />
-    <bpmn:task id="Activity_0kiwayo" name="Ausschluss an Study Nurse / Zuweiser mitteilen">
+    <bpmn:task id="Activity_0kiwayo" name="Ausschluss an Study Nurse / Zuweiser:in mitteilen">
       <bpmn:extensionElements>
         <i18n:translation lang="en">communicate exclusion to study nurse/referring physician</i18n:translation>
-        <i18n:translation lang="de">Ausschluss an Study Nurse / Zuweiser mitteilen</i18n:translation>
+        <i18n:translation lang="de">Ausschluss an Study Nurse / Zuweiser:in mitteilen</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1eucugq</bpmn:incoming>
       <bpmn:outgoing>Flow_0dcnimc</bpmn:outgoing>
@@ -573,10 +573,10 @@
       <bpmn:incoming>Flow_1818r71</bpmn:incoming>
       <bpmn:outgoing>Flow_0zgc6p9</bpmn:outgoing>
     </bpmn:exclusiveGateway>
-    <bpmn:task id="Task_0l8a54c" name="Tumorprobe entnehmen">
+    <bpmn:task id="Task_0l8a54c" name="Tumorprobe bereitstellen">
       <bpmn:extensionElements>
         <i18n:translation lang="en">tumor sample</i18n:translation>
-        <i18n:translation lang="de">Tumorprobe entnehmen</i18n:translation>
+        <i18n:translation lang="de">Tumorprobe bereitstellen</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0zgc6p9</bpmn:incoming>
       <bpmn:outgoing>Flow_19tyz1w</bpmn:outgoing>
@@ -743,18 +743,18 @@
       <bpmn:outgoing>Flow_0308oqu</bpmn:outgoing>
       <bpmn:messageEventDefinition id="MessageEventDefinition_0sfj8n4" />
     </bpmn:intermediateThrowEvent>
-    <bpmn:task id="Task_1afcz44" name="Zuweiser informieren">
+    <bpmn:task id="Task_1afcz44" name="Zuweiser:in informieren">
       <bpmn:extensionElements>
         <i18n:translation lang="en">inform referring physician</i18n:translation>
-        <i18n:translation lang="de">Zuweiser informieren</i18n:translation>
+        <i18n:translation lang="de">Zuweiser:in informieren</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0308oqu</bpmn:incoming>
       <bpmn:outgoing>Flow_1gplbmq</bpmn:outgoing>
     </bpmn:task>
-    <bpmn:exclusiveGateway id="Gateway_1rip2ad" name="Zugehörigkeit des Zuweisers">
+    <bpmn:exclusiveGateway id="Gateway_1rip2ad" name="Zugehörigkeit der Zuweiser:in">
       <bpmn:extensionElements>
         <i18n:translation lang="en">affiliation of referring physician</i18n:translation>
-        <i18n:translation lang="de">Zugehörigkeit des Zuweisers</i18n:translation>
+        <i18n:translation lang="de">Zugehörigkeit der Zuweiser:in</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1gplbmq</bpmn:incoming>
       <bpmn:outgoing>Flow_1rti1m6</bpmn:outgoing>
@@ -806,10 +806,10 @@
       <bpmn:incoming>Flow_1rti1m6</bpmn:incoming>
       <bpmn:outgoing>Flow_14jxk6g</bpmn:outgoing>
     </bpmn:task>
-    <bpmn:task id="Activity_11opvb9" name="Mit Patient:in besprechen">
+    <bpmn:task id="Activity_11opvb9" name="Mit Patientin / Patient besprechen">
       <bpmn:extensionElements>
         <i18n:translation lang="en">discuss with patient</i18n:translation>
-        <i18n:translation lang="de">Mit Patient:in besprechen</i18n:translation>
+        <i18n:translation lang="de">Mit Patientin / Patient besprechen</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_14jxk6g</bpmn:incoming>
       <bpmn:outgoing>Flow_15vmya2</bpmn:outgoing>
@@ -920,10 +920,10 @@
       <bpmn:incoming>Flow_0wjr6wo</bpmn:incoming>
       <bpmn:outgoing>Flow_06qbh79</bpmn:outgoing>
     </bpmn:task>
-    <bpmn:exclusiveGateway id="Gateway_1ovog92" name="Neue Informationen zur Patient:in vorhanden?">
+    <bpmn:exclusiveGateway id="Gateway_1ovog92" name="Neue Informationen zur Patientin / zum Patienten vorhanden?">
       <bpmn:extensionElements>
         <i18n:translation lang="en">updates on patient available?</i18n:translation>
-        <i18n:translation lang="de">Neue Informationen zur Patient:in vorhanden?</i18n:translation>
+        <i18n:translation lang="de">Neue Informationen zur Patientin / zum Patienten vorhanden?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1tx4kbq</bpmn:incoming>
       <bpmn:outgoing>Flow_0ok24np</bpmn:outgoing>
@@ -1403,10 +1403,10 @@
       <bpmn:outgoing>Flow_04smihi</bpmn:outgoing>
     </bpmn:parallelGateway>
     <bpmn:sequenceFlow id="Flow_04smihi" sourceRef="Gateway_045hgg6" targetRef="Event_0yswy81" />
-    <bpmn:boundaryEvent id="Event_1sc3dyi" name="3, 6, 12, 24 Monate nach MTB oder wann immer die Patient:in ihn senden möchte" attachedToRef="Activity_1rx95u3">
+    <bpmn:boundaryEvent id="Event_1sc3dyi" name="3, 6, 12, 24 Monate nach MTB oder wann immer die Patientin / der Patient ihn senden möchte" attachedToRef="Activity_1rx95u3">
       <bpmn:extensionElements>
         <i18n:translation lang="en">3, 6, 12, 24 months after MTB or whenever patient wants to send it</i18n:translation>
-        <i18n:translation lang="de">3, 6, 12, 24 Monate nach MTB oder wann immer die Patient:in ihn senden möchte</i18n:translation>
+        <i18n:translation lang="de">3, 6, 12, 24 Monate nach MTB oder wann immer die Patientin / der Patient ihn senden möchte</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:timerEventDefinition id="TimerEventDefinition_0eze58e" />
     </bpmn:boundaryEvent>
@@ -1541,10 +1541,10 @@
       <bpmn:incoming>Flow_0xy5mt7</bpmn:incoming>
       <bpmn:outgoing>Flow_0dzyj5c</bpmn:outgoing>
     </bpmn:task>
-    <bpmn:task id="Task_0youibp" name="Zuweiser über MTB informieren und um aktualisierte Patienteninformationen bitten">
+    <bpmn:task id="Task_0youibp" name="Zuweiser:in über MTB informieren und um aktualisierte Patienteninformationen bitten">
       <bpmn:extensionElements>
         <i18n:translation lang="en">inform referring physician about MTB &amp; ask for updated patient information</i18n:translation>
-        <i18n:translation lang="de">Zuweiser über MTB informieren und um aktualisierte Patienteninformationen bitten</i18n:translation>
+        <i18n:translation lang="de">Zuweiser:in über MTB informieren und um aktualisierte Patienteninformationen bitten</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0dzyj5c</bpmn:incoming>
       <bpmn:outgoing>Flow_1dqr8zj</bpmn:outgoing>
@@ -1574,19 +1574,19 @@
       <bpmn:terminateEventDefinition id="TerminateEventDefinition_0f5ralc" />
     </bpmn:endEvent>
     <bpmn:sequenceFlow id="Flow_0xupthz" sourceRef="Event_1allyd1" targetRef="Gateway_1nmb6kh" />
-    <bpmn:intermediateThrowEvent id="Event_035xdft" name="Information an Zuweiser senden">
+    <bpmn:intermediateThrowEvent id="Event_035xdft" name="Information an Zuweiser:in senden">
       <bpmn:extensionElements>
         <i18n:translation lang="en">send info to referring physician</i18n:translation>
-        <i18n:translation lang="de">Information an Zuweiser senden</i18n:translation>
+        <i18n:translation lang="de">Information an Zuweiser:in senden</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0lowv5d</bpmn:incoming>
       <bpmn:outgoing>Flow_1v9bhcf</bpmn:outgoing>
       <bpmn:messageEventDefinition id="MessageEventDefinition_0qgtdnc" />
     </bpmn:intermediateThrowEvent>
-    <bpmn:intermediateThrowEvent id="Event_0arognt" name="Information zum Dropout an Zuweiser senden">
+    <bpmn:intermediateThrowEvent id="Event_0arognt" name="Information zum Dropout an Zuweiser:in senden">
       <bpmn:extensionElements>
         <i18n:translation lang="en">send info about dropout to referring physician</i18n:translation>
-        <i18n:translation lang="de">Information zum Dropout an Zuweiser senden</i18n:translation>
+        <i18n:translation lang="de">Information zum Dropout an Zuweiser:in senden</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0uaqw8d</bpmn:incoming>
       <bpmn:outgoing>Flow_0vffeid</bpmn:outgoing>
@@ -1733,9 +1733,9 @@
     <bpmn:textAnnotation id="TextAnnotation_1oxqhps">
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="en">but patient not yet included in MASTER programme</i18n:translation>
-        <i18n:translation target="@text" lang="de">Patient:in aber noch nicht in das MASTER-Programm eingeschlossen</i18n:translation>
+        <i18n:translation target="@text" lang="de">Patientin / Patient aber noch nicht in das MASTER-Programm eingeschlossen</i18n:translation>
       </bpmn:extensionElements>
-      <bpmn:text>Patient:in aber noch nicht in das MASTER-Programm eingeschlossen</bpmn:text>
+      <bpmn:text>Patientin / Patient aber noch nicht in das MASTER-Programm eingeschlossen</bpmn:text>
     </bpmn:textAnnotation>
     <bpmn:association id="Association_1hug8yj" sourceRef="Task_0f2zsf3" targetRef="TextAnnotation_1oxqhps" />
     <bpmn:textAnnotation id="TextAnnotation_0n495u4">
