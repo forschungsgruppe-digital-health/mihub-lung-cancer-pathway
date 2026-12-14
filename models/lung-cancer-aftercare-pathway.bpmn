@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bpmn2:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn2="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" id="sample-diagram" targetNamespace="http://bpmn.io/schema/bpmn" exporter="bpmn-js (https://demo.bpmn.io)" exporterVersion="18.13.2" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd">
   <bpmn2:collaboration id="Collaboration_0jne9lg">
-    <bpmn2:participant id="Participant_08m8ex4" name="Nachsorge (Ambulante Versorgung)" processRef="Process_1">
+    <bpmn2:participant id="Participant_08m8ex4" name="Nachsorge (Ambulante Versorgung)" processRef="Process_lung-cancer-aftercare-pathway">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nachsorge (Ambulante Versorgung)</i18n:translation>
       </bpmn2:extensionElements>
@@ -121,7 +121,7 @@ Rauchstopp-Zeitpunkt, Pack-Years (optional, keine klinische Relevanz)</bpmn2:tex
     <bpmn2:association id="Association_1sk5yxz" associationDirection="None" sourceRef="Activity_0m3qr65" targetRef="TextAnnotation_1poit57" />
     <bpmn2:association id="Association_07k63n6" associationDirection="None" sourceRef="Activity_0nwl5wt" targetRef="TextAnnotation_1gi9dkd" />
   </bpmn2:collaboration>
-  <bpmn2:process id="Process_1" isExecutable="false">
+  <bpmn2:process id="Process_lung-cancer-aftercare-pathway" name="Lungenkrebs Teilpfad Nachsorge" isExecutable="false">
     <bpmn2:laneSet id="LaneSet_0cbd6qk">
       <bpmn2:lane id="Lane_0jp9v0c" name="Nachsorger (Hausarzt / Niedergelassene Pulmologen / Onkologen)">
         <bpmn2:extensionElements>

@@ -1,7 +1,7 @@
 ---
 titel: "Abnahmetest-Checkliste für BPMN-modellierte Patientenpfade"
 kurztitel: "BPMN-CP-Abnahmetestinstrument"
-version: "0.3.1"
+version: "0.4.0"
 status: "Vorgeschlagenes Artefakt (DSR) – konzeptionell aus Kerntheorien abgeleitet, noch nicht empirisch validiert"
 sprache: "DE"
 autor: "Susky, M.; Scheel, R.; Schlieter, H."
@@ -16,7 +16,7 @@ Repo-Pfad: docs/governance/abnahme-checkliste-bpmn-patientenpfad.md
 Begleitdokument (Begründung + Beispiele): abnahme-handout-bpmn-patientenpfad.md
 -->
 
-# Abnahmetest-Checkliste für BPMN-modellierte Patientenpfade (v0.3.1)
+# Abnahmetest-Checkliste für BPMN-modellierte Patientenpfade (v0.4.0)
 
 ## Zitationsvorschlag
 
@@ -64,7 +64,7 @@ Die Abnahmetest-Logik folgt der Unterscheidung **Verifikation vs. Validierung** 
 
 ### B. Klinische Inhaltsvalidität — *klinischer Abnahmetest*
 
-- [ ] **SEM-1** **Multidisziplinär**: alle beteiligten Disziplinen als Lane sichtbar. *(Muss · R)*
+- [ ] **SEM-1** **Multidisziplinär**: alle beteiligten Disziplinen als Lane oder Pool sichtbar. 👉 *konkret:* In einem übergreifenden Pfad, der nur Teilpfade aufruft, gilt das Kriterium als erfüllt, wenn die Disziplinen in den aufgerufenen Teilpfaden sichtbar sind (§ 3a). *(Muss · R)*
 - [ ] **SEM-2** **Leitlinien-/Evidenzbezug** bei wichtigen Schritten vermerkt (z. B. S3-LL / nNGM). *(Soll\* · R)*
 - [ ] **SEM-3** **Wesentliche Behandlungsschritte** vollständig (inkl. Restaging, Nachsorge). *(Soll\* · R)*
 - [ ] **SEM-4** Übergänge an **Fristen/Kriterien** geknüpft. *(Soll\* · R)*
@@ -76,7 +76,7 @@ Die Abnahmetest-Logik folgt der Unterscheidung **Verifikation vs. Validierung** 
 
 ### C. Verständlichkeit für beide Seiten — *gemeinsamer Abnahmetest*
 
-- [ ] **PRA-1** Klinik- und IT-Seite **verstehen das Modell gleich** (gemeinsamer Walkthrough). *(Muss · R)*
+- [ ] **PRA-1** Klinik- und IT-Seite **verstehen das Modell gleich**. 👉 *konkret:* gemeinsamer Walkthrough **oder** gemeinsame Sichtung in Workshop und Kommentierungsrunde (§ 3a). *(Muss · R)*
 - [ ] **PRA-2** **Übersichts- und technische Detailsicht** vorhanden. *(Soll · R)*
 - [ ] **PRA-3** **Relevanz**: keine überflüssigen Elemente. *(Soll · R)*
 
@@ -89,6 +89,35 @@ Die Abnahmetest-Logik folgt der Unterscheidung **Verifikation vs. Validierung** 
 | Pragmatisch | PRA-1 | R |
 
 **Gesamtabnahmetest** nur bei allen drei Gates. Offene Soll-Punkte im Sign-off mit Maßnahme/Frist dokumentieren.
+
+### 3a. Verfahren, Nachweise und Abnahmestufen (neu in v0.4.0)
+
+Die Kriterien bleiben unverändert. Dieser Abschnitt legt fest, **wie** sie nachgewiesen werden dürfen, damit das Instrument zur Arbeitsweise eines Verbundprojekts passt.
+
+**Verfahren.** Ein Abnahmetest kann auf zwei Wegen durchgeführt werden:
+
+| Verfahren | Ablauf | Nachweis |
+|---|---|---|
+| **Termin** | gemeinsamer Abnahmetesttermin mit Walkthrough | Protokoll des Termins |
+| **Kommentierungsverfahren** | Das Modell wurde in Workshops und Kommentierungsrunden gemeinsam gesichtet. Zum Abschluss wird es mit der Checkliste an die Beteiligten gegeben, mit einer Frist für Einwände von mindestens zwei Wochen | Abnahmedokumentation mit Verweis auf Workshops, Kommentierungen und Frist |
+
+**Konsens (SEM-6) und gemeinsames Verständnis (PRA-1)** gelten im Kommentierungsverfahren als erreicht, wenn (1) das Modell vorher in mindestens einem Workshop oder einer Kommentierungsrunde mit klinischer und technischer Seite durchgegangen wurde, (2) alle bis zum Fristende eingegangenen Einwände bearbeitet und dokumentiert sind und (3) bis zum Fristende kein unbearbeiteter Einwand verbleibt. Kriterien, die eine Rückmeldung nicht bewertet hat, zählen nicht als Einwand. Sie werden in der Abnahmedokumentation mit dem Hinweis geführt, wie sie adressiert wurden.
+
+**Strukturelle Korrektheit (STR-1…STR-4).** Der Nachweis erfolgt automatisch (A). Meldet das Werkzeug einen Befund oder kann es ein Modell nicht abschließend prüfen (zum Beispiel bei mehreren Pools mit Nachrichtenflüssen, Zwischenereignissen oder typisierten Startereignissen), darf das Kriterium durch Sichtprüfung (R) mit dokumentierter Begründung je Befund nachgewiesen werden. Ein Befund ohne Begründung bleibt ein offenes Muss.
+
+**Übergreifende Pfade.** Ein Pfad, der Teilpfade aufruft, gilt als abgenommen, wenn die von ihm adressierten und im Projekt feinmodellierten Teilpfade abgenommen sind und er selbst das technische Gate erfüllt.
+
+**Übernommene Modelle.** Modelle, die aus Vorarbeiten übernommen und im Projekt nicht fachlich überarbeitet wurden, durchlaufen keinen Abnahmetest. Sie werden mit Quelle, Lizenz und Art der Änderung ausgewiesen.
+
+**Abnahmestufen.**
+
+| Stufe | Bedingung |
+|---|---|
+| **Abgenommen** | alle drei Gates erfüllt, keine offenen Punkte |
+| **Abgenommen mit Auflagen** | alle drei Gates erfüllt, wobei einzelne Muss-Kriterien über die Nachweise dieses Abschnitts erfüllt sind oder Soll-Punkte offen sind. Jede Auflage hat Maßnahme, Verantwortliche und Frist |
+| **Nicht abgenommen** | ein Gate nicht erfüllt |
+
+**Frühere Checkliste.** Abnahmen mit der projektinternen Checkliste vom November 2026 (A1–A8, B1–B7, C1–C3) bleiben gültig. Zuordnung: A1–A5 = SYN-1…SYN-5, A6–A8 = STR-2…STR-4, B1–B7 = SEM-1…SEM-7, C1–C3 = PRA-1…PRA-3. STR-1 ist nachzuweisen.
 
 ---
 
@@ -167,6 +196,7 @@ Geplant ist eine **formativ → summative** Evaluationstrajektorie i. S. v. FEDS
 
 ## 9. Changelog
 
+- **v0.4.0** — Verfahren und Nachweise festgelegt (§ 3a): Kommentierungsverfahren neben dem Termin, Konsens und gemeinsames Verständnis über Workshops, Kommentierung und Frist, Sichtprüfung mit Begründung für STR-Befunde, Regel für übergreifende Pfade und übernommene Modelle, Abnahmestufen, Zuordnung der früheren Checkliste. SEM-1 und PRA-1 präzisiert. Die Kriterien und Gates sind unverändert.
 - **v0.3.1** — BPMN4CP-Referenz präzisiert: Revised = HICSS 2016 (S. 3249–3258, DOI 10.1109/HICSS.2016.407); BIBM-2014- und HICSS-2016-Fassung getrennt zitiert.
 - **v0.3** — Publikationsfähige Instrumentfassung: Front matter, Herleitungsnotiz, Konstrukt-Quellen-Mapping, Evaluationsplan, Referenzen, Lizenz/Zitation.
 - **v0.2** — Anfängertauglichkeit (Glossar, Prüffragen), Volltext-Abgleich der Kernquellen.

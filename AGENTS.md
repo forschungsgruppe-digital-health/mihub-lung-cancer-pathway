@@ -64,7 +64,7 @@ Run `npm ci` once (Node ≥ 18), then `npm run check:conformance`. To register a
 ## Acceptance Test (the human + tool gate)
 
 Formal sign-off of a model uses the **Acceptance Test instrument** in
-[`docs/governance/`](docs/governance/) — the Checkliste (the instrument, v0.3.1) plus the Handout (v0.2, same criteria IDs) and the Protokoll template (v1.0, criteria basis: instrument v0.3.1).
+[`docs/governance/`](docs/governance/) — the Checkliste (the instrument, v0.4.0) plus the Handout (v0.2, same criteria IDs) and the Protokoll template (v1.0, criteria basis: instrument v0.4.0).
 Method column: **A** = automatable tool (the gate above), **R** = review, **K** =
 consensus. The automatable criteria (SYN-1/2/4/5, STR-1..4) are tooled; the clinical
 (SEM) and pragmatic (PRA) criteria, the three gates, and the overall decision are
@@ -73,9 +73,15 @@ consensus. The automatable criteria (SYN-1/2/4/5, STR-1..4) are tooled; the clin
 ## Conventions (see `CONVENTIONS.md` for the full reference — link, don't restate)
 
 - **Labels:** verb + object for activities; gateways as questions (SYN-3).
+- **Role and person terms (German labels):** gender-neutral, function or facility instead of person,
+  "Patient:in" as the only person term — `CONVENTIONS.md` § 4.3.
 - **No OR-gateways** (use XOR/AND) — SYN-5 / CONVENTIONS R5; enforced by the gate.
 - **Declared conformance class: Analytic** (minus OR-gateways) — see `docs/decisions/0001`.
 - **Decompose** levels > ~50 elements via Call Activities (SYN-4).
+- **Process ids:** the process a call activity targets is `Process_lung-cancer-<phase>-pathway`
+  (same `<phase>` as the file name). In a model with several pools the maintainer decides per model
+  which pool carries it (so far the patient pool); further pools with their own flow get
+  `Process_lung-cancer-<phase>-pathway_<role>`.
 - **Conventional Commits**; scope = the pathway file (`feat(aftercare)!: …`, `docs(overarching): …`).
 - **Language:** the repo default is **German** (README, CONVENTIONS, governance instrument).
   **Technical documentation is written in English** (ADRs in `docs/decisions/`, this file,
@@ -125,6 +131,14 @@ Claude Code discovers them via `.claude/skills` → `../skills`; Codex/Copilot v
   rename (the ADR-0004 naming convention) is the one operation the hook leaves open —
   the read-only rule above still applies to it. Other tools must honor the same rule.
   (Humans editing models follow `CONTRIBUTING.md`.)
+  **Exception — explicit human instruction (maintainer decision 2026-12-14):** an agent may change
+  a model when a human maintainer explicitly instructs that specific change (in the issue, the PR or
+  the session that produces it). The agent then (1) changes only what was instructed and decides no
+  clinical content itself, (2) states the instruction and the exact scope in the PR description and
+  in `AI_USAGE.md`, (3) runs the quality gate and reports any difference in findings, and (4) leaves
+  the change to a **downstream human review** — the PR is reviewed and merged by a human, and a
+  content change is re-confirmed in the acceptance test (SEM-6). Without such an instruction the
+  read-only rule applies unchanged; the hook stays in place and is not to be bypassed by default.
 - **No real patient data.** Use only synthetic / abstract pathway content. Never
   commit patient data, even realistic-looking.
 - **Keep the AI-usage disclosure current.** [`AI_USAGE.md`](AI_USAGE.md) (EU AI Act Art. 50 / COPE)

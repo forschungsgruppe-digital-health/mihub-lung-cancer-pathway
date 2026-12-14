@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bpmn:definitions xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" xmlns:cp="http://www.helict.de/bpmn4cp" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" xmlns:camunda="http://camunda.org/schema/1.0/bpmn" xmlns:modeler="http://camunda.org/schema/modeler/1.0" id="Definitions_1" targetNamespace="http://bpmn.io/schema/bpmn" exporter="Camunda Web Modeler" exporterVersion="a6952c8" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.2.0" camunda:diagramRelationId="8f6a5808-ba20-4af2-a6fe-1c5c782e86b6" xml:lang="de">
   <bpmn:collaboration id="Collaboration_00djj31">
-    <bpmn:participant id="Participant_1qylwsq" name="Tumorboard (TB)" processRef="Process_e2faa7c4-7c7e-4408-82ce-89d081ca8a1b">
+    <bpmn:participant id="Participant_1qylwsq" name="Tumorboard (TB)" processRef="Process_lung-cancer-tumor-board-pathway">
       <bpmn:extensionElements>
         <i18n:translation xml:lang="en">Standard Tumor Board (TB) - Lung Cancer</i18n:translation>
         <i18n:translation xml:lang="de">Tumorboard (TB)</i18n:translation>
@@ -101,7 +101,7 @@
     </bpmn:textAnnotation>
     <bpmn:association id="Association_1vslqwx" associationDirection="None" sourceRef="StartEvent_1" targetRef="TextAnnotation_0cqjbdt" />
   </bpmn:collaboration>
-  <bpmn:process id="Process_e2faa7c4-7c7e-4408-82ce-89d081ca8a1b" isExecutable="false">
+  <bpmn:process id="Process_lung-cancer-tumor-board-pathway" name="Lungenkrebs Teilpfad Tumorboard" isExecutable="false">
     <bpmn:startEvent id="StartEvent_1" name="Therapeutische oder diagnostische&#10;          Fragestellung für den Patienten">
       <bpmn:extensionElements>
         <i18n:translation xml:lang="en">therapeutic or diagnostic question for the

@@ -76,6 +76,20 @@ so a release cut late in the evening may show the previous day there.
   unchanged. Filenames keep the `abnahme-` stem (`*.en.md` for the English translation); criteria
   IDs, severities, methods, gates, and document versions are unchanged.
 
+## Checklist (instrument) v0.4.0 — 2026-12-14
+
+- New § 3a "Procedure, evidence and acceptance levels": commenting procedure with a deadline as a second
+  way to run the acceptance test; consensus (SEM-6) and shared understanding (PRA-1) may be evidenced via
+  workshops, commenting rounds and an objection deadline; STR findings may be evidenced by review with a
+  documented justification; rule for overarching pathways and adopted models; acceptance levels
+  (accepted / accepted with conditions / not accepted); mapping of the project-internal checklist of
+  November 2026 (A1–C3). SEM-1 and PRA-1 made precise. Criteria and gates unchanged.
+- Reason (maintainer decision 2026-12-14): the instrument is to fit the project's actual acceptance
+  practice (workshops, commenting rounds, written procedure). AI-assisted draft, to be reviewed by the
+  instrument's authors.
+- Protocol template: criteria basis v0.4.0, field "Verfahren", participants by organisation/function only.
+- New folder `protokolle/` with the acceptance records.
+
 ## Checklist (instrument) v0.3.1
 - BPMN4CP reference clarified: Revised = HICSS 2016 (pp. 3249–3258, DOI 10.1109/HICSS.2016.407);
   BIBM-2014 and HICSS-2016 versions cited separately.
