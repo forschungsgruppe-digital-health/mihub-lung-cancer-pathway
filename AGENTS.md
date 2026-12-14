@@ -73,6 +73,8 @@ consensus. The automatable criteria (SYN-1/2/4/5, STR-1..4) are tooled; the clin
 ## Conventions (see `CONVENTIONS.md` for the full reference — link, don't restate)
 
 - **Labels:** verb + object for activities; gateways as questions (SYN-3).
+- **Role and person terms (German labels):** gender-neutral, function or facility instead of person,
+  "Patient:in" as the only person term — `CONVENTIONS.md` § 4.3.
 - **No OR-gateways** (use XOR/AND) — SYN-5 / CONVENTIONS R5; enforced by the gate.
 - **Declared conformance class: Analytic** (minus OR-gateways) — see `docs/decisions/0001`.
 - **Decompose** levels > ~50 elements via Call Activities (SYN-4).
