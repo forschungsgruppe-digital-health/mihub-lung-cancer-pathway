@@ -24,3 +24,11 @@ SPDX-FileCopyrightText = [
   "Derived in part from: CraNE Joint Action WP6 — Patient Pathway Working Group (2024), Lung Cancer Patient Pathway Template for CCCNs (Sub-Task 6.4.2 / D6.4), lead authors Richter, Hickmann, Schlieter (TU Dresden)",
 ]
 SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# Unchanged upstream source files (third-party, not project results) — docs/decisions/0006-upstream-source-files.md.
+# The folder README.md and SHA256SUMS are FGDH documentation and fall under the default annotation.
+[[annotations]]
+path = ["sources/interop-council/*.bpmn"]
+precedence = "override"
+SPDX-FileCopyrightText = "Interop Council — Arbeitskreis Fachanwender Journey Onkologie (2023), published via INA – Interoperabilitäts-Navigator der gematik, https://www.ina.gematik.de/community-hub/vernetzen-mitwirken/arbeitskreise/fachanwender-journey-onkologie (unchanged copies)"
+SPDX-License-Identifier = "CC-BY-SA-4.0"

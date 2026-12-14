@@ -6,6 +6,9 @@
 *.bpmn text eol=lf
 *.svg text eol=lf
 *.sh text eol=lf
+# Unchanged upstream source files: never normalise, so the recorded SHA-256 checksums stay valid
+# (docs/decisions/0006-upstream-source-files.md). Later patterns win over `*.bpmn text eol=lf`.
+/sources/**/*.bpmn -text
 
 # Controls the contents of the GitHub release source archive — and therefore the Zenodo deposit.
 #
@@ -60,3 +63,7 @@
 # sources for probabilities/timing) are not part of the citable artifact. `*` does not cross
 # `/`, so this matches only docs/<file>.md — docs/governance/ stays KEPT.
 /docs/*.md                      export-ignore
+
+# --- unchanged third-party source files (not project results, not part of the citable artifact) ---
+# docs/decisions/0006-upstream-source-files.md, Decision 4.
+/sources/                       export-ignore

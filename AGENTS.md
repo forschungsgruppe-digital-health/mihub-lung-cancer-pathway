@@ -28,8 +28,11 @@ There is no application here.
   `models/README.md`, the acceptance-test instrument in `docs/governance/`, `README.md`,
   `LICENSE`, `CITATION.cff`, `DISCLAIMER.md`, `CHANGELOG.md`, `AI_USAGE.md`, `LICENSES/` and `REUSE.toml` — models CC BY-SA 4.0, everything else CC BY 4.0.
   `docs/decisions/`, `docs/model-issues/`, this file, `CONTRIBUTING.md`, `CONVENTIONS.md`,
-  `skills/`, `tools/`, `.github/` and the loose `docs/*.md` research notes at the docs root are
+  `skills/`, `tools/`, `.github/`, `sources/` and the loose `docs/*.md` research notes at the docs root are
   export-ignored (verify with `git archive HEAD | tar -t`).
+- **Upstream source files** (`sources/<publisher>/`): unchanged third-party originals kept for
+  provenance only — not project models, outside the quality gate and the naming convention, added by
+  humans only ([`docs/decisions/0006`](docs/decisions/0006-upstream-source-files.md)).
 - **Dev/CI tooling:** a `package.json` (devDependencies only, `private`, `type: module`)
   plus `tools/`. `node_modules/` is **git-ignored and never committed** — so the
   toolchain never pollutes the published artifact. Rationale: [`docs/decisions/0001`](docs/decisions/0001-repo-tooling-and-conformance-gate.md).

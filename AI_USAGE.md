@@ -60,6 +60,7 @@ Entstehung der Artefakte nachvollziehen möchten.
 | **Modellbefunde** (`docs/model-issues/*.md`) und **GitHub-Issues zu Modellen** (#78–#86 und #89; Elternissue #49) | **Generated** (werkzeugbasiert) | Claude Code (Fable 5.1) | Befunde stammen aus den Gate-Werkzeugen; Agenten fassen sie zusammen, ein zweiter Agent verifiziert jede Element-Referenz und Zählung gegen das Werkzeug; Einreichung über das Maintainer-Konto | Maintainer; fachliche Bewertung durch Modellierer:innen |
 | **Zitier-/Archiv-Metadaten** (`CITATION.cff`, `.zenodo.json`) | **Assisted** | Claude Code | Struktur und Synchronisation; Autor:innen, ORCIDs und Reihenfolge vom Maintainer vorgegeben und geprüft | Maintainer; CI-Sync-Check |
 | **Haftungsausschluss** (`DISCLAIMER.md`) | **Assisted** (Entwurf) | Claude Code | Entwurf nach Vorbild der FGDH-Schwesterrepositories; **rechtlich noch nicht freigegeben** (Justiziariat + DSB TU Dresden ausstehend) | Justiziariat / Datenschutzbeauftragte:r |
+| **Herkunftsdokumentation der Quelldateien** (`sources/*/README.md`, `sources/*/SHA256SUMS`, ADR-0006) | **Generated** | Claude (Fable 5.2) | Entwurf von Liesmich-Datei, Prüfsummenliste und Entscheidungsdokument. Die BPMN-Quelldateien selbst sind unverändertes Fremdmaterial ohne KI-Einsatz und werden von einem Menschen abgelegt | Maintainer |
 | **Diese Datei** (`AI_USAGE.md`) | **Generated** | Claude Code (Fable 5.1) | Nach der Disklosure-Vorlage der FGDH-Schwesterrepositories; Fakten aus der Git-Historie abgeleitet | Maintainer |
 
 **Legende Scope:** `Generated` — Inhalt vollständig oder überwiegend durch KI erzeugt ·
@@ -196,6 +197,7 @@ ist nicht vorgesehen; die Zuordnung erfolgt über die Commit-Historie.
 | 2026-09-05 | Erstfassung nach der FGDH-Disklosure-Vorlage; Fakten aus der Commit-Historie (Trailer, Zeiträume, `models/`-Commits); Verweise in README, CONTRIBUTING, PR-Template und AGENTS.md; Datei für das Release-Archiv vorgemerkt (`.gitattributes`; v0.4.0-rc.1 enthält sie noch nicht). |
 | 2026-09-10 | Exporter-Attribut `exporter="Claude AI"` im Screening-Modell vom Maintainer entfernt (`ac7e9c2`) → § 2 und § 3 auf Vergangenheitsform, offener Punkt 4 geschlossen; Lizenzwechsel der Modelle auf CC BY-SA 4.0 (ADR-0005) in § 1 vermerkt; Dependabot-Branch-Scope (`dev`) im Konfigurationskommentar dokumentiert. |
 | 2026-09-07 | Audit-Korrekturen: Screening-Modell als „Assisted (Erstentwurf)“ ausgewiesen (KI-serialisierter Erstentwurf 2026-03-27, zweimal menschlich überarbeitet; Exporter-Attribut wird von einem Menschen entfernt) — die übrigen neun Modelle bleiben „None“; Nachweiszahlen auf `dev` @ `c0d576e` (61/152) und `main` (54/142) mit Zählregel; Fable-5.1-Commits 16 → 19; Code of Practice als finale Fassung (2026-06-10), COPE-Stellungnahme 2023 mit Direktlink; Issue-Bereich #78–#86, #89 (Elternissue #49); Hinweis, dass v0.4.0-rc.1 die Datei noch nicht enthält; CAEHR-Nennung entfernt; `SECURITY.md`, `.editorconfig`, `.mailmap` als KI-erzeugte Artefakte ergänzt. |
+| 2026-12-14 | Neue Artefaktklasse „Herkunftsdokumentation der Quelldateien“ (`sources/`, ADR-0006) und neue Modellversion Claude Fable 5.2 ergänzt |
 
 ## 10. Offene Punkte
 
