@@ -1,6 +1,6 @@
 # 0006 — Unchanged upstream source files in `sources/`
 
-- Status: proposed
+- Status: accepted — maintainer decision 2026-12-14 (Marcel Susky)
 - Date: 2026-12-14
 - Deciders: Forschungsgruppe Digital Health (FGDH), TU Dresden — agents draft, humans decide (`AGENTS.md`)
 - Context: several sub-journeys of the Interop Council "Fachanwender Journey Onkologie" are referenced by the project but were not refined in MiHUB; the maintainer wants the unchanged originals kept in the repository for completeness and traceability, clearly separated from the project's own models.
@@ -53,7 +53,7 @@ files, which is clearer than that of the already published derived models.
 
 ## Decision
 
-Proposed — to be confirmed by the maintainer with the merge of the pull request.
+**Decision 2026-12-14 (maintainer, Marcel Susky):** the decisions below are confirmed, including the amendments of the same day (publisher prefix in the file names, files added on maintainer instruction, CraNE as link-only).
 
 ### Decision 1 — A separate `sources/` tree for unchanged upstream files
 
@@ -121,7 +121,7 @@ of the other models).
 
 ## Open items
 
-- Maintainer: confirm the decision (status → accepted) with the merge.
+- *(status 2026-12-14: confirmed by the maintainer; nothing open on the decision itself.)*
 - Maintainer / Justiziariat: Q1, Q3, Q10 of ADR-0005; afterwards decide on Decision 4 (archive or not).
 - Maintainer + group lead: CraNE source files — only after the internal confirmation (ADR-0005,
   Decision 3); would become `sources/crane/` with its own README.

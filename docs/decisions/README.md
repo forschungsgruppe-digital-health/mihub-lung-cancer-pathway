@@ -38,7 +38,7 @@ NNNN` in its header and a new ADR is written; a status change is itself a dated 
 | [0003](0003-soundness-tooling.md) | Behavioural soundness tooling (STR-1…STR-4) | accepted; pilot executed 2026-06-25, blocking gate deferred | 2026-06-25 | 2026-09-04 | 0001, `../governance/` |
 | [0004](0004-repo-structure-and-model-naming.md) | Repository structure and model naming | accepted (executed in the same PR) | 2026-06-25 | 2026-09-05 (screening name closed) | 0001, 0002 |
 | [0005](0005-licensing-of-derived-models.md) | Licensing of derived models | accepted — maintainer decision 2026-09-07 (models → CC BY-SA 4.0); legal clarifications continue | 2026-09-07 | 2026-09-07 | 0002, 0004 |
-| [0006](0006-upstream-source-files.md) | Unchanged upstream source files in `sources/` | proposed | 2026-12-14 | 2026-12-14 (file prefix, files added on maintainer instruction) | 0001, 0002, 0004, 0005 |
+| [0006](0006-upstream-source-files.md) | Unchanged upstream source files in `sources/` | accepted — maintainer decision 2026-12-14 | 2026-12-14 | 2026-12-14 (file prefix, files added on maintainer instruction, CraNE link-only, confirmation) | 0001, 0002, 0004, 0005 |
 
 Status vocabulary: **proposed** (drafted, not yet decided) · **accepted** · **superseded by NNNN**
 · **deprecated**. "Last amendment" is the date of the newest dated marker inside the file.
