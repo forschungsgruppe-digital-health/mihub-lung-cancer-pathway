@@ -1086,7 +1086,7 @@
       </bpmn2:extensionElements>
       <bpmn2:categoryValueRef>CategoryValue_02db0me</bpmn2:categoryValueRef>
     </bpmn2:dataStoreReference>
-    <bpmn2:callActivity id="Activity_1bp1ni9" name="Patient:in in klinische Studie einschließen">
+    <bpmn2:callActivity id="Activity_1bp1ni9" name="Patient:in in klinische Studie einschließen" calledElement="Process_lung-cancer-study-inclusion-pathway">
       <bpmn2:extensionElements>
         <i18n:translation lang="en">enrol patient in clinical trial</i18n:translation>
         <i18n:translation lang="de">Patient:in in klinische Studie einschließen</i18n:translation>

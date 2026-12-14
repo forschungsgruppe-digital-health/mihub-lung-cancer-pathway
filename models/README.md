@@ -93,7 +93,7 @@ der nicht Teil dieses Repositories ist:
 auf die Prozesse in `models/`), ist eine Modellierungsentscheidung im Rahmen der Ummodellierung
 ([#78](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/78),
 [#49](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/49)).
-_The overarching model calls the sub-pathways through nine call activities. Eight carry a `calledElement` of the form `Process_lung-cancer-<phase>-pathway`. The sub-pathway models do not yet carry these process ids, so the links do not resolve yet (see #143). The call activity for the clinical study has no target yet._
+_The overarching model calls the sub-pathways through nine call activities. All carry a `calledElement` of the form `Process_lung-cancer-<phase>-pathway`. The sub-pathway models receive these process ids with #149. The call activity for the clinical study targets the MASTER study-inclusion pathway by default; the general clinical-study journey of the Interop Council (`sources/interop-council/`) is a permissible second target in another context (maintainer decision 2026-12-14). The treatment-planning model is not on `dev` yet (#136)._
 
 > **Abnahmetest / Status:** siehe [`../docs/governance/`](../docs/governance/); klinische Quellen je Modell in
 > [`../docs/governance/clinical-sources.md`](../docs/governance/clinical-sources.md).
