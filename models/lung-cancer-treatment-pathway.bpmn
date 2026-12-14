@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bpmn:definitions xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" xmlns:cp="http://www.helict.de/bpmn4cp" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="sample-diagram" targetNamespace="http://bpmn.io/schema/bpmn" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd" xml:lang="de">
   <bpmn:collaboration id="Collaboration_1cxznoy">
-    <bpmn:participant id="Participant_07gxczs" name="Behandlung" processRef="Process_1">
+    <bpmn:participant id="Participant_07gxczs" name="Behandlung" processRef="Process_lung-cancer-treatment-pathway">
       <bpmn:extensionElements>
         <i18n:translation xml:lang="en">Treatment - Lung Cancer</i18n:translation>
         <i18n:translation xml:lang="de">Behandlung</i18n:translation>
@@ -47,7 +47,7 @@
     <bpmn:association id="Association_0m4nli6" sourceRef="Gateway_18pkxio" targetRef="TextAnnotation_02gcplv" />
     <bpmn:association id="Association_1sv6uxf" sourceRef="Gateway_19kiq8e" targetRef="TextAnnotation_1ltbheu" />
   </bpmn:collaboration>
-  <bpmn:process id="Process_1" isExecutable="false">
+  <bpmn:process id="Process_lung-cancer-treatment-pathway" name="Lungenkrebs Teilpfad Behandlung" isExecutable="false">
     <cp:qualityIndicator id="QualityIndicator_0h9k0bp" name="#5&#10;          pathologische Diagnose – Tumorsubtyp" dataObjectRef="DataObject_0df1jaj">
       <bpmn:extensionElements>
         <i18n:translation xml:lang="en">#5

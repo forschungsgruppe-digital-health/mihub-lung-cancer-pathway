@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bpmn2:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn2="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" id="sample-diagram" targetNamespace="http://bpmn.io/schema/bpmn" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd">
   <bpmn2:collaboration id="Collaboration_1gq917d">
-    <bpmn2:participant id="Participant_18lf0ly" name="Überweisende / Allgemeinmedizin / Pulmologie/ Niedergelassene" processRef="Process_0decs29">
+    <bpmn2:participant id="Participant_18lf0ly" name="Überweisende / Allgemeinmedizin / Pulmologie/ Niedergelassene" processRef="Process_lung-cancer-initial-entry-pathway_referrer">
       <bpmn2:extensionElements>
         <i18n:translation lang="en">Überweisende / Allgemeinmedizin / Pulmologie/ Niedergelassene</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:participant>
-    <bpmn2:participant id="Participant_0q88qct" name="Radiologie" processRef="Process_118gy0y">
+    <bpmn2:participant id="Participant_0q88qct" name="Radiologie" processRef="Process_lung-cancer-initial-entry-pathway_radiology">
       <bpmn2:extensionElements>
         <i18n:translation lang="en">Radiologie</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:participant>
-    <bpmn2:participant id="Participant_0dx5hyc" name="Patient:in" processRef="Process_1">
+    <bpmn2:participant id="Participant_0dx5hyc" name="Patient:in" processRef="Process_lung-cancer-initial-entry-pathway">
       <bpmn2:extensionElements>
         <i18n:translation lang="en">Patient:in</i18n:translation>
       </bpmn2:extensionElements>
@@ -201,7 +201,7 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
     <bpmn2:association id="Association_1szcvtm" associationDirection="None" sourceRef="Activity_05vaiqf" targetRef="TextAnnotation_0czjt3t" />
     <bpmn2:association id="Association_1qg0mq7" associationDirection="None" sourceRef="Gateway_1rj76cy" targetRef="TextAnnotation_0pdazv6" />
   </bpmn2:collaboration>
-  <bpmn2:process id="Process_0decs29">
+  <bpmn2:process id="Process_lung-cancer-initial-entry-pathway_referrer">
     <bpmn2:sequenceFlow id="Flow_0ij0ein" sourceRef="Activity_0wyhje1" targetRef="Gateway_0anjn4t" />
     <bpmn2:sequenceFlow id="Flow_0fqmc8w" sourceRef="Event_05d77mb" targetRef="Activity_1ty9itk" />
     <bpmn2:sequenceFlow id="Flow_1sefj6f" sourceRef="Gateway_0anjn4t" targetRef="Event_18dhto9" />
@@ -373,7 +373,7 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
       <bpmn2:incoming>Flow_01trcwo</bpmn2:incoming>
     </bpmn2:endEvent>
   </bpmn2:process>
-  <bpmn2:process id="Process_118gy0y">
+  <bpmn2:process id="Process_lung-cancer-initial-entry-pathway_radiology">
     <bpmn2:laneSet id="LaneSet_1bjddmj" />
     <bpmn2:sequenceFlow id="Flow_098aojk" sourceRef="Activity_1xo270x" targetRef="Activity_1sb446l" />
     <bpmn2:sequenceFlow id="Flow_1tr7c7q" sourceRef="Event_0m6ynjc" targetRef="Activity_1xo270x" />
@@ -697,7 +697,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:endEvent>
     <bpmn2:association id="Association_14iqm9g" associationDirection="None" sourceRef="Gateway_157abif" targetRef="TextAnnotation_0qkhxne" />
   </bpmn2:process>
-  <bpmn2:process id="Process_1" isExecutable="false">
+  <bpmn2:process id="Process_lung-cancer-initial-entry-pathway" name="Lungenkrebs Teilpfad Initialer Einstieg" isExecutable="false">
     <bpmn2:task id="Activity_1j86qnm" name="Notaufnahme aufsuchen">
       <bpmn2:extensionElements>
         <i18n:translation lang="en">Notaufnahme aufsuchen</i18n:translation>
