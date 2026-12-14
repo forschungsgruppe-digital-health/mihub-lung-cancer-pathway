@@ -59,7 +59,7 @@ Proposed — to be confirmed by the maintainer with the merge of the pull reques
 
 Unchanged third-party source files live under `sources/<publisher>/`, never under `models/`. The first
 and only folder is `sources/interop-council/` with the 13 BPMN sub-journeys of the Fachanwender Journey
-Onkologie. Files keep their original names and bytes. Each folder carries a `README.md` (source URL,
+Onkologie. Files keep their original bytes. **Amended 2026-12-14 (maintainer):** file names carry the publisher prefix `interop-council-` in front of the original name (e.g. `interop-council-hausarzt.bpmn`); the original names are recorded in the folder README. Each folder carries a `README.md` (source URL,
 retrieval date, verbatim reuse note, licence, attribution, statement that nothing was changed, use in
 MiHUB per file) and a `SHA256SUMS` file.
 
@@ -72,7 +72,8 @@ FGDH documentation (CC BY 4.0, default annotation). `.gitattributes` marks `/sou
 
 ### Decision 3 — Outside the gates
 
-`sources/` is not added to `ROOTS` in `tools/bpmn-files.mjs`. The naming convention (ADR-0004), bpmnlint,
+`sources/` is not added to `ROOTS` in `tools/bpmn-files.mjs`, and `tools/check-naming.mjs` skips `sources/`
+(rule 1 "every `.bpmn` lives under `models/`" would otherwise fail; covered by a test). The naming convention (ADR-0004), bpmnlint,
 the metrics gate, the roundtrip and the XSD layer do not apply. The files are not subject to the
 acceptance test.
 
@@ -85,7 +86,11 @@ answered Q1 and Q3 of ADR-0005.
 ### Decision 5 — Who adds the files
 
 A human adds the `.bpmn` files, from a fresh download of the source page where possible, enters the
-retrieval date in the folder README and verifies `sha256sum -c SHA256SUMS`. If the fresh download
+retrieval date in the folder README and verifies `sha256sum -c SHA256SUMS`. **Amended 2026-12-14:** on
+explicit maintainer instruction the 13 files were added AI-assisted in the initial pull request. The files on
+the source server were hashed on 2026-12-14 (server `Last-Modified` 2023-07-25); all 13 SHA-256 values and
+sizes equal the research group's working copy of 2026-04-07, from which the bytes were taken. This is a
+one-off exception for unchanged third-party files; the rule for project models is unchanged. If the fresh download
 differs from the recorded checksums, the checksums of the fresh download are recorded and the
 difference is noted here with a dated marker. Agents prepare documentation only.
 
@@ -94,7 +99,10 @@ difference is noted here with a dated marker. Agents prepare documentation only.
 PNG renders, the position paper, the data-elements spreadsheet and the GOLD whitepaper of the source
 page (no licence stated, or the reach of the reuse note is open — ADR-0005, Q10); the CraNE source files
 (pending the internal confirmation of ADR-0005, Decision 3); models whose origin and rights are not
-documented.
+documented. The MASTER study-inclusion pathway is **not** upstream material: it was developed by FGDH and
+NCT Dresden in the predecessor project MiHUBx and is added as a project model under
+`models/lung-cancer-study-inclusion-pathway` (maintainer statement 2026-12-14: publishable under the licence
+of the other models).
 
 ## Consequences
 
@@ -111,13 +119,15 @@ documented.
 
 ## Open items
 
-- Maintainer: confirm the decision; add the 13 `.bpmn` files; enter the retrieval date; run
-  `sha256sum -c`; confirm the use of `nachsorge.bpmn` and `klinische-studie.bpmn` in the folder README.
+- Maintainer: confirm the decision (status → accepted) with the merge.
 - Maintainer / Justiziariat: Q1, Q3, Q10 of ADR-0005; afterwards decide on Decision 4 (archive or not).
 - Maintainer + group lead: CraNE source files — only after the internal confirmation (ADR-0005,
   Decision 3); would become `sources/crane/` with its own README.
-- The checksums in this pull request were computed on 2026-12-14 from the research group's working
-  copy (file date 2026-04-07), not from a fresh download.
+- EU4Health terms for the CraNE results (checked 2026-12-14, EU4H MGA v1.1): results are owned by the
+  beneficiaries (Art. 16.2), the granting authority receives its own rights of use (Art. 16.3), and an
+  open-licence duty towards third parties exists only where the call conditions impose continuity or
+  interoperability obligations (Annex 5). There is no general open licence for project outputs; the licence
+  is granted by the owning beneficiaries.
 
 > Amendments: never rewrite an accepted ADR — add a dated marker in place
 > (`*(status YYYY-MM-DD: …)*`, `**Amended YYYY-MM-DD:** …`, `*[Corrected YYYY-MM-DD: …]*`,

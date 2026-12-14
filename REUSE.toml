@@ -25,6 +25,13 @@ SPDX-FileCopyrightText = [
 ]
 SPDX-License-Identifier = "CC-BY-SA-4.0"
 
+# MASTER study-inclusion pathway — FGDH + NCT Dresden, developed in the predecessor project MiHUBx.
+[[annotations]]
+path = ["models/lung-cancer-study-inclusion-pathway.*"]
+precedence = "override"
+SPDX-FileCopyrightText = "Forschungsgruppe Digital Health, Technische Universität Dresden, and Nationales Centrum für Tumorerkrankungen (NCT) Dresden — developed in the MiHUBx project"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
 # Unchanged upstream source files (third-party, not project results) — docs/decisions/0006-upstream-source-files.md.
 # The folder README.md and SHA256SUMS are FGDH documentation and fall under the default annotation.
 [[annotations]]
