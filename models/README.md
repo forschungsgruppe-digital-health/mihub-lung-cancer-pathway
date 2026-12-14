@@ -13,7 +13,7 @@ Soundness-Urteil (STR-1…4, beratend); **Quellen** verweist auf die Zeile des M
 
 > **Lesehilfe zur Spalte „Status“:** Die dort genannten Befunde stammen aus der **automatischen Prüfung der Modell-Zeichnung**
 > (Namenskonventionen, Gateway-Typen, Struktur, Erreichbarkeit) und sagen **nichts über die medizinische Richtigkeit** aus — diese
-> entscheidet der **Abnahmetest**, den **bisher kein Modell bestanden hat** (Version 1.0.0 bleibt der ersten „Abnahme“ vorbehalten).
+> entscheidet der **Abnahmetest**, den **bisher zwei Modelle im Kommentierungsverfahren bestanden haben** (Screening und initialer Einstieg, siehe [`docs/governance/protokolle/`](../docs/governance/protokolle/)) (Version 1.0.0 bleibt der ersten „Abnahme“ vorbehalten).
 > „Soundness VIOLATION/INCONCLUSIVE“ heißt: der automatische Modellprüfer fand einen nicht erreichbaren oder nicht terminierenden Pfad
 > bzw. konnte das Modell nicht analysieren — auch das ist eine Aussage über die Modellierung, nicht über die Medizin; die je Modell verlinkten Issues beschreiben jeden Befund auf Deutsch.
 > _"Status" findings are automated checks of the model DRAWING, not of the medicine — medical correctness is decided in the acceptance test („Abnahmetest“), which no model has passed yet._

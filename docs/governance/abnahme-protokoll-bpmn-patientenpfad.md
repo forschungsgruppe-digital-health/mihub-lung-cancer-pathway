@@ -1,13 +1,13 @@
 <!--
 Repo-Pfad: docs/governance/abnahme-protokoll-bpmn-patientenpfad.md
-Grundlage (Kriterien & Begründung): abnahme-checkliste-bpmn-patientenpfad.md (Instrument v0.3.1),
+Grundlage (Kriterien & Begründung): abnahme-checkliste-bpmn-patientenpfad.md (Instrument v0.4.0),
 abnahme-handout-bpmn-patientenpfad.md
 Protokoll-Vorlage Version: 1.0
 -->
 
 # Abnahmetestprotokoll — BPMN-modellierter Patientenpfad
 
-*Auszufüllen im Abnahmetesttermin. Kriteriengrundlage: Instrument v0.3.1 (IDs identisch). Bei Unklarheit zu einem Kriterium siehe Handout.*
+*Auszufüllen im Abnahmetesttermin. Kriteriengrundlage: Instrument v0.4.0 (IDs identisch). Bei Unklarheit zu einem Kriterium siehe Handout.*
 
 ## 0. Rahmendaten
 
@@ -17,13 +17,14 @@ Protokoll-Vorlage Version: 1.0
 | Modellversion / Commit-Hash | |
 | Artefakt-/Repository-Link | |
 | Ziel-Conformance-Klasse | ☐ Descriptive ☐ Analytic ☐ Common Executable |
+| Verfahren | ☐ Termin ☐ Kommentierungsverfahren (Frist: ____) |
 | Datum / Ort des Abnahmetests | |
-| Kriteriengrundlage | Abnahmetest-Instrument v0.3.1 |
+| Kriteriengrundlage | Abnahmetest-Instrument v0.4.0 |
 | Protokoll-ID | |
 
 ### Teilnehmende
 
-| Name | Rolle | Anwesend |
+| Organisation / Funktion (keine Namen, keine Unterschriften im Repository) | Rolle | Beteiligt |
 |---|---|---|
 | | Klinischer Lead | ☐ |
 | | Technischer Lead | ☐ |
@@ -128,6 +129,6 @@ _____________________________________________________________
 - ☐ Modellexport / Diagramm (Datei, Version)
 - ☐ Soundness-/Analyse-Report (Tool, Datum)
 - ☐ Protokoll der klinischen Validierungssitzung(en) (Beleg zu SEM-6)
-- ☐ Abnahmetest-Instrument v0.3.1 · ☐ Begleit-Handout
+- ☐ Abnahmetest-Instrument v0.4.0 · ☐ Begleit-Handout
 
 *Dieses Protokoll dokumentiert einen einzelnen Abnahmetest. Frühere Abnahmetests desselben Pfads bleiben als eigene Protokolle erhalten (Versionsnachvollziehbarkeit).*

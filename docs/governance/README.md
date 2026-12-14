@@ -10,7 +10,7 @@ English `*.en.md` is a translation kept in sync at the same version (repo langua
 
 | Document | Version | DE (original) | EN (translation) |
 |---|---|---|---|
-| **Acceptance-Test Checklist** — the instrument (criteria, severities, methods, gates) | 0.3.1 | [DE](abnahme-checkliste-bpmn-patientenpfad.md) | [EN](abnahme-checkliste-bpmn-patientenpfad.en.md) |
+| **Acceptance-Test Checklist** — the instrument (criteria, severities, methods, gates) | 0.4.0 | [DE](abnahme-checkliste-bpmn-patientenpfad.md) | [EN](abnahme-checkliste-bpmn-patientenpfad.en.md) |
 | **Handout** — rationale + one lung-cancer example per criterion (with sources) | 0.2 | [DE](abnahme-handout-bpmn-patientenpfad.md) | [EN](abnahme-handout-bpmn-patientenpfad.en.md) |
 | **Acceptance-Test Protocol** — fill-in sign-off form (one per acceptance test) | 1.0 | [DE](abnahme-protokoll-bpmn-patientenpfad.md) | [EN](abnahme-protokoll-bpmn-patientenpfad.en.md) |
 

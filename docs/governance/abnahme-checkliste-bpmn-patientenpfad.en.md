@@ -1,7 +1,7 @@
 ---
 title: "Acceptance Test Checklist for BPMN-Modelled Patient Pathways"
 short_title: "BPMN-CP Acceptance-Test Instrument"
-version: "0.3.1"
+version: "0.4.0"
 status: "Proposed artifact (DSR) – conceptually derived from kernel theories, not yet empirically validated"
 language: "EN"
 author: "Susky, M.; Scheel, R.; Schlieter, H."
@@ -17,7 +17,7 @@ Provided for reference; keep both language versions in sync and at the same vers
 Status: draft — not final, likely to change. Change history: docs/governance/CHANGELOG.md.
 -->
 
-# Acceptance Test Checklist for BPMN-Modelled Patient Pathways (v0.3.1)
+# Acceptance Test Checklist for BPMN-Modelled Patient Pathways (v0.4.0)
 
 ## Suggested citation
 
@@ -65,7 +65,7 @@ The acceptance-test logic follows the distinction between **verification vs. val
 
 ### B. Clinical content validity — *clinical acceptance test*
 
-- [ ] **SEM-1** **Multidisciplinary**: all participating disciplines visible as a lane. *(Must · R)*
+- [ ] **SEM-1** **Multidisciplinary**: all participating disciplines visible as a lane or pool. 👉 *concretely:* in an overarching pathway that only calls sub-pathways, the criterion is met when the disciplines are visible in the called sub-pathways (§ 3a). *(Must · R)*
 - [ ] **SEM-2** **Guideline/evidence reference** noted at important steps (e.g. S3 guideline / nNGM). *(Should\* · R)*
 - [ ] **SEM-3** **Essential treatment steps** complete (incl. restaging, follow-up care). *(Should\* · R)*
 - [ ] **SEM-4** Transitions tied to **deadlines/criteria**. *(Should\* · R)*
@@ -77,7 +77,7 @@ The acceptance-test logic follows the distinction between **verification vs. val
 
 ### C. Understandability for both sides — *joint acceptance test*
 
-- [ ] **PRA-1** Clinical and IT side **understand the model identically** (joint walkthrough). *(Must · R)*
+- [ ] **PRA-1** Clinical and IT side **understand the model identically**. 👉 *concretely:* joint walkthrough **or** joint review in a workshop and a commenting round (§ 3a). *(Must · R)*
 - [ ] **PRA-2** **Overview and technical detail view** available. *(Should · R)*
 - [ ] **PRA-3** **Relevance**: no superfluous elements. *(Should · R)*
 
@@ -90,6 +90,35 @@ The acceptance-test logic follows the distinction between **verification vs. val
 | Pragmatic | PRA-1 | R |
 
 **Overall acceptance test** only with all three gates. Document open Should items in the sign-off with measure/deadline.
+
+### 3a. Procedure, evidence and acceptance levels (new in v0.4.0)
+
+The criteria are unchanged. This section defines **how** they may be evidenced, so that the instrument fits the way a consortium project works.
+
+**Procedure.** An acceptance test can be run in two ways:
+
+| Procedure | Course | Evidence |
+|---|---|---|
+| **Meeting** | joint acceptance-test meeting with walkthrough | protocol of the meeting |
+| **Commenting procedure** | The model was reviewed jointly in workshops and commenting rounds. To conclude, it is sent to the participants with the checklist and a deadline for objections of at least two weeks | acceptance record referring to workshops, commenting rounds and deadline |
+
+**Consensus (SEM-6) and shared understanding (PRA-1)** are reached in the commenting procedure when (1) the model was walked through beforehand in at least one workshop or commenting round with the clinical and the technical side, (2) all objections received by the deadline have been handled and documented, and (3) no unhandled objection remains at the deadline. Criteria that a response did not rate do not count as objections. The acceptance record lists them with a note on how they were addressed.
+
+**Structural correctness (STR-1…STR-4).** Evidence is automatic (A). Where the tool reports a finding or cannot check a model conclusively (for example several pools with message flows, intermediate events or typed start events), the criterion may be evidenced by review (R) with a documented justification per finding. A finding without justification remains an open Must.
+
+**Overarching pathways.** A pathway that calls sub-pathways counts as accepted when the sub-pathways it addresses and that were refined in the project are accepted and it meets the technical gate itself.
+
+**Adopted models.** Models adopted from prior work and not revised in the project do not undergo an acceptance test. They are listed with source, licence and kind of change.
+
+**Acceptance levels.**
+
+| Level | Condition |
+|---|---|
+| **Accepted** | all three gates met, no open items |
+| **Accepted with conditions** | all three gates met, with individual Must criteria met via the evidence of this section or Should items open. Each condition has a measure, an owner and a deadline |
+| **Not accepted** | one gate not met |
+
+**Earlier checklist.** Acceptances with the project-internal checklist of November 2026 (A1–A8, B1–B7, C1–C3) remain valid. Mapping: A1–A5 = SYN-1…SYN-5, A6–A8 = STR-2…STR-4, B1–B7 = SEM-1…SEM-7, C1–C3 = PRA-1…PRA-3. STR-1 is to be evidenced.
 
 ---
 
@@ -168,6 +197,7 @@ A **formative → summative** evaluation trajectory is planned in the sense of F
 
 ## 9. Changelog
 
+- **v0.4.0** — Procedure and evidence defined (§ 3a): commenting procedure besides the meeting, consensus and shared understanding via workshops, commenting and deadline, review with justification for STR findings, rule for overarching pathways and adopted models, acceptance levels, mapping of the earlier checklist. SEM-1 and PRA-1 made precise. Criteria and gates are unchanged.
 - **v0.3.1** — BPMN4CP reference made precise: Revised = HICSS 2016 (pp. 3249–3258, DOI 10.1109/HICSS.2016.407); BIBM 2014 and HICSS 2016 versions cited separately.
 - **v0.3** — Publication-ready instrument version: front matter, derivation note, Construct-to-source mapping, evaluation plan, references, license/citation.
 - **v0.2** — Beginner suitability (glossary, check questions), full-text reconciliation of the core sources.
