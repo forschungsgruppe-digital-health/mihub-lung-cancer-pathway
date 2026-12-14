@@ -24,9 +24,9 @@
     <bpmn2:textAnnotation id="TextAnnotation_1e63kee">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="en">The patient's decision is documented</i18n:translation>
-        <i18n:translation target="@text" lang="de">Die Entscheidung des Patienten wird dokumentiert</i18n:translation>
+        <i18n:translation target="@text" lang="de">Die Patientenentscheidung wird dokumentiert</i18n:translation>
       </bpmn2:extensionElements>
-      <bpmn2:text>Die Entscheidung des Patienten wird dokumentiert</bpmn2:text>
+      <bpmn2:text>Die Patientenentscheidung wird dokumentiert</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_Vorschau_G01">
       <bpmn2:extensionElements>
