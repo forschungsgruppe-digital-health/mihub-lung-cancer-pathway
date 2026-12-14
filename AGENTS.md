@@ -32,7 +32,7 @@ There is no application here.
   export-ignored (verify with `git archive HEAD | tar -t`).
 - **Upstream source files** (`sources/<publisher>/`): unchanged third-party originals kept for
   provenance only — not project models, outside the quality gate and the naming convention, added by
-  humans only ([`docs/decisions/0006`](docs/decisions/0006-upstream-source-files.md)).
+  humans or on explicit maintainer instruction ([`docs/decisions/0006`](docs/decisions/0006-upstream-source-files.md)).
 - **Dev/CI tooling:** a `package.json` (devDependencies only, `private`, `type: module`)
   plus `tools/`. `node_modules/` is **git-ignored and never committed** — so the
   toolchain never pollutes the published artifact. Rationale: [`docs/decisions/0001`](docs/decisions/0001-repo-tooling-and-conformance-gate.md).

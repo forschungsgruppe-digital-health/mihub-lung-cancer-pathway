@@ -98,6 +98,8 @@ difference is noted here with a dated marker. Agents prepare documentation only.
 
 PNG renders, the position paper, the data-elements spreadsheet and the GOLD whitepaper of the source
 page (no licence stated, or the reach of the reuse note is open — ADR-0005, Q10); the CraNE source files
+— `sources/crane/README.md` only links to the published CraNE documents and states that no licence is
+published (maintainer decision 2026-12-14) —
 (pending the internal confirmation of ADR-0005, Decision 3); models whose origin and rights are not
 documented. The MASTER study-inclusion pathway is **not** upstream material: it was developed by FGDH and
 NCT Dresden in the predecessor project MiHUBx and is added as a project model under
