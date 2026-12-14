@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:omgdc="http://www.omg.org/spec/DD/20100524/DC" xmlns:omgdi="http://www.omg.org/spec/DD/20100524/DI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" id="Definitions_1" targetNamespace="http://bpmn.io/schema/bpmn" exporter="Camunda Modeler" exporterVersion="5.51.1">
   <collaboration id="Collaboration_LuKrFrueh">
-    <participant id="Participant_05x1big" name="Versicherte / Zu untersuchende Person" processRef="Process_0zf2amb">
+    <participant id="Participant_05x1big" name="Versicherte / Zu untersuchende Person" processRef="Process_lung-cancer-screening-pathway">
       <extensionElements>
         <i18n:translation lang="de">Versicherte / Zu untersuchende Person</i18n:translation>
       </extensionElements>
     </participant>
-    <participant id="Participant_00hsnkf" name="Arbeitsmedizin / Allgemeinmedizin / Innere Medizin" processRef="Process_0eh0c9q">
+    <participant id="Participant_00hsnkf" name="Arbeitsmedizin / Allgemeinmedizin / Innere Medizin" processRef="Process_lung-cancer-screening-pathway_general-practice">
       <extensionElements>
         <i18n:translation lang="de">Arbeitsmedizin / Allgemeinmedizin / Innere Medizin</i18n:translation>
         <i18n:translation lang="en">Arbeitsmedizin / Allgemeinmedizin / Innere Medizin</i18n:translation>
       </extensionElements>
     </participant>
-    <participant id="Participant_137upzq" name="Radiologische Praxis / Klinik" processRef="Process_04zhnpp" />
+    <participant id="Participant_137upzq" name="Radiologische Praxis / Klinik" processRef="Process_lung-cancer-screening-pathway_radiology" />
     <messageFlow id="Flow_1qis001" name="Rückmeldung Radiologie" sourceRef="Activity_12ef5s1" targetRef="Event_13jgib0">
       <extensionElements>
         <i18n:translation lang="en">Rückmeldung Radiologie</i18n:translation>
@@ -280,7 +280,7 @@ Funktionen: Detektion und Volumetrie von Lungenrundherden, Berechnung der Volume
     <association id="Association_1yt5wi0" associationDirection="None" sourceRef="Activity_12ef5s1" targetRef="TextAnnotation_166tknw" />
     <association id="Association_00ngtag" associationDirection="None" sourceRef="Activity_10riunt" targetRef="TextAnnotation_15896z6" />
   </collaboration>
-  <process id="Process_0zf2amb" name="Versicherte Person" isExecutable="false">
+  <process id="Process_lung-cancer-screening-pathway" name="Versicherte Person" isExecutable="false">
     <laneSet id="LaneSet_0mk8eqk" />
     <startEvent id="Event_1hd295c" name="Aus Eigeninitiative an LKS interessiert">
       <extensionElements>
@@ -426,7 +426,7 @@ eingegangen</i18n:translation>
     <sequenceFlow id="Flow_03ooctr" sourceRef="Event_0i87qsx" targetRef="Event_11uljw2" />
     <sequenceFlow id="Flow_1jnbek5" sourceRef="Gateway_1rf44ls" targetRef="Event_0i87qsx" />
   </process>
-  <process id="Process_0eh0c9q" name="Allgemeinmedizinische / Internistische Praxis" isExecutable="false">
+  <process id="Process_lung-cancer-screening-pathway_general-practice" name="Allgemeinmedizinische / Internistische Praxis" isExecutable="false">
     <intermediateCatchEvent id="Event_13jgib0" name="Rückmeldung der Radiologie eingegangen">
       <extensionElements>
         <i18n:translation lang="en">Rückmeldung der Radiologie eingegangen</i18n:translation>
@@ -633,7 +633,7 @@ ausstellen</i18n:translation>
       <messageEventDefinition id="MessageEventDefinition_0kt1abl" />
     </endEvent>
   </process>
-  <process id="Process_04zhnpp" name="Radiologische Praxis / Klinik" isExecutable="false">
+  <process id="Process_lung-cancer-screening-pathway_radiology" name="Radiologische Praxis / Klinik" isExecutable="false">
     <laneSet id="LaneSet_14m81n7">
       <lane id="Lane_1nxn6lf" name="Erstbefunder (Radiologe)">
         <extensionElements>
