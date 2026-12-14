@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bpmn:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" id="Definitions_12s965s" targetNamespace="http://bpmn.io/schema/bpmn" exporter="bpmn-js (https://demo.bpmn.io)" exporterVersion="18.33.1">
   <bpmn:collaboration id="Collaboration_0lcpool">
-    <bpmn:participant id="Participant_0hausae" name="Hausärzt:innen" processRef="Process_0hausae" />
-    <bpmn:participant id="Participant_0patien" name="Patient:innen" processRef="Process_0patien" />
-    <bpmn:participant id="Participant_0klinik" name="Klinik/Zentrum" processRef="Process_1wzoa6p" />
+    <bpmn:participant id="Participant_0hausae" name="Hausärztliche Praxis" processRef="Process_lung-cancer-treatment-planning-pathway_general-practice" />
+    <bpmn:participant id="Participant_0patien" name="Patient:in" processRef="Process_lung-cancer-treatment-planning-pathway" />
+    <bpmn:participant id="Participant_0klinik" name="Klinik/Zentrum" processRef="Process_lung-cancer-treatment-planning-pathway_clinic" />
     <bpmn:messageFlow id="MessageFlow_0gespr1" sourceRef="Activity_03l52fk" targetRef="Event_07chlkt" />
     <bpmn:messageFlow id="MessageFlow_0entsc1" sourceRef="Activity_0az48so" targetRef="Event_1wdx3nn" />
     <bpmn:messageFlow id="MessageFlow_0ueber1" sourceRef="Activity_1ep8d6u" targetRef="Event_1asbpko" />
@@ -40,10 +40,10 @@
     </bpmn:textAnnotation>
     <bpmn:association id="Association_0e5vtiu" associationDirection="None" sourceRef="Activity_0oitch6" targetRef="TextAnnotation_1upvs8p" />
   </bpmn:collaboration>
-  <bpmn:process id="Process_0hausae" isExecutable="false">
-    <bpmn:startEvent id="Event_0p7nuh5" name="Anforderung von Dokumenten für Pat.">
+  <bpmn:process id="Process_lung-cancer-treatment-planning-pathway_general-practice" isExecutable="false">
+    <bpmn:startEvent id="Event_0p7nuh5" name="Anforderung von Dokumenten für Patient:in">
       <bpmn:extensionElements>
-        <i18n:translation lang="de">Anforderung von Dokumenten für Pat.</i18n:translation>
+        <i18n:translation lang="de">Anforderung von Dokumenten für Patient:in</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_0g12a8h</bpmn:categoryValueRef>
       <bpmn:outgoing>Flow_1nsg912</bpmn:outgoing>
@@ -69,9 +69,9 @@
     <bpmn:sequenceFlow id="Flow_0agbtcg" sourceRef="Activity_162kadf" targetRef="Gateway_1xngv6u">
       <bpmn:categoryValueRef>CategoryValue_0g12a8h</bpmn:categoryValueRef>
     </bpmn:sequenceFlow>
-    <bpmn:startEvent id="Event_1o0z5m1" name="zur Diagnose und Behandlungs-optionen (mit Pat.)">
+    <bpmn:startEvent id="Event_1o0z5m1" name="zur Diagnose und Behandlungs-optionen (mit Patient:in)">
       <bpmn:extensionElements>
-        <i18n:translation lang="de">zur Diagnose und Behandlungs-optionen (mit Pat.)</i18n:translation>
+        <i18n:translation lang="de">zur Diagnose und Behandlungs-optionen (mit Patient:in)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_0g12a8h</bpmn:categoryValueRef>
       <bpmn:outgoing>Flow_1aomwa6</bpmn:outgoing>
@@ -80,9 +80,9 @@
     <bpmn:sequenceFlow id="Flow_1aomwa6" sourceRef="Event_1o0z5m1" targetRef="Gateway_1xngv6u">
       <bpmn:categoryValueRef>CategoryValue_0g12a8h</bpmn:categoryValueRef>
     </bpmn:sequenceFlow>
-    <bpmn:endEvent id="Event_0gk2cz7" name="Übergang des:der Pat. in Behandlungs-phase">
+    <bpmn:endEvent id="Event_0gk2cz7" name="Übergang in Behandlungs-phase">
       <bpmn:extensionElements>
-        <i18n:translation lang="de">Übergang des:der Pat. in Behandlungs-phase</i18n:translation>
+        <i18n:translation lang="de">Übergang in Behandlungs-phase</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_0g12a8h</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_1g2wcaj</bpmn:incoming>
@@ -91,10 +91,10 @@
       <bpmn:categoryValueRef>CategoryValue_0g12a8h</bpmn:categoryValueRef>
     </bpmn:sequenceFlow>
   </bpmn:process>
-  <bpmn:process id="Process_0patien" isExecutable="false">
-    <bpmn:startEvent id="Event_140zpk4" name="Pat. hat Diagnose">
+  <bpmn:process id="Process_lung-cancer-treatment-planning-pathway" name="Lungenkrebs Teilpfad Behandlungsplanung" isExecutable="false">
+    <bpmn:startEvent id="Event_140zpk4" name="Patient:in hat Diagnose">
       <bpmn:extensionElements>
-        <i18n:translation lang="de">Pat. hat Diagnose</i18n:translation>
+        <i18n:translation lang="de">Patient:in hat Diagnose</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:outgoing>Flow_1exfqxp</bpmn:outgoing>
@@ -226,9 +226,9 @@
       <bpmn:outgoing>Flow_0asearr</bpmn:outgoing>
       <bpmn:messageEventDefinition id="MessageEventDefinition_11qngb4" />
     </bpmn:intermediateCatchEvent>
-    <bpmn:task id="Activity_0yxhtc6" name="Gespräch mit Hausarzt:ärztin führen">
+    <bpmn:task id="Activity_0yxhtc6" name="Gespräch mit hausärztlicher Praxis führen">
       <bpmn:extensionElements>
-        <i18n:translation lang="de">Gespräch mit Hausarzt:ärztin führen</i18n:translation>
+        <i18n:translation lang="de">Gespräch mit hausärztlicher Praxis führen</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_0asearr</bpmn:incoming>
@@ -271,8 +271,8 @@
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
     </bpmn:sequenceFlow>
   </bpmn:process>
-  <bpmn:process id="Process_1wzoa6p" isExecutable="false">
-    <bpmn:startEvent id="StartEvent_1rv13og" name="Pat. in einem klinisch stabilen Zustand">
+  <bpmn:process id="Process_lung-cancer-treatment-planning-pathway_clinic" isExecutable="false">
+    <bpmn:startEvent id="StartEvent_1rv13og" name="Patient:in in einem klinisch stabilen Zustand">
       <bpmn:outgoing>Flow_0tztkgk</bpmn:outgoing>
     </bpmn:startEvent>
     <bpmn:task id="Activity_0oitch6" name="Komorbiditäten klinisch bewerten">
@@ -429,9 +429,9 @@
         <i18n:translation lang="de">Nein</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
-    <bpmn:task id="Activity_18ch6ne" name="Pat.-Entscheidung dokumentieren">
+    <bpmn:task id="Activity_18ch6ne" name="Patientenentscheidung dokumentieren">
       <bpmn:extensionElements>
-        <i18n:translation lang="de">Pat.-Entscheidung dokumentieren</i18n:translation>
+        <i18n:translation lang="de">Patientenentscheidung dokumentieren</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1iii2nh</bpmn:incoming>
       <bpmn:outgoing>Flow_1jks075</bpmn:outgoing>
@@ -445,9 +445,9 @@
     </bpmn:endEvent>
     <bpmn:sequenceFlow id="Flow_1jks075" sourceRef="Activity_18ch6ne" targetRef="Activity_1ep8d6u" />
     <bpmn:sequenceFlow id="Flow_1iii2nh" sourceRef="Event_1wdx3nn" targetRef="Activity_18ch6ne" />
-    <bpmn:intermediateCatchEvent id="Event_1wdx3nn" name="Pat.-Entscheidung erhalten">
+    <bpmn:intermediateCatchEvent id="Event_1wdx3nn" name="Patientenentscheidung erhalten">
       <bpmn:extensionElements>
-        <i18n:translation lang="de">Pat.-Entscheidung erhalten</i18n:translation>
+        <i18n:translation lang="de">Patientenentscheidung erhalten</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0njix27</bpmn:incoming>
       <bpmn:outgoing>Flow_1iii2nh</bpmn:outgoing>
@@ -479,24 +479,24 @@
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_0tbbef1" />
-    <bpmn:exclusiveGateway id="Gateway_0dokbed" name="Zusätzliche Dokumente von Hausärzt:in benötigt?">
+    <bpmn:exclusiveGateway id="Gateway_0dokbed" name="Zusätzliche Dokumente von hausärztlicher Praxis benötigt?">
       <bpmn:extensionElements>
-        <i18n:translation lang="de">Zusätzliche Dokumente von Hausärzt:in benötigt?</i18n:translation>
+        <i18n:translation lang="de">Zusätzliche Dokumente von hausärztlicher Praxis benötigt?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0tztkgk</bpmn:incoming>
       <bpmn:outgoing>Flow_0dok001</bpmn:outgoing>
       <bpmn:outgoing>Flow_0dok004</bpmn:outgoing>
     </bpmn:exclusiveGateway>
-    <bpmn:task id="Activity_0dokanf" name="Dokumente bei Hausärzt:in anfordern">
+    <bpmn:task id="Activity_0dokanf" name="Dokumente bei hausärztlicher Praxis anfordern">
       <bpmn:extensionElements>
-        <i18n:translation lang="de">Dokumente bei Hausärzt:in anfordern</i18n:translation>
+        <i18n:translation lang="de">Dokumente bei hausärztlicher Praxis anfordern</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0dok001</bpmn:incoming>
       <bpmn:outgoing>Flow_0dok002</bpmn:outgoing>
     </bpmn:task>
-    <bpmn:intermediateCatchEvent id="Event_0dokerh" name="Dokumente von Hausärzt:in erhalten">
+    <bpmn:intermediateCatchEvent id="Event_0dokerh" name="Dokumente von hausärztlicher Praxis erhalten">
       <bpmn:extensionElements>
-        <i18n:translation lang="de">Dokumente von Hausärzt:in erhalten</i18n:translation>
+        <i18n:translation lang="de">Dokumente von hausärztlicher Praxis erhalten</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0dok002</bpmn:incoming>
       <bpmn:outgoing>Flow_0dok003</bpmn:outgoing>
