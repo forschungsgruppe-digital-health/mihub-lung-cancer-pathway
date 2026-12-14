@@ -36,6 +36,16 @@ test('rejects a .bpmn outside models/ (root-level model)', (t) => {
   assert.match(r.out, /naming: FAIL — 2 violation\(s\)/);
 });
 
+test('ignores unchanged upstream source files under sources/ (ADR-0006)', (t) => {
+  const root = tempDir(t);
+  pair(root, 'lung-cancer-screening-pathway');
+  writeFixture(root, 'sources/interop-council/interop-council-hausarzt.bpmn', MODEL);
+  const r = naming(root);
+  assert.equal(r.status, 0, r.out);
+  assert.match(r.out, /naming: checking 2 model file\(s\) in models\//);
+  assert.match(r.out, /naming: OK/);
+});
+
 test('rejects the pre-ADR-0004 names (lung-cancer_<phase>-subpathway, lcs-…-final)', (t) => {
   const root = tempDir(t);
   pair(root, 'lung-cancer_diagnostic-subpathway');
