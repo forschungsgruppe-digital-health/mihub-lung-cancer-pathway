@@ -1,9 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bpmn:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" id="Definitions_12s965s" targetNamespace="http://bpmn.io/schema/bpmn" exporter="bpmn-js (https://demo.bpmn.io)" exporterVersion="18.33.1">
   <bpmn:collaboration id="Collaboration_0lcpool">
-    <bpmn:participant id="Participant_0hausae" name="Hausärztliche Praxis" processRef="Process_lung-cancer-treatment-planning-pathway_general-practice" />
-    <bpmn:participant id="Participant_0patien" name="Patient:in" processRef="Process_lung-cancer-treatment-planning-pathway" />
-    <bpmn:participant id="Participant_0klinik" name="Klinik/Zentrum" processRef="Process_lung-cancer-treatment-planning-pathway_clinic" />
+    <bpmn:participant id="Participant_0hausae" name="Hausärztliche Praxis" processRef="Process_lung-cancer-treatment-planning-pathway_general-practice">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">Hausärztliche Praxis</i18n:translation>
+        <i18n:translation lang="en">general practitioner</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:participant>
+    <bpmn:participant id="Participant_0patien" name="Patient:in" processRef="Process_lung-cancer-treatment-planning-pathway">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">Patient:in</i18n:translation>
+        <i18n:translation lang="en">patient</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:participant>
+    <bpmn:participant id="Participant_0klinik" name="Klinik/Zentrum" processRef="Process_lung-cancer-treatment-planning-pathway_clinic">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">Klinik/Zentrum</i18n:translation>
+        <i18n:translation lang="en">Treatment - Lung Cancer</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:participant>
     <bpmn:messageFlow id="MessageFlow_0gespr1" sourceRef="Activity_03l52fk" targetRef="Event_07chlkt" />
     <bpmn:messageFlow id="MessageFlow_0entsc1" sourceRef="Activity_0az48so" targetRef="Event_1wdx3nn" />
     <bpmn:messageFlow id="MessageFlow_0ueber1" sourceRef="Activity_1ep8d6u" targetRef="Event_1asbpko" />
@@ -14,6 +29,7 @@
     <bpmn:textAnnotation id="TextAnnotation_0lanxt6">
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="de">inkl. Letalitätsabschätzung (S3-Leitlinie v5.1: S. 180, 184, 188)</i18n:translation>
+        <i18n:translation target="@text" lang="en">incl. estimate of lethality (S3 guideline v5.1: pp. 180, 184, 188)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>inkl. Letalitätsabschätzung (S3-Leitlinie v5.1: S. 180, 184, 188)</bpmn:text>
     </bpmn:textAnnotation>
@@ -21,6 +37,7 @@
     <bpmn:textAnnotation id="TextAnnotation_0rhdb08">
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: S. 182, 185</i18n:translation>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: pp. 182, 185</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>S3-Leitlinie v5.1: S. 182, 185</bpmn:text>
     </bpmn:textAnnotation>
@@ -28,6 +45,7 @@
     <bpmn:textAnnotation id="TextAnnotation_0rv64fs">
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 6.67 (B)</i18n:translation>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: Rec. 6.67 (B)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>S3-Leitlinie v5.1: Empf. 6.67 (B)</bpmn:text>
     </bpmn:textAnnotation>
@@ -35,6 +53,7 @@
     <bpmn:textAnnotation id="TextAnnotation_1upvs8p">
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="de">EKG; ggf. geriatrisches Basis-Assessment, Echokardiografie, Karotis-Doppler-Sonographie, Duplex-Sonographie</i18n:translation>
+        <i18n:translation target="@text" lang="en">ECG; where applicable basic geriatric assessment, echocardiography, carotid Doppler ultrasound, duplex ultrasound</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>EKG; ggf. geriatrisches Basis-Assessment, Echokardiografie, Karotis-Doppler-Sonographie, Duplex-Sonographie</bpmn:text>
     </bpmn:textAnnotation>
@@ -44,6 +63,7 @@
     <bpmn:startEvent id="Event_0p7nuh5" name="Anforderung von Dokumenten für Patient:in">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Anforderung von Dokumenten für Patient:in</i18n:translation>
+        <i18n:translation lang="en">Request for documents for the patient</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_0g12a8h</bpmn:categoryValueRef>
       <bpmn:outgoing>Flow_1nsg912</bpmn:outgoing>
@@ -52,6 +72,7 @@
     <bpmn:task id="Activity_162kadf" name="Dokumente (an Klinik/Zentrum) senden">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Dokumente (an Klinik/Zentrum) senden</i18n:translation>
+        <i18n:translation lang="en">Send documents (to hospital/centre)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_0g12a8h</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_1nsg912</bpmn:incoming>
@@ -72,6 +93,7 @@
     <bpmn:startEvent id="Event_1o0z5m1" name="zur Diagnose und Behandlungs-optionen (mit Patient:in)">
       <bpmn:extensionElements>
         <i18n:translation lang="de">zur Diagnose und Behandlungs-optionen (mit Patient:in)</i18n:translation>
+        <i18n:translation lang="en">on diagnosis and treatment options (with patient)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_0g12a8h</bpmn:categoryValueRef>
       <bpmn:outgoing>Flow_1aomwa6</bpmn:outgoing>
@@ -83,6 +105,7 @@
     <bpmn:endEvent id="Event_0gk2cz7" name="Übergang in Behandlungs-phase">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Übergang in Behandlungs-phase</i18n:translation>
+        <i18n:translation lang="en">Transition to treatment phase</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_0g12a8h</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_1g2wcaj</bpmn:incoming>
@@ -95,6 +118,7 @@
     <bpmn:startEvent id="Event_140zpk4" name="Patient:in hat Diagnose">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Patient:in hat Diagnose</i18n:translation>
+        <i18n:translation lang="en">Patient has diagnosis</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:outgoing>Flow_1exfqxp</bpmn:outgoing>
@@ -102,6 +126,7 @@
     <bpmn:task id="Activity_1m5b21k" name="Termin(e) vereinbaren">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Termin(e) vereinbaren</i18n:translation>
+        <i18n:translation lang="en">Arrange appointment(s)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_1exfqxp</bpmn:incoming>
@@ -113,6 +138,7 @@
     <bpmn:exclusiveGateway id="Gateway_00mwi7s" name="Behandlung der Komorbiditäten notwendig?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Behandlung der Komorbiditäten notwendig?</i18n:translation>
+        <i18n:translation lang="en">Treatment of comorbidities necessary?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_0frshuj</bpmn:incoming>
@@ -125,6 +151,7 @@
     <bpmn:task id="Activity_08lo00z" name="zur Untersuchung von Komorbiditäten gehen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">zur Untersuchung von Komorbiditäten gehen</i18n:translation>
+        <i18n:translation lang="en">Attend examination of comorbidities</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_15ch0u5</bpmn:incoming>
@@ -136,6 +163,7 @@
     <bpmn:task id="Activity_193xoxv" name="Behandlung der Komorbiditäten">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Behandlung der Komorbiditäten</i18n:translation>
+        <i18n:translation lang="en">Treatment of comorbidities</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_0autssk</bpmn:incoming>
@@ -144,6 +172,7 @@
     <bpmn:sequenceFlow id="Flow_0autssk" name="Ja" sourceRef="Gateway_00mwi7s" targetRef="Activity_193xoxv">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
     </bpmn:sequenceFlow>
@@ -159,12 +188,14 @@
     <bpmn:sequenceFlow id="Flow_18ddler" name="Nein" sourceRef="Gateway_00mwi7s" targetRef="Gateway_0y2cjfc">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
     </bpmn:sequenceFlow>
     <bpmn:exclusiveGateway id="Gateway_1k50aog" name="Lungenfunktions-diagnostik notwendig?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Lungenfunktions-diagnostik notwendig?</i18n:translation>
+        <i18n:translation lang="en">Lung function diagnostics necessary?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_00r7jc0</bpmn:incoming>
@@ -177,6 +208,7 @@
     <bpmn:task id="Activity_0ym3r0b" name="Termin(e) für Lungenfunktionsdiagnostik vereinbaren">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Termin(e) für Lungenfunktionsdiagnostik vereinbaren</i18n:translation>
+        <i18n:translation lang="en">Arrange appointment(s) for lung function diagnostics</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_0ij475m</bpmn:incoming>
@@ -185,12 +217,14 @@
     <bpmn:sequenceFlow id="Flow_0ij475m" name="Ja" sourceRef="Gateway_1k50aog" targetRef="Activity_0ym3r0b">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
     </bpmn:sequenceFlow>
     <bpmn:task id="Activity_0oz9hb4" name="zur Lungenfunktionsdiagnostik gehen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">zur Lungenfunktionsdiagnostik gehen</i18n:translation>
+        <i18n:translation lang="en">Attend lung function diagnostics</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_0n1bha8</bpmn:incoming>
@@ -208,6 +242,7 @@
     <bpmn:sequenceFlow id="Flow_121s57c" name="Nein" sourceRef="Gateway_1k50aog" targetRef="Gateway_1qejy1e">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
     </bpmn:sequenceFlow>
@@ -220,6 +255,7 @@
     <bpmn:intermediateCatchEvent id="Event_07chlkt" name="Gespräch zur Diagnose und Behandlungs-optionen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Gespräch zur Diagnose und Behandlungs-optionen</i18n:translation>
+        <i18n:translation lang="en">Discussion of diagnosis and treatment options</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_0zj8fcp</bpmn:incoming>
@@ -229,6 +265,7 @@
     <bpmn:task id="Activity_0yxhtc6" name="Gespräch mit hausärztlicher Praxis führen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Gespräch mit hausärztlicher Praxis führen</i18n:translation>
+        <i18n:translation lang="en">Hold discussion with general practice</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_0asearr</bpmn:incoming>
@@ -240,6 +277,7 @@
     <bpmn:task id="Activity_0az48so" name="Behandlungsentscheidung treffen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Behandlungsentscheidung treffen</i18n:translation>
+        <i18n:translation lang="en">Make treatment decision</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_0h86s1q</bpmn:incoming>
@@ -254,6 +292,7 @@
     <bpmn:intermediateCatchEvent id="Event_1asbpko" name="Überweisungsschein erhalten">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Überweisungsschein erhalten</i18n:translation>
+        <i18n:translation lang="en">Referral slip received</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_1pxlquw</bpmn:incoming>
@@ -263,6 +302,7 @@
     <bpmn:endEvent id="Event_12xmbg7" name="Übergang in Behandlungs-phase">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Übergang in Behandlungs-phase</i18n:translation>
+        <i18n:translation lang="en">Transition to treatment phase</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
       <bpmn:incoming>Flow_1t0wcvq</bpmn:incoming>
@@ -273,29 +313,50 @@
   </bpmn:process>
   <bpmn:process id="Process_lung-cancer-treatment-planning-pathway_clinic" isExecutable="false">
     <bpmn:startEvent id="StartEvent_1rv13og" name="Patient:in in einem klinisch stabilen Zustand">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">Patient:in in einem klinisch stabilen Zustand</i18n:translation>
+        <i18n:translation lang="en">Patient in a clinically stable condition</i18n:translation>
+      </bpmn:extensionElements>
       <bpmn:outgoing>Flow_0tztkgk</bpmn:outgoing>
     </bpmn:startEvent>
     <bpmn:task id="Activity_0oitch6" name="Komorbiditäten klinisch bewerten">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">Komorbiditäten klinisch bewerten</i18n:translation>
+        <i18n:translation lang="en">Clinically assess comorbidities</i18n:translation>
+      </bpmn:extensionElements>
       <bpmn:incoming>Flow_0dok005</bpmn:incoming>
       <bpmn:outgoing>Flow_0u0j07s</bpmn:outgoing>
     </bpmn:task>
     <bpmn:sequenceFlow id="Flow_0tztkgk" sourceRef="StartEvent_1rv13og" targetRef="Gateway_0dokbed" />
     <bpmn:exclusiveGateway id="Gateway_1ncxi23" name="Komorbiditäten vorhanden?">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">Komorbiditäten vorhanden?</i18n:translation>
+        <i18n:translation lang="en">Comorbidities present?</i18n:translation>
+      </bpmn:extensionElements>
       <bpmn:incoming>Flow_0u0j07s</bpmn:incoming>
       <bpmn:outgoing>Flow_08jib5x</bpmn:outgoing>
       <bpmn:outgoing>Flow_1w39dei</bpmn:outgoing>
     </bpmn:exclusiveGateway>
     <bpmn:sequenceFlow id="Flow_0u0j07s" sourceRef="Activity_0oitch6" targetRef="Gateway_1ncxi23" />
     <bpmn:task id="Activity_1k23nx7" name="Komorbiditäten abklären und behandeln">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">Komorbiditäten abklären und behandeln</i18n:translation>
+        <i18n:translation lang="en">Work up and treat comorbidities</i18n:translation>
+      </bpmn:extensionElements>
       <bpmn:incoming>Flow_08jib5x</bpmn:incoming>
       <bpmn:outgoing>Flow_0lpr61f</bpmn:outgoing>
     </bpmn:task>
     <bpmn:sequenceFlow id="Flow_08jib5x" name="Ja" sourceRef="Gateway_1ncxi23" targetRef="Activity_1k23nx7">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:task id="Activity_16uhp3o" name="Risiko für Resektion bewerten">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">Risiko für Resektion bewerten</i18n:translation>
+        <i18n:translation lang="en">Assess risk of resection</i18n:translation>
+      </bpmn:extensionElements>
       <bpmn:incoming>Flow_0lpr61f</bpmn:incoming>
       <bpmn:outgoing>Flow_0c34kuo</bpmn:outgoing>
     </bpmn:task>
@@ -303,6 +364,7 @@
     <bpmn:exclusiveGateway id="Gateway_1milyrh" name="Risiko hoch?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Risiko hoch?</i18n:translation>
+        <i18n:translation lang="en">High risk?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0c34kuo</bpmn:incoming>
       <bpmn:outgoing>Flow_14533tt</bpmn:outgoing>
@@ -310,6 +372,10 @@
     </bpmn:exclusiveGateway>
     <bpmn:sequenceFlow id="Flow_0c34kuo" sourceRef="Activity_16uhp3o" targetRef="Gateway_1milyrh" />
     <bpmn:task id="Activity_1m0w71y" name="Lungenfunktionsdiagnostik durchführen">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">Lungenfunktionsdiagnostik durchführen</i18n:translation>
+        <i18n:translation lang="en">Perform lung function diagnostics</i18n:translation>
+      </bpmn:extensionElements>
       <bpmn:incoming>Flow_1gdn59q</bpmn:incoming>
       <bpmn:outgoing>Flow_1sgw45y</bpmn:outgoing>
       <bpmn:dataOutputAssociation id="DataOutputAssociation_0nub6p2">
@@ -322,7 +388,12 @@
       <bpmn:outgoing>Flow_1gdn59q</bpmn:outgoing>
     </bpmn:exclusiveGateway>
     <bpmn:sequenceFlow id="Flow_1gdn59q" sourceRef="Gateway_07xaxyf" targetRef="Activity_1m0w71y" />
-    <bpmn:sequenceFlow id="Flow_1w39dei" name="Nein" sourceRef="Gateway_1ncxi23" targetRef="Gateway_07xaxyf" />
+    <bpmn:sequenceFlow id="Flow_1w39dei" name="Nein" sourceRef="Gateway_1ncxi23" targetRef="Gateway_07xaxyf">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
     <bpmn:exclusiveGateway id="Gateway_021nduf">
       <bpmn:incoming>Flow_1sgw45y</bpmn:incoming>
       <bpmn:incoming>Flow_14533tt</bpmn:incoming>
@@ -331,19 +402,27 @@
     <bpmn:sequenceFlow id="Flow_14533tt" name="Ja" sourceRef="Gateway_1milyrh" targetRef="Gateway_021nduf">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_1sgw45y" sourceRef="Activity_1m0w71y" targetRef="Gateway_021nduf" />
-    <bpmn:sequenceFlow id="Flow_0oapcy2" name="Nein" sourceRef="Gateway_1milyrh" targetRef="Gateway_07xaxyf" />
+    <bpmn:sequenceFlow id="Flow_0oapcy2" name="Nein" sourceRef="Gateway_1milyrh" targetRef="Gateway_07xaxyf">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:sequenceFlow>
     <bpmn:dataObjectReference id="DataObjectReference_0ligb97" name="Lungenfunktionsbefund (präop. FEV1, TLCO, ppoFEV1, ppoTLCO, PaO2, SaO2, VO2max, ppoVO2max)" dataObjectRef="DataObject_0awbt0y">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Lungenfunktionsbefund (präop. FEV1, TLCO, ppoFEV1, ppoTLCO, PaO2, SaO2, VO2max, ppoVO2max)</i18n:translation>
+        <i18n:translation lang="en">Lung function report (preop. FEV1, TLCO, ppoFEV1, ppoTLCO, PaO2, SaO2, VO2max, ppoVO2max)</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_0awbt0y" />
     <bpmn:task id="Activity_00xhxml" name="Tumorboard">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Tumorboard</i18n:translation>
+        <i18n:translation lang="en">Tumour board</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_00vewo8</bpmn:incoming>
       <bpmn:outgoing>Flow_0f61ll6</bpmn:outgoing>
@@ -359,6 +438,7 @@
     <bpmn:task id="Activity_114o8ft" name="molekulares Tumorboard">
       <bpmn:extensionElements>
         <i18n:translation lang="de">molekulares Tumorboard</i18n:translation>
+        <i18n:translation lang="en">Molecular tumour board</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_16fc8r2</bpmn:incoming>
       <bpmn:outgoing>Flow_1n9fteg</bpmn:outgoing>
@@ -370,6 +450,7 @@
     <bpmn:exclusiveGateway id="Gateway_1e565nj" name="Metastasen vorhanden?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Metastasen vorhanden?</i18n:translation>
+        <i18n:translation lang="en">Metastases present?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0f61ll6</bpmn:incoming>
       <bpmn:outgoing>Flow_16fc8r2</bpmn:outgoing>
@@ -378,11 +459,13 @@
     <bpmn:sequenceFlow id="Flow_16fc8r2" name="Ja" sourceRef="Gateway_1e565nj" targetRef="Activity_114o8ft">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:exclusiveGateway id="Gateway_0ojv9ah" name="weitere Diagnostik notwendig?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">weitere Diagnostik notwendig?</i18n:translation>
+        <i18n:translation lang="en">Further diagnostics necessary?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1n9fteg</bpmn:incoming>
       <bpmn:outgoing>Flow_0xnm49m</bpmn:outgoing>
@@ -392,17 +475,20 @@
     <bpmn:endEvent id="Event_1l7s0fc" name="Übergang zurück zur Diagnostik-Phase">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Übergang zurück zur Diagnostik-Phase</i18n:translation>
+        <i18n:translation lang="en">Transition back to diagnostic phase</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0xnm49m</bpmn:incoming>
     </bpmn:endEvent>
     <bpmn:sequenceFlow id="Flow_0xnm49m" name="Ja" sourceRef="Gateway_0ojv9ah" targetRef="Event_1l7s0fc">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:task id="Activity_03l52fk" name="Patienten-gespräch (Diagnosestellung?)">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Patienten-gespräch (Diagnosestellung?)</i18n:translation>
+        <i18n:translation lang="en">Patient consultation (diagnosis?)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_111kdl7</bpmn:incoming>
       <bpmn:outgoing>Flow_0njix27</bpmn:outgoing>
@@ -427,11 +513,13 @@
     <bpmn:sequenceFlow id="Flow_1d5mr60" name="Nein" sourceRef="Gateway_0ojv9ah" targetRef="Gateway_0gikweu">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:task id="Activity_18ch6ne" name="Patientenentscheidung dokumentieren">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Patientenentscheidung dokumentieren</i18n:translation>
+        <i18n:translation lang="en">Document patient decision</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1iii2nh</bpmn:incoming>
       <bpmn:outgoing>Flow_1jks075</bpmn:outgoing>
@@ -440,6 +528,7 @@
     <bpmn:endEvent id="Event_101c7yk" name="Übergang in Behandlungs-phase">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Übergang in Behandlungs-phase</i18n:translation>
+        <i18n:translation lang="en">Transition to treatment phase</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_14fed56</bpmn:incoming>
     </bpmn:endEvent>
@@ -448,6 +537,7 @@
     <bpmn:intermediateCatchEvent id="Event_1wdx3nn" name="Patientenentscheidung erhalten">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Patientenentscheidung erhalten</i18n:translation>
+        <i18n:translation lang="en">Patient decision received</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0njix27</bpmn:incoming>
       <bpmn:outgoing>Flow_1iii2nh</bpmn:outgoing>
@@ -462,11 +552,13 @@
     <bpmn:sequenceFlow id="Flow_1m51q77" name="Nein" sourceRef="Gateway_1e565nj" targetRef="Gateway_0gikweu">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:task id="Activity_1ep8d6u" name="Überweisungsschein ausstellen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Überweisungsschein ausstellen</i18n:translation>
+        <i18n:translation lang="en">Issue referral slip</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1jks075</bpmn:incoming>
       <bpmn:outgoing>Flow_14fed56</bpmn:outgoing>
@@ -476,12 +568,14 @@
     <bpmn:dataObjectReference id="DataObjectReference_0tbbef1" name="Tumorboardbefund(e)" dataObjectRef="DataObject_0tbbef1">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Tumorboardbefund(e)</i18n:translation>
+        <i18n:translation lang="en">Tumour board report(s)</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_0tbbef1" />
     <bpmn:exclusiveGateway id="Gateway_0dokbed" name="Zusätzliche Dokumente von hausärztlicher Praxis benötigt?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Zusätzliche Dokumente von hausärztlicher Praxis benötigt?</i18n:translation>
+        <i18n:translation lang="en">Additional documents needed from general practice?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0tztkgk</bpmn:incoming>
       <bpmn:outgoing>Flow_0dok001</bpmn:outgoing>
@@ -490,6 +584,7 @@
     <bpmn:task id="Activity_0dokanf" name="Dokumente bei hausärztlicher Praxis anfordern">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Dokumente bei hausärztlicher Praxis anfordern</i18n:translation>
+        <i18n:translation lang="en">Request documents from general practice</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0dok001</bpmn:incoming>
       <bpmn:outgoing>Flow_0dok002</bpmn:outgoing>
@@ -497,6 +592,7 @@
     <bpmn:intermediateCatchEvent id="Event_0dokerh" name="Dokumente von hausärztlicher Praxis erhalten">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Dokumente von hausärztlicher Praxis erhalten</i18n:translation>
+        <i18n:translation lang="en">Documents received from general practice</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0dok002</bpmn:incoming>
       <bpmn:outgoing>Flow_0dok003</bpmn:outgoing>
@@ -510,6 +606,7 @@
     <bpmn:sequenceFlow id="Flow_0dok001" name="Ja" sourceRef="Gateway_0dokbed" targetRef="Activity_0dokanf">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_0dok002" sourceRef="Activity_0dokanf" targetRef="Event_0dokerh" />
@@ -517,30 +614,35 @@
     <bpmn:sequenceFlow id="Flow_0dok004" name="Nein" sourceRef="Gateway_0dokbed" targetRef="Gateway_0dokmrg">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_0dok005" sourceRef="Gateway_0dokmrg" targetRef="Activity_0oitch6" />
     <bpmn:dataObjectReference id="DataObjectReference_0medpla" name="Medikationsplan" dataObjectRef="DataObject_0medpla">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Medikationsplan</i18n:translation>
+        <i18n:translation lang="en">Medication plan</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_0medpla" />
     <bpmn:dataObjectReference id="DataObjectReference_0stagin" name="Staging/Diagnostik" dataObjectRef="DataObject_0stagin">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Staging/Diagnostik</i18n:translation>
+        <i18n:translation lang="en">Staging/diagnostics</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_0stagin" />
     <bpmn:dataObjectReference id="DataObjectReference_0arztbr" name="Arztbrief" dataObjectRef="DataObject_0arztbr">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Arztbrief</i18n:translation>
+        <i18n:translation lang="en">doctor's letter</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_0arztbr" />
     <bpmn:textAnnotation id="TextAnnotation_0qvto4u">
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="de">S3-Leitlinie v5.1: Empf. 6.68 (B), S. 182</i18n:translation>
+        <i18n:translation target="@text" lang="en">S3 guideline v5.1: Rec. 6.68 (B), p. 182</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>S3-Leitlinie v5.1: Empf. 6.68 (B), S. 182</bpmn:text>
     </bpmn:textAnnotation>
@@ -548,12 +650,14 @@
     <bpmn:textAnnotation id="TextAnnotation_1izlz06">
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="de">Pneumologie, Thoraxchirugie, Onkologie, Strahlentherapie</i18n:translation>
+        <i18n:translation target="@text" lang="en">Pneumology, thoracic surgery, oncology, radiotherapy</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>Pneumologie, Thoraxchirugie, Onkologie, Strahlentherapie</bpmn:text>
     </bpmn:textAnnotation>
     <bpmn:textAnnotation id="TextAnnotation_1kgcc4d">
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="de">Spirometrie + CO-Transfer-Faktor (FEV1, TLCO); ggf. Blutgasanalyse in Ruhe, Ganzkörperplethysmographie oder komplette Lungenfunktionsprüfung mit Spirometrie, quantitative Lungenperfusionsszintigrafie, Spiroergometrie (S3-Leitlinie v5.1: Abb. 11, Empf. 6.69–6.71)</i18n:translation>
+        <i18n:translation target="@text" lang="en">Spirometry + CO transfer factor (FEV1, TLCO); where applicable blood gas analysis at rest, whole-body plethysmography or complete lung function testing with spirometry, quantitative lung perfusion scintigraphy, cardiopulmonary exercise testing (S3 guideline v5.1: Fig. 11, Rec. 6.69–6.71)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>Spirometrie + CO-Transfer-Faktor (FEV1, TLCO); ggf. Blutgasanalyse in Ruhe, Ganzkörperplethysmographie oder komplette Lungenfunktionsprüfung mit Spirometrie, quantitative Lungenperfusionsszintigrafie, Spiroergometrie (S3-Leitlinie v5.1: Abb. 11, Empf. 6.69–6.71)</bpmn:text>
     </bpmn:textAnnotation>

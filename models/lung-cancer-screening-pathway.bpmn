@@ -4,67 +4,79 @@
     <participant id="Participant_05x1big" name="Versicherte / Zu untersuchende Person" processRef="Process_lung-cancer-screening-pathway">
       <extensionElements>
         <i18n:translation lang="de">Versicherte / Zu untersuchende Person</i18n:translation>
+        <i18n:translation lang="en">Insured person / person to be examined</i18n:translation>
       </extensionElements>
     </participant>
     <participant id="Participant_00hsnkf" name="Arbeitsmedizin / Allgemeinmedizin / Innere Medizin" processRef="Process_lung-cancer-screening-pathway_general-practice">
       <extensionElements>
         <i18n:translation lang="de">Arbeitsmedizin / Allgemeinmedizin / Innere Medizin</i18n:translation>
-        <i18n:translation lang="en">Arbeitsmedizin / Allgemeinmedizin / Innere Medizin</i18n:translation>
+        <i18n:translation lang="en">Occupational medicine / general medicine / internal medicine</i18n:translation>
       </extensionElements>
     </participant>
-    <participant id="Participant_137upzq" name="Radiologische Praxis / Klinik" processRef="Process_lung-cancer-screening-pathway_radiology" />
+    <participant id="Participant_137upzq" name="Radiologische Praxis / Klinik" processRef="Process_lung-cancer-screening-pathway_radiology">
+      <extensionElements>
+        <i18n:translation lang="de">Radiologische Praxis / Klinik</i18n:translation>
+        <i18n:translation lang="en">Radiology practice / hospital</i18n:translation>
+      </extensionElements>
+    </participant>
     <messageFlow id="Flow_1qis001" name="Rückmeldung Radiologie" sourceRef="Activity_12ef5s1" targetRef="Event_13jgib0">
       <extensionElements>
-        <i18n:translation lang="en">Rückmeldung Radiologie</i18n:translation>
+        <i18n:translation lang="en">feedback from radiology</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung Radiologie</i18n:translation>
       </extensionElements>
     </messageFlow>
     <messageFlow id="Flow_0fyy4uk" name="Überweisung und Bericht" sourceRef="Activity_17m122u" targetRef="Event_1hwpffc">
       <extensionElements>
-        <i18n:translation lang="en">Überweisung und Bericht</i18n:translation>
+        <i18n:translation lang="en">Referral and report</i18n:translation>
+        <i18n:translation lang="de">Überweisung und Bericht</i18n:translation>
       </extensionElements>
     </messageFlow>
     <messageFlow id="Flow_1cfdou4" name="Überweisung" sourceRef="Activity_16eirv7" targetRef="Event_11h9bwq">
       <extensionElements>
-        <i18n:translation lang="en">Überweisung</i18n:translation>
+        <i18n:translation lang="en">referral</i18n:translation>
+        <i18n:translation lang="de">Überweisung</i18n:translation>
       </extensionElements>
     </messageFlow>
     <messageFlow id="Flow_08xr7cz" name="Anfrage zur Teilnahme" sourceRef="Activity_00yhsqy" targetRef="Event_1d2c01e">
       <extensionElements>
-        <i18n:translation lang="en">Anfrage zur Teilnahme</i18n:translation>
+        <i18n:translation lang="en">Request to participate</i18n:translation>
+        <i18n:translation lang="de">Anfrage zur Teilnahme</i18n:translation>
       </extensionElements>
     </messageFlow>
     <messageFlow id="Flow_08vhqnw" name="Rückmeldung Radiologie" sourceRef="Activity_12ef5s1" targetRef="Event_1w13vdp">
       <extensionElements>
-        <i18n:translation lang="en">Rückmeldung Radiologie</i18n:translation>
+        <i18n:translation lang="en">feedback from radiology</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung Radiologie</i18n:translation>
       </extensionElements>
     </messageFlow>
     <messageFlow id="Flow_1vycr4b" name="Rückmeldung" sourceRef="Event_0rhy6wb" targetRef="Event_0i87qsx">
       <extensionElements>
-        <i18n:translation lang="en">Rückmeldung</i18n:translation>
+        <i18n:translation lang="en">Feedback</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung</i18n:translation>
       </extensionElements>
     </messageFlow>
     <messageFlow id="Flow_0ablehn" name="Rückmeldung" sourceRef="Event_0f7oq7d" targetRef="Event_0i87qsx">
       <extensionElements>
-        <i18n:translation lang="en">Rückmeldung</i18n:translation>
+        <i18n:translation lang="en">Feedback</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung</i18n:translation>
       </extensionElements>
     </messageFlow>
     <messageFlow id="Flow_0fkr6ds" name="Beratung zum weiteren Vorgehen" sourceRef="Activity_1ta6sej" targetRef="Activity_0io1wvp">
       <extensionElements>
-        <i18n:translation lang="en">Beratung zum weiteren Vorgehen</i18n:translation>
+        <i18n:translation lang="en">Counselling on how to proceed</i18n:translation>
+        <i18n:translation lang="de">Beratung zum weiteren Vorgehen</i18n:translation>
       </extensionElements>
     </messageFlow>
     <messageFlow id="Flow_0n8ti4v" name="Aufforderung zum LKS" sourceRef="Event_1u8i3oa" targetRef="Event_0qh7lu0">
       <extensionElements>
-        <i18n:translation lang="en">Aufforderung zum LKS</i18n:translation>
+        <i18n:translation lang="en">Invitation to lung cancer screening (LCS)</i18n:translation>
+        <i18n:translation lang="de">Aufforderung zum LKS</i18n:translation>
       </extensionElements>
     </messageFlow>
     <textAnnotation id="TextAnnotation_0wytj9r">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">Qualifikation Berichterstellender Arzt (§6 Abs.3 / §2 Abs.1 Nr.3):
-- Approbierter Arzt oder vorübergehende Berufserlaubnis
-- Facharzt Innere Medizin, Allgemeinmedizin oder Arbeitsmedizin (mind. 3. Weiterbildungsjahr)
-- Fortbildungswissen im Bereich Lungenkrebsfrüherkennung
-- enthält: Rauchanamnese, Anamnese, Eignungsprofil</i18n:translation>
+        <i18n:translation target="@text" lang="en">Qualification of the reporting physician (§6(3) / §2(1) no. 3): - licensed physician or temporary licence to practise - specialist in internal medicine, general medicine or occupational medicine (at least 3rd year of specialist training) - continuing education in lung cancer early detection - contains: smoking history, medical history, eligibility profile</i18n:translation>
+        <i18n:translation target="@text" lang="de">Qualifikation Berichterstellender Arzt (§6 Abs.3 / §2 Abs.1 Nr.3): - Approbierter Arzt oder vorübergehende Berufserlaubnis - Facharzt Innere Medizin, Allgemeinmedizin oder Arbeitsmedizin (mind. 3. Weiterbildungsjahr) - Fortbildungswissen im Bereich Lungenkrebsfrüherkennung - enthält: Rauchanamnese, Anamnese, Eignungsprofil</i18n:translation>
       </extensionElements>
       <text>Qualifikation Berichterstellender Arzt (§6 Abs.3 / §2 Abs.1 Nr.3):
 - Approbierter Arzt oder vorübergehende Berufserlaubnis
@@ -75,6 +87,7 @@
     <textAnnotation id="TextAnnotation_1lj7gkz">
       <extensionElements>
         <i18n:translation target="@text" lang="de">§2 Abs.2: Nach kontrollbedürftigem Befund ist eine erneute Untersuchung vor Ablauf von 12 Monaten zulässig</i18n:translation>
+        <i18n:translation target="@text" lang="en">§2(2): after a finding requiring follow-up, a repeat examination before 12 months have elapsed is permissible</i18n:translation>
       </extensionElements>
       <text>§2 Abs.2: Nach kontrollbedürftigem Befund ist eine erneute Untersuchung vor Ablauf von 12 Monaten zulässig</text>
     </textAnnotation>
@@ -86,6 +99,7 @@
 - Fortbildungswissen Lungenkrebsfrüherkennung
 - Laufend: 100 (1. Jahr) dann 200/Jahr
 - Bei Nichterfüllung: Fortbildung mit Fallbeispielen</i18n:translation>
+        <i18n:translation target="@text" lang="en">Qualification of the first reader (§6(1)): - specialist in radiology + §145(1) StrlSchVO - at least 200 chest CTs/year reported before starting - continuing education in lung cancer early detection - ongoing: 100 (1st year) then 200/year - if not met: training with case examples</i18n:translation>
       </extensionElements>
       <text>Qualifikation Erstbefunder (§6 Abs.1):
 - Facharzt Radiologie + §145 Abs.1 StrlSchVO
@@ -96,12 +110,8 @@
     </textAnnotation>
     <textAnnotation id="TextAnnotation_0ld0v19">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">§2 Abs. 1 Nr. 1-3: 
-- Alter: 50–75 Jahre
-- Letztes Lungen-CT: mindestens 12 Monate her 
-- min. 25 Jahre Zigarettenkonsum (Rauchpausen unter 10 Jahren werden mitgezählt)
-- min. 15 Packungsjahre
-- medizinisches Eignungsprofil und Verfügbarkeit anamnestischen Daten</i18n:translation>
+        <i18n:translation target="@text" lang="en">§2(1) nos. 1-3: - age: 50–75 years - last lung CT: at least 12 months ago - at least 25 years of cigarette smoking (smoking breaks of less than 10 years are counted) - at least 15 pack-years - medical eligibility profile and availability of anamnestic data</i18n:translation>
+        <i18n:translation target="@text" lang="de">§2 Abs. 1 Nr. 1-3: - Alter: 50–75 Jahre - Letztes Lungen-CT: mindestens 12 Monate her - min. 25 Jahre Zigarettenkonsum (Rauchpausen unter 10 Jahren werden mitgezählt) - min. 15 Packungsjahre - medizinisches Eignungsprofil und Verfügbarkeit anamnestischen Daten</i18n:translation>
       </extensionElements>
       <text>§2 Abs. 1 Nr. 1-3: 
 - Alter: 50–75 Jahre
@@ -117,6 +127,7 @@
 - Unauffällig: kein Krankheitsverdacht
 - Kontrollbedürftig: erneute Untersuchung medizinisch indiziert vor Ablauf von 12 Monaten, ohne konkreten Krankheitsverdacht
 - Abklärungsbedürftig: hohe Wahrscheinlichkeit auf Lungenkarzinom, zeitnahe klinische Abklärung erforderlich</i18n:translation>
+        <i18n:translation target="@text" lang="en">Finding categories (§1(4)–(5)): - unremarkable: no suspicion of disease - requiring follow-up: repeat examination medically indicated before 12 months have elapsed, without concrete suspicion of disease - requiring work-up: high probability of lung carcinoma, prompt clinical work-up required</i18n:translation>
       </extensionElements>
       <text>Befundkategorien (§1 Abs.4–5):
 - Unauffällig: kein Krankheitsverdacht
@@ -124,6 +135,10 @@
 - Abklärungsbedürftig: hohe Wahrscheinlichkeit auf Lungenkarzinom, zeitnahe klinische Abklärung erforderlich</text>
     </textAnnotation>
     <textAnnotation id="TextAnnotation_0khguqa">
+      <extensionElements>
+        <i18n:translation target="@text" lang="de">Qualifikation Zweitbefunder (§6 Abs.2): - Alle Anforderungen des Erstbefunders (§6 Abs.1) PLUS - Tätig an spezialisierter Einrichtung für Lungenkrebs - Laufend: 200 (1. Jahr) dann 400/Jahr</i18n:translation>
+        <i18n:translation target="@text" lang="en">Qualification of the second reader (§6(2)): - all requirements of the first reader (§6(1)) PLUS - working at a specialised lung cancer facility - ongoing: 200 (1st year) then 400/year</i18n:translation>
+      </extensionElements>
       <text>Qualifikation Zweitbefunder (§6 Abs.2):
 - Alle Anforderungen des Erstbefunders (§6 Abs.1) PLUS
 - Tätig an spezialisierter Einrichtung für Lungenkrebs
@@ -133,6 +148,7 @@
       <extensionElements>
         <i18n:translation target="@text" lang="de">CAD-Software (§1 Abs.3): Computerprogramm zur Unterstützung des Arztes bei der Befundung durch Auswertung digitaler Bilddaten (CAD - computerassistierten Detektion).
 Funktionen: Detektion und Volumetrie von Lungenrundherden, Berechnung der Volumenverdopplungszeit, Speicherung als erweiterte Bilddokumentation.</i18n:translation>
+        <i18n:translation target="@text" lang="en">CAD software (§1(3)): computer program supporting the physician in reporting by evaluating digital image data (CAD - computer-aided detection). Functions: detection and volumetry of pulmonary nodules, calculation of volume doubling time, storage as extended image documentation.</i18n:translation>
       </extensionElements>
       <text>CAD-Software (§1 Abs.3): Computerprogramm zur Unterstützung des Arztes bei der Befundung durch Auswertung digitaler Bilddaten (CAD - computerassistierten Detektion).
 Funktionen: Detektion und Volumetrie von Lungenrundherden, Berechnung der Volumenverdopplungszeit, Speicherung als erweiterte Bilddokumentation.</text>
@@ -147,6 +163,7 @@ Funktionen: Detektion und Volumetrie von Lungenrundherden, Berechnung der Volume
 - Pitch 0,9–1,2
 - Kein Kontrastmittel
 - Spirale, Caudal-cranial</i18n:translation>
+        <i18n:translation target="@text" lang="en">Technical requirements according to the annex to §4: - volume CT dose index ≤ 1.3 mGy - scan time ≤ 15 s - rotation time ≤ 0.5 s - single-slice collimation ≤ 0.7 mm - pitch 0.9–1.2 - no contrast agent - spiral, caudo-cranial</i18n:translation>
       </extensionElements>
       <text>Technische Anforderungen gemäß Anlage zu §4:
 - Volumen-CT-Dosisindex ≤ 1,3 mGy
@@ -159,13 +176,8 @@ Funktionen: Detektion und Volumetrie von Lungenrundherden, Berechnung der Volume
     </textAnnotation>
     <textAnnotation id="TextAnnotation_0784s41">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">Qualitätssicherung (§7):
-- Umfassendes QS-System (organisatorisch, medizinisch, technisch)
-- Anonymisierte Datenerhebung: Anzahl Personen, Befundarten
-- Aufbewahrung: 10 Jahre
-- Bereitstellung an ärztliche Stelle / Behörde auf Verlangen
-- Daten an zuständige Kassenärztliche Vereinigung
-- Patientenakte, Quartalsbericht an KV, Anzahl untersuchter Personen sowie kontroll-/abklärungsbedürftiger Befunde</i18n:translation>
+        <i18n:translation target="@text" lang="en">Quality assurance (§7): - comprehensive QA system (organisational, medical, technical) - anonymised data collection: number of persons, types of findings - retention: 10 years - provision to the medical authority / competent authority on request - data to the competent Association of Statutory Health Insurance Physicians (KV) - patient record, quarterly report to the KV, number of persons examined and of findings requiring follow-up/work-up</i18n:translation>
+        <i18n:translation target="@text" lang="de">Qualitätssicherung (§7): - Umfassendes QS-System (organisatorisch, medizinisch, technisch) - Anonymisierte Datenerhebung: Anzahl Personen, Befundarten - Aufbewahrung: 10 Jahre - Bereitstellung an ärztliche Stelle / Behörde auf Verlangen - Daten an zuständige Kassenärztliche Vereinigung - Patientenakte, Quartalsbericht an KV, Anzahl untersuchter Personen sowie kontroll-/abklärungsbedürftiger Befunde</i18n:translation>
       </extensionElements>
       <text>Qualitätssicherung (§7):
 - Umfassendes QS-System (organisatorisch, medizinisch, technisch)
@@ -177,21 +189,22 @@ Funktionen: Detektion und Volumetrie von Lungenrundherden, Berechnung der Volume
     </textAnnotation>
     <textAnnotation id="TextAnnotation_0pdxxof">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">Einmal jährlich</i18n:translation>
+        <i18n:translation target="@text" lang="en">Once a year</i18n:translation>
+        <i18n:translation target="@text" lang="de">Einmal jährlich</i18n:translation>
       </extensionElements>
       <text>Einmal jährlich</text>
     </textAnnotation>
     <textAnnotation id="TextAnnotation_0m5wzfu">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">Einmal jährlich</i18n:translation>
+        <i18n:translation target="@text" lang="en">Once a year</i18n:translation>
+        <i18n:translation target="@text" lang="de">Einmal jährlich</i18n:translation>
       </extensionElements>
       <text>Einmal jährlich</text>
     </textAnnotation>
     <textAnnotation id="TextAnnotation_1a22ivr">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">§4 Abs.2: Es fand eine frühere Lungenkrebserkennung statt:
-- Vorbefunde sicherstellen oder
-- keine Vorlage Vorbefunde möglich, dann Einzelfallprüfung: Verzicht auf Vorbefunde oder Ablehnung Teilnahme</i18n:translation>
+        <i18n:translation target="@text" lang="en">§4(2): an earlier lung cancer early-detection examination has taken place: - secure previous findings or - previous findings cannot be provided, then case-by-case review: waive previous findings or decline participation</i18n:translation>
+        <i18n:translation target="@text" lang="de">§4 Abs.2: Es fand eine frühere Lungenkrebserkennung statt: - Vorbefunde sicherstellen oder - keine Vorlage Vorbefunde möglich, dann Einzelfallprüfung: Verzicht auf Vorbefunde oder Ablehnung Teilnahme</i18n:translation>
       </extensionElements>
       <text>§4 Abs.2: Es fand eine frühere Lungenkrebserkennung statt:
 - Vorbefunde sicherstellen oder
@@ -199,25 +212,24 @@ Funktionen: Detektion und Volumetrie von Lungenrundherden, Berechnung der Volume
     </textAnnotation>
     <textAnnotation id="TextAnnotation_045vu1u">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">regulatorische Frist i.d.R. ≤ 14 Tage</i18n:translation>
+        <i18n:translation target="@text" lang="en">Regulatory deadline usually ≤ 14 days</i18n:translation>
+        <i18n:translation target="@text" lang="de">regulatorische Frist i.d.R. ≤ 14 Tage</i18n:translation>
       </extensionElements>
       <text>regulatorische Frist i.d.R. ≤ 14 Tage</text>
     </textAnnotation>
     <association id="Association_00bnffr" associationDirection="None" sourceRef="Flow_1996xd4" targetRef="TextAnnotation_045vu1u" />
     <textAnnotation id="TextAnnotation_0kkcza5">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">- Motivation und Bedarf klären
-- Unterstützungsangebot nennen, ggf. Überweisung ausstellen und Follow-Up-Termin ausmachen</i18n:translation>
+        <i18n:translation target="@text" lang="en">- Clarify motivation and need - name support services, issue referral where applicable and arrange follow-up appointment</i18n:translation>
+        <i18n:translation target="@text" lang="de">- Motivation und Bedarf klären - Unterstützungsangebot nennen, ggf. Überweisung ausstellen und Follow-Up-Termin ausmachen</i18n:translation>
       </extensionElements>
       <text>- Motivation und Bedarf klären
 - Unterstützungsangebot nennen, ggf. Überweisung ausstellen und Follow-Up-Termin ausmachen</text>
     </textAnnotation>
     <textAnnotation id="TextAnnotation_1webqux">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">- Schriftliche Versichterteninformation,
-- Nutzen-/Schadenabwägung,
-- Freiwilligkeit,
-- weiteres Vorgehen</i18n:translation>
+        <i18n:translation target="@text" lang="en">- Written information for the insured person, - weighing of benefit and harm, - voluntariness, - further procedure</i18n:translation>
+        <i18n:translation target="@text" lang="de">- Schriftliche Versichterteninformation, - Nutzen-/Schadenabwägung, - Freiwilligkeit, - weiteres Vorgehen</i18n:translation>
       </extensionElements>
       <text>- Schriftliche Versichterteninformation,
 - Nutzen-/Schadenabwägung,
@@ -226,37 +238,43 @@ Funktionen: Detektion und Volumetrie von Lungenrundherden, Berechnung der Volume
     </textAnnotation>
     <textAnnotation id="TextAnnotation_1c8xere">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">von Radiologie an erstberatenende Praxis (also Akteur, der diese Aktivität ausführt z.B. Hausarzt )</i18n:translation>
+        <i18n:translation target="@text" lang="en">from radiology to the practice that gave the initial counselling (i.e. the actor performing this activity, e.g. general practice)</i18n:translation>
+        <i18n:translation target="@text" lang="de">von Radiologie an erstberatenende Praxis (also Akteur, der diese Aktivität ausführt z.B. Hausarzt )</i18n:translation>
       </extensionElements>
       <text>von Radiologie an erstberatenende Praxis (also Akteur, der diese Aktivität ausführt z.B. Hausarzt )</text>
     </textAnnotation>
     <textAnnotation id="TextAnnotation_1x077z9">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">Befund besprechen, Maßnahmen unverzüglich starten, Befundpaket übermitteln</i18n:translation>
+        <i18n:translation target="@text" lang="en">Discuss findings, start measures without delay, transmit findings package</i18n:translation>
+        <i18n:translation target="@text" lang="de">Befund besprechen, Maßnahmen unverzüglich starten, Befundpaket übermitteln</i18n:translation>
       </extensionElements>
       <text>Befund besprechen, Maßnahmen unverzüglich starten, Befundpaket übermitteln</text>
     </textAnnotation>
     <textAnnotation id="TextAnnotation_00yhwvh">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">Diagnostische Abklärung fortsetzen oder Übergang in den onkologischen Behandlungspfad</i18n:translation>
+        <i18n:translation target="@text" lang="en">Continue diagnostic work-up or transition to the oncological treatment pathway</i18n:translation>
+        <i18n:translation target="@text" lang="de">Diagnostische Abklärung fortsetzen oder Übergang in den onkologischen Behandlungspfad</i18n:translation>
       </extensionElements>
       <text>Diagnostische Abklärung fortsetzen oder Übergang in den onkologischen Behandlungspfad</text>
     </textAnnotation>
     <textAnnotation id="TextAnnotation_166tknw">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">je nach Einwillung auch an HA,  bei abklärungsbedürftigem Befund muss ein Beratungsgespräch durch den Erstbefunder stattfinden</i18n:translation>
+        <i18n:translation target="@text" lang="en">depending on consent also to the general practice; in case of a finding requiring work-up, a counselling discussion by the first reader must take place</i18n:translation>
+        <i18n:translation target="@text" lang="de">je nach Einwillung auch an HA, bei abklärungsbedürftigem Befund muss ein Beratungsgespräch durch den Erstbefunder stattfinden</i18n:translation>
       </extensionElements>
       <text>je nach Einwillung auch an HA,  bei abklärungsbedürftigem Befund muss ein Beratungsgespräch durch den Erstbefunder stattfinden</text>
     </textAnnotation>
     <textAnnotation id="TextAnnotation_15896z6">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">Die gemeinsame Konferenz ist nur abrechenbar, wenn Erst- und Zweitbefundung divergent sind. In Praxis bespricht man trotzdem auch diese ganz kurz.</i18n:translation>
+        <i18n:translation target="@text" lang="en">The joint conference is only billable if first and second reading diverge. In practice these cases are nevertheless also discussed very briefly.</i18n:translation>
+        <i18n:translation target="@text" lang="de">Die gemeinsame Konferenz ist nur abrechenbar, wenn Erst- und Zweitbefundung divergent sind. In Praxis bespricht man trotzdem auch diese ganz kurz.</i18n:translation>
       </extensionElements>
       <text>Die gemeinsame Konferenz ist nur abrechenbar, wenn Erst- und Zweitbefundung divergent sind. In Praxis bespricht man trotzdem auch diese ganz kurz.</text>
     </textAnnotation>
     <textAnnotation id="TextAnnotation_0olvo10">
       <extensionElements>
-        <i18n:translation target="@text" lang="en">LKS kann auch durch berufliche Exposition empfohlen werden und läuft dann über GUV/GKV</i18n:translation>
+        <i18n:translation target="@text" lang="en">LCS can also be recommended because of occupational exposure and then runs via statutory accident insurance / statutory health insurance</i18n:translation>
+        <i18n:translation target="@text" lang="de">LKS kann auch durch berufliche Exposition empfohlen werden und läuft dann über GUV/GKV</i18n:translation>
       </extensionElements>
       <text>LKS kann auch durch berufliche Exposition empfohlen werden und läuft dann über GUV/GKV</text>
     </textAnnotation>
@@ -284,15 +302,16 @@ Funktionen: Detektion und Volumetrie von Lungenrundherden, Berechnung der Volume
     <laneSet id="LaneSet_0mk8eqk" />
     <startEvent id="Event_1hd295c" name="Aus Eigeninitiative an LKS interessiert">
       <extensionElements>
-        <i18n:translation lang="en">Aus Eigeninitiative an LKS interessiert</i18n:translation>
+        <i18n:translation lang="en">Interested in LCS on own initiative</i18n:translation>
+        <i18n:translation lang="de">Aus Eigeninitiative an LKS interessiert</i18n:translation>
       </extensionElements>
       <outgoing>Flow_0zqn3w7</outgoing>
     </startEvent>
     <startEvent id="Event_0qh7lu0" name="Aufforderung zum LKS erhalten">
       <documentation>Die versicherte Person informiert sich über das Früherkennungsangebot der gesetzlichen Krankenversicherung (GKV). Gem. G-BA Versicherteninformation.</documentation>
       <extensionElements>
-        <i18n:translation lang="de">Interesse an Lungenkrebs-früherkennung</i18n:translation>
-        <i18n:translation lang="en">Aufforderung zum LKS erhalten</i18n:translation>
+        <i18n:translation lang="de">Aufforderung zum LKS erhalten</i18n:translation>
+        <i18n:translation lang="en">Invitation to LCS received</i18n:translation>
       </extensionElements>
       <outgoing>Flow_0qzza62</outgoing>
       <messageEventDefinition id="MessageEventDefinition_12xamfd" />
@@ -305,10 +324,8 @@ Funktionen: Detektion und Volumetrie von Lungenrundherden, Berechnung der Volume
     <task id="Activity_00yhsqy" name="Arztpraxis&#10;kontaktieren">
       <documentation>Die Person wendet sich an eine allgemeinmedizinische oder internistische Praxis, die an der Lungenkrebsfrüherkennung beteiligt ist (G-BA VI, S. 6).</documentation>
       <extensionElements>
-        <i18n:translation lang="de">Hausarztpraxis
-kontaktieren</i18n:translation>
-        <i18n:translation lang="en">Arztpraxis
-kontaktieren</i18n:translation>
+        <i18n:translation lang="de">Arztpraxis kontaktieren</i18n:translation>
+        <i18n:translation lang="en">Contact medical practice</i18n:translation>
       </extensionElements>
       <incoming>Flow_0xcdujh</incoming>
       <outgoing>Flow_07sep8l</outgoing>
@@ -316,7 +333,8 @@ kontaktieren</i18n:translation>
     </task>
     <intermediateCatchEvent id="Event_1w13vdp" name="Rückmeldung der Radiologie eingegangen">
       <extensionElements>
-        <i18n:translation lang="en">Rückmeldung der Radiologie eingegangen</i18n:translation>
+        <i18n:translation lang="en">Feedback from radiology received</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung der Radiologie eingegangen</i18n:translation>
       </extensionElements>
       <incoming>Flow_1996xd4</incoming>
       <outgoing>Flow_19studm</outgoing>
@@ -324,15 +342,15 @@ kontaktieren</i18n:translation>
     </intermediateCatchEvent>
     <endEvent id="Event_1fjvvjs" name="Screeningzyklus beendet (ggf. nach 12 Monaten wiederholen)">
       <extensionElements>
-        <i18n:translation lang="de">Screening beenden</i18n:translation>
-        <i18n:translation lang="en">Screeningzyklus beendet (ggf. nach 12 Monaten wiederholen)</i18n:translation>
+        <i18n:translation lang="de">Screeningzyklus beendet (ggf. nach 12 Monaten wiederholen)</i18n:translation>
+        <i18n:translation lang="en">Screening cycle completed (repeat after 12 months where applicable)</i18n:translation>
       </extensionElements>
       <incoming>Flow_03pgwlu</incoming>
     </endEvent>
     <exclusiveGateway id="Gateway_1dj77wn" name="Behandlung fortsetzen">
       <extensionElements>
-        <i18n:translation lang="de">Screening fortsetzen?</i18n:translation>
-        <i18n:translation lang="en">Behandlung fortsetzen</i18n:translation>
+        <i18n:translation lang="de">Behandlung fortsetzen</i18n:translation>
+        <i18n:translation lang="en">Continue treatment</i18n:translation>
       </extensionElements>
       <incoming>Flow_1uucqpn</incoming>
       <outgoing>Flow_03pgwlu</outgoing>
@@ -340,21 +358,23 @@ kontaktieren</i18n:translation>
     </exclusiveGateway>
     <endEvent id="Event_0nesy5q" name="Überweisung zur weiteren Behandlung wird nachgegangen">
       <extensionElements>
-        <i18n:translation lang="en">Überweisung zur weiteren Behandlung wird nachgegangen</i18n:translation>
+        <i18n:translation lang="en">Referral for further treatment is followed up</i18n:translation>
+        <i18n:translation lang="de">Überweisung zur weiteren Behandlung wird nachgegangen</i18n:translation>
       </extensionElements>
       <incoming>Flow_19p2tm4</incoming>
     </endEvent>
     <task id="Activity_0io1wvp" name="Befundbericht besprechen und Entscheidung treffen">
       <extensionElements>
-        <i18n:translation lang="en">Befundbericht besprechen und Entscheidung treffen</i18n:translation>
+        <i18n:translation lang="en">Discuss findings report and make decision</i18n:translation>
+        <i18n:translation lang="de">Befundbericht besprechen und Entscheidung treffen</i18n:translation>
       </extensionElements>
       <incoming>Flow_19studm</incoming>
       <outgoing>Flow_1uucqpn</outgoing>
     </task>
     <intermediateCatchEvent id="Event_1hwpffc" name="Überweisung und Bericht&#10;eingegangen">
       <extensionElements>
-        <i18n:translation lang="en">Überweisung und Bericht
-eingegangen</i18n:translation>
+        <i18n:translation lang="en">Referral and report received</i18n:translation>
+        <i18n:translation lang="de">Überweisung und Bericht eingegangen</i18n:translation>
       </extensionElements>
       <incoming>Flow_0nejwkz</incoming>
       <outgoing>Flow_1442b6d</outgoing>
@@ -363,12 +383,14 @@ eingegangen</i18n:translation>
     <dataObjectReference id="DataObjectReference_08mj50z" name="Überweisung" dataObjectRef="DataObject_1fs13ql">
       <extensionElements>
         <i18n:translation lang="de">Überweisung</i18n:translation>
+        <i18n:translation lang="en">referral</i18n:translation>
       </extensionElements>
     </dataObjectReference>
     <dataObject id="DataObject_1fs13ql" />
     <task id="Activity_16eirv7" name="Überweisung der Radiologie vorlegen">
       <extensionElements>
-        <i18n:translation lang="en">Überweisung der Radiologie vorlegen</i18n:translation>
+        <i18n:translation lang="en">Present referral at radiology</i18n:translation>
+        <i18n:translation lang="de">Überweisung der Radiologie vorlegen</i18n:translation>
       </extensionElements>
       <incoming>Flow_1442b6d</incoming>
       <outgoing>Flow_1996xd4</outgoing>
@@ -380,7 +402,8 @@ eingegangen</i18n:translation>
     </task>
     <endEvent id="Event_11uljw2" name="Keine Teilnahme">
       <extensionElements>
-        <i18n:translation lang="en">Keine Teilnahme</i18n:translation>
+        <i18n:translation lang="en">No participation</i18n:translation>
+        <i18n:translation lang="de">Keine Teilnahme</i18n:translation>
       </extensionElements>
       <incoming>Flow_03ooctr</incoming>
     </endEvent>
@@ -394,7 +417,8 @@ eingegangen</i18n:translation>
     </eventBasedGateway>
     <intermediateCatchEvent id="Event_0i87qsx" name="Rückmeldung erhalten">
       <extensionElements>
-        <i18n:translation lang="en">Rückmeldung erhalten</i18n:translation>
+        <i18n:translation lang="en">Feedback received</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung erhalten</i18n:translation>
       </extensionElements>
       <incoming>Flow_1jnbek5</incoming>
       <outgoing>Flow_03ooctr</outgoing>
@@ -413,12 +437,14 @@ eingegangen</i18n:translation>
     <sequenceFlow id="Flow_03pgwlu" name="Nein" sourceRef="Gateway_1dj77wn" targetRef="Event_1fjvvjs">
       <extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </extensionElements>
     </sequenceFlow>
     <sequenceFlow id="Flow_1uucqpn" sourceRef="Activity_0io1wvp" targetRef="Gateway_1dj77wn" />
     <sequenceFlow id="Flow_19p2tm4" name="ja" sourceRef="Gateway_1dj77wn" targetRef="Event_0nesy5q">
       <extensionElements>
-        <i18n:translation lang="en">ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">ja</i18n:translation>
       </extensionElements>
     </sequenceFlow>
     <sequenceFlow id="Flow_0nejwkz" sourceRef="Gateway_1rf44ls" targetRef="Event_1hwpffc" />
@@ -429,7 +455,8 @@ eingegangen</i18n:translation>
   <process id="Process_lung-cancer-screening-pathway_general-practice" name="Allgemeinmedizinische / Internistische Praxis" isExecutable="false">
     <intermediateCatchEvent id="Event_13jgib0" name="Rückmeldung der Radiologie eingegangen">
       <extensionElements>
-        <i18n:translation lang="en">Rückmeldung der Radiologie eingegangen</i18n:translation>
+        <i18n:translation lang="en">Feedback from radiology received</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung der Radiologie eingegangen</i18n:translation>
       </extensionElements>
       <incoming>Flow_0wqhqew</incoming>
       <outgoing>Flow_1ha46mu</outgoing>
@@ -437,7 +464,8 @@ eingegangen</i18n:translation>
     </intermediateCatchEvent>
     <task id="Activity_0f2lkuk" name="Über Rauchentwöhnungsprogramm aufklären">
       <extensionElements>
-        <i18n:translation lang="en">Über Rauchentwöhnungsprogramm aufklären</i18n:translation>
+        <i18n:translation lang="en">Inform about smoking cessation programme</i18n:translation>
+        <i18n:translation lang="de">Über Rauchentwöhnungsprogramm aufklären</i18n:translation>
       </extensionElements>
       <incoming>Flow_0lhp1ml</incoming>
       <outgoing>Flow_1qfp2vw</outgoing>
@@ -454,12 +482,17 @@ eingegangen</i18n:translation>
     </parallelGateway>
     <task id="Activity_0ya2ob0" name="Zulässigkeitsvoraussetzungen prüfen (§2)">
       <extensionElements>
-        <i18n:translation lang="en">Zulässigkeitsvoraussetzungen prüfen (§2)</i18n:translation>
+        <i18n:translation lang="en">Check eligibility requirements (§2)</i18n:translation>
+        <i18n:translation lang="de">Zulässigkeitsvoraussetzungen prüfen (§2)</i18n:translation>
       </extensionElements>
       <incoming>Flow_0nnhmi2</incoming>
       <outgoing>Flow_14vujop</outgoing>
     </task>
     <exclusiveGateway id="Gateway_1whuu15" name="Voraussetzungen erfüllt?">
+      <extensionElements>
+        <i18n:translation lang="de">Voraussetzungen erfüllt?</i18n:translation>
+        <i18n:translation lang="en">Requirements met?</i18n:translation>
+      </extensionElements>
       <incoming>Flow_14vujop</incoming>
       <outgoing>Flow_0ykdesb</outgoing>
       <outgoing>Flow_0348anc</outgoing>
@@ -469,22 +502,23 @@ eingegangen</i18n:translation>
       <extensionElements>
         <i18n:translation lang="de">Teilnahme
 nicht möglich</i18n:translation>
-        <i18n:translation lang="en">Teilnahme
-nicht möglich</i18n:translation>
+        <i18n:translation lang="en">Participation not possible</i18n:translation>
       </extensionElements>
       <incoming>Flow_0ykdesb</incoming>
       <messageEventDefinition id="MessageEventDefinition_113vviv" />
     </endEvent>
     <startEvent id="Event_1d2c01e" name="Anfrage erhalten">
       <extensionElements>
-        <i18n:translation lang="en">Anfrage erhalten</i18n:translation>
+        <i18n:translation lang="en">Request received</i18n:translation>
+        <i18n:translation lang="de">Anfrage erhalten</i18n:translation>
       </extensionElements>
       <outgoing>Flow_0nnhmi2</outgoing>
       <messageEventDefinition id="MessageEventDefinition_14s54o8" />
     </startEvent>
     <task id="Activity_0o694d5" name="Versicherte Person zu LKS auffordern">
       <extensionElements>
-        <i18n:translation lang="en">Versicherte Person zu LKS auffordern</i18n:translation>
+        <i18n:translation lang="en">Invite insured person to LCS</i18n:translation>
+        <i18n:translation lang="de">Versicherte Person zu LKS auffordern</i18n:translation>
       </extensionElements>
       <incoming>Flow_03m5rvg</incoming>
       <outgoing>Flow_1c7jtqx</outgoing>
@@ -493,22 +527,23 @@ nicht möglich</i18n:translation>
     <startEvent id="Event_1uilxb6" name="Person mit Risikofaktoren identifiziert">
       <documentation>Die versicherte Person informiert sich über das Früherkennungsangebot der gesetzlichen Krankenversicherung (GKV). Gem. G-BA Versicherteninformation.</documentation>
       <extensionElements>
-        <i18n:translation lang="de">Person mit Risikofaktoren ist einbestellt</i18n:translation>
-        <i18n:translation lang="en">Person mit Risikofaktoren identifiziert</i18n:translation>
+        <i18n:translation lang="de">Person mit Risikofaktoren identifiziert</i18n:translation>
+        <i18n:translation lang="en">Person with risk factors identified</i18n:translation>
       </extensionElements>
       <outgoing>Flow_03m5rvg</outgoing>
     </startEvent>
     <endEvent id="Event_1u8i3oa" name="Aufforderung versendet">
       <extensionElements>
-        <i18n:translation lang="en">Aufforderung versendet</i18n:translation>
+        <i18n:translation lang="en">Invitation sent</i18n:translation>
+        <i18n:translation lang="de">Aufforderung versendet</i18n:translation>
       </extensionElements>
       <incoming>Flow_1c7jtqx</incoming>
       <messageEventDefinition id="MessageEventDefinition_01se1h4" />
     </endEvent>
     <task id="Activity_0e82ewp" name="Aufklärungsgespräch &#10;(§2 Abs.1 Nr.4)">
       <extensionElements>
-        <i18n:translation lang="en">Aufklärungsgespräch 
-(§2 Abs.1 Nr.4)</i18n:translation>
+        <i18n:translation lang="en">Informed-consent discussion (§2(1) no. 4)</i18n:translation>
+        <i18n:translation lang="de">Aufklärungsgespräch (§2 Abs.1 Nr.4)</i18n:translation>
       </extensionElements>
       <incoming>Flow_0bl92tl</incoming>
       <outgoing>Flow_0ugdraj</outgoing>
@@ -516,36 +551,38 @@ nicht möglich</i18n:translation>
     <endEvent id="Event_0z2esy1" name="Beratung abgeschlossen">
       <extensionElements>
         <i18n:translation lang="de">Beratung abgeschlossen</i18n:translation>
+        <i18n:translation lang="en">Counselling completed</i18n:translation>
       </extensionElements>
       <incoming>Flow_0t4hbvl</incoming>
     </endEvent>
     <task id="Activity_0ben6cb" name="Termin und Ergebnis dokumentieren">
       <extensionElements>
-        <i18n:translation lang="en">Termin und Ergebnis dokumentieren</i18n:translation>
+        <i18n:translation lang="en">Document appointment and result</i18n:translation>
+        <i18n:translation lang="de">Termin und Ergebnis dokumentieren</i18n:translation>
       </extensionElements>
       <incoming>Flow_0e3zvsn</incoming>
       <outgoing>Flow_0t4hbvl</outgoing>
     </task>
     <task id="Activity_1ta6sej" name="Rückmeldung mit Versichertem&#10;besprechen">
       <extensionElements>
-        <i18n:translation lang="en">Rückmeldung mit Versichertem
-besprechen</i18n:translation>
+        <i18n:translation lang="en">Discuss feedback with insured person</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung mit Versichertem besprechen</i18n:translation>
       </extensionElements>
       <incoming>Flow_1ha46mu</incoming>
       <outgoing>Flow_0e3zvsn</outgoing>
     </task>
     <task id="Activity_17m122u" name="Überweisung und Bericht&#10; übermitteln">
       <extensionElements>
-        <i18n:translation lang="en">Überweisung und Bericht
- übermitteln</i18n:translation>
+        <i18n:translation lang="en">Transmit referral and report</i18n:translation>
+        <i18n:translation lang="de">Überweisung und Bericht übermitteln</i18n:translation>
       </extensionElements>
       <incoming>Flow_07fun2d</incoming>
       <outgoing>Flow_0wqhqew</outgoing>
     </task>
     <task id="Activity_1npn3bx" name="Bericht erstellen&#10;(§2 Abs.1 Nr.3)">
       <extensionElements>
-        <i18n:translation lang="en">Bericht erstellen
-(§2 Abs.1 Nr.3)</i18n:translation>
+        <i18n:translation lang="en">Prepare report (§2(1) no. 3)</i18n:translation>
+        <i18n:translation lang="de">Bericht erstellen (§2 Abs.1 Nr.3)</i18n:translation>
       </extensionElements>
       <incoming>Flow_19acy0l</incoming>
       <outgoing>Flow_0244izw</outgoing>
@@ -555,23 +592,23 @@ besprechen</i18n:translation>
     </task>
     <dataObjectReference id="DataObjectReference_07wjx8v" name="Bericht gem. §2 Abs.1 Nr.3&#10;PDF" dataObjectRef="DataObject_06lkv0h">
       <extensionElements>
-        <i18n:translation lang="de">Bericht gem. §2 Abs.1 Nr.3</i18n:translation>
-        <i18n:translation lang="en">Bericht gem. §2 Abs.1 Nr.3
-PDF</i18n:translation>
+        <i18n:translation lang="de">Bericht gem. §2 Abs.1 Nr.3 PDF</i18n:translation>
+        <i18n:translation lang="en">Report pursuant to §2(1) no. 3, PDF</i18n:translation>
       </extensionElements>
     </dataObjectReference>
     <dataObject id="DataObject_06lkv0h" />
     <task id="Activity_1w6kqds" name="Einwilligung zur Befundübermittlung einholen">
       <extensionElements>
-        <i18n:translation lang="en">Einwilligung zur Befundübermittlung einholen</i18n:translation>
+        <i18n:translation lang="en">Obtain consent to transmission of findings</i18n:translation>
+        <i18n:translation lang="de">Einwilligung zur Befundübermittlung einholen</i18n:translation>
       </extensionElements>
       <incoming>Flow_1rsx66b</incoming>
       <outgoing>Flow_19acy0l</outgoing>
     </task>
     <task id="Activity_0pzxtmn" name="Überweisung&#10;ausstellen">
       <extensionElements>
-        <i18n:translation lang="en">Überweisung
-ausstellen</i18n:translation>
+        <i18n:translation lang="en">Issue referral</i18n:translation>
+        <i18n:translation lang="de">Überweisung ausstellen</i18n:translation>
       </extensionElements>
       <incoming>Flow_0244izw</incoming>
       <outgoing>Flow_07fun2d</outgoing>
@@ -582,12 +619,14 @@ ausstellen</i18n:translation>
     <dataObjectReference id="DataObjectReference_1lxykdr" name="Überweisung" dataObjectRef="DataObject_0rnr4ne">
       <extensionElements>
         <i18n:translation lang="de">Überweisung</i18n:translation>
+        <i18n:translation lang="en">referral</i18n:translation>
       </extensionElements>
     </dataObjectReference>
     <dataObject id="DataObject_0rnr4ne" />
     <exclusiveGateway id="Gateway_17aqk72" name="Versicherte Person möchte teilnehmen?">
       <extensionElements>
-        <i18n:translation lang="en">Versicherte Person möchte teilnehmen?</i18n:translation>
+        <i18n:translation lang="en">Insured person wishes to participate?</i18n:translation>
+        <i18n:translation lang="de">Versicherte Person möchte teilnehmen?</i18n:translation>
       </extensionElements>
       <incoming>Flow_1f44exc</incoming>
       <outgoing>Flow_1rsx66b</outgoing>
@@ -601,13 +640,19 @@ ausstellen</i18n:translation>
     <sequenceFlow id="Flow_1f44exc" sourceRef="Gateway_1k0ekdt" targetRef="Gateway_17aqk72" />
     <sequenceFlow id="Flow_0348anc" name="Ja" sourceRef="Gateway_1whuu15" targetRef="Gateway_1aronx8">
       <extensionElements>
-        <i18n:translation lang="en">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">Ja</i18n:translation>
       </extensionElements>
     </sequenceFlow>
     <sequenceFlow id="Flow_0bl92tl" sourceRef="Gateway_1aronx8" targetRef="Activity_0e82ewp" />
     <sequenceFlow id="Flow_0nnhmi2" sourceRef="Event_1d2c01e" targetRef="Activity_0ya2ob0" />
     <sequenceFlow id="Flow_14vujop" sourceRef="Activity_0ya2ob0" targetRef="Gateway_1whuu15" />
-    <sequenceFlow id="Flow_0ykdesb" name="Nein" sourceRef="Gateway_1whuu15" targetRef="Event_0rhy6wb" />
+    <sequenceFlow id="Flow_0ykdesb" name="Nein" sourceRef="Gateway_1whuu15" targetRef="Event_0rhy6wb">
+      <extensionElements>
+        <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
+      </extensionElements>
+    </sequenceFlow>
     <sequenceFlow id="Flow_03m5rvg" sourceRef="Event_1uilxb6" targetRef="Activity_0o694d5" />
     <sequenceFlow id="Flow_1c7jtqx" sourceRef="Activity_0o694d5" targetRef="Event_1u8i3oa" />
     <sequenceFlow id="Flow_0t4hbvl" sourceRef="Activity_0ben6cb" targetRef="Event_0z2esy1" />
@@ -617,17 +662,20 @@ ausstellen</i18n:translation>
     <sequenceFlow id="Flow_0244izw" sourceRef="Activity_1npn3bx" targetRef="Activity_0pzxtmn" />
     <sequenceFlow id="Flow_1rsx66b" name="ja" sourceRef="Gateway_17aqk72" targetRef="Activity_1w6kqds">
       <extensionElements>
-        <i18n:translation lang="en">ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">ja</i18n:translation>
       </extensionElements>
     </sequenceFlow>
     <sequenceFlow id="Flow_1ajwbe1" name="nein" sourceRef="Gateway_17aqk72" targetRef="Event_0f7oq7d">
       <extensionElements>
-        <i18n:translation lang="en">nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">nein</i18n:translation>
       </extensionElements>
     </sequenceFlow>
     <endEvent id="Event_0f7oq7d" name="Keine Teilnahme (Entscheidung dokumentiert)">
       <extensionElements>
-        <i18n:translation lang="en">Keine Teilnahme (Entscheidung dokumentiert)</i18n:translation>
+        <i18n:translation lang="en">No participation (decision documented)</i18n:translation>
+        <i18n:translation lang="de">Keine Teilnahme (Entscheidung dokumentiert)</i18n:translation>
       </extensionElements>
       <incoming>Flow_1ajwbe1</incoming>
       <messageEventDefinition id="MessageEventDefinition_0kt1abl" />
@@ -637,7 +685,8 @@ ausstellen</i18n:translation>
     <laneSet id="LaneSet_14m81n7">
       <lane id="Lane_1nxn6lf" name="Erstbefunder (Radiologe)">
         <extensionElements>
-          <i18n:translation lang="en">Erstbefunder (Radiologe)</i18n:translation>
+          <i18n:translation lang="en">First reader (radiology)</i18n:translation>
+          <i18n:translation lang="de">Erstbefunder (Radiologe)</i18n:translation>
         </extensionElements>
         <flowNodeRef>Activity_1rsqdi6</flowNodeRef>
         <flowNodeRef>Gateway_0mk0bmb</flowNodeRef>
@@ -660,6 +709,7 @@ ausstellen</i18n:translation>
       <lane id="Lane_140qs11" name="Zweitbefunder (Radiologe)">
         <extensionElements>
           <i18n:translation lang="de">Zweitbefunder (Radiologe)</i18n:translation>
+          <i18n:translation lang="en">Second reader (radiology)</i18n:translation>
         </extensionElements>
         <flowNodeRef>Activity_0mx6d87</flowNodeRef>
         <flowNodeRef>Activity_1ww2vbt</flowNodeRef>
@@ -674,10 +724,8 @@ ausstellen</i18n:translation>
     <task id="Activity_0mx6d87" name="Zweitbefundung mit&#10;CAD-Software (§5 Abs.2) durchführen">
       <documentation>Gemäß §5 Abs.2: Anschließend wird die CT-Aufnahme unter Nutzung einer Software zur computerassistierten Detektion durch den Zweitbefunder befundet.</documentation>
       <extensionElements>
-        <i18n:translation lang="de">Zweitbefundung mit
-CAD-Software (§5 Abs.2)</i18n:translation>
-        <i18n:translation lang="en">Zweitbefundung mit
-CAD-Software (§5 Abs.2) durchführen</i18n:translation>
+        <i18n:translation lang="de">Zweitbefundung mit CAD-Software (§5 Abs.2) durchführen</i18n:translation>
+        <i18n:translation lang="en">Perform second reading with CAD software (§5(2))</i18n:translation>
       </extensionElements>
       <incoming>Flow_0qh657v</incoming>
       <outgoing>Flow_19mknw8</outgoing>
@@ -693,10 +741,8 @@ Qualifikation Zweitbefunder (§6 Abs.2):
 - An einer Einrichtung tätig, die auf Untersuchung und Behandlung von Lungenkrebs spezialisiert ist
 - Laufend: 200 Untersuchungen im 1. Jahr, dann 400/Jahr ab 2. Jahr</documentation>
       <extensionElements>
-        <i18n:translation lang="de">Zweitbefundung ohne
-CAD-Software (§5 Abs.2)</i18n:translation>
-        <i18n:translation lang="en">Zweitbefundung ohne
-CAD (§5 Abs.2) durchführen</i18n:translation>
+        <i18n:translation lang="de">Zweitbefundung ohne CAD (§5 Abs.2) durchführen</i18n:translation>
+        <i18n:translation lang="en">Perform second reading without CAD (§5(2))</i18n:translation>
       </extensionElements>
       <incoming>Flow_0jd3bdf</incoming>
       <outgoing>Flow_0qh657v</outgoing>
@@ -714,9 +760,8 @@ CAD (§5 Abs.2) durchführen</i18n:translation>
 
 Die CAD-Software (§1 Abs.3) ist ein Computerprogramm, das den Arzt bei der Befundung von CT-Aufnahmen durch Auswertung der digitalen Bilddaten unterstützt.</documentation>
       <extensionElements>
-        <i18n:translation lang="de">Anordnung
-Zweitbefundung (§5 Abs.2)</i18n:translation>
-        <i18n:translation lang="en">Zweitbefundung anordnen (§5 Abs.2)</i18n:translation>
+        <i18n:translation lang="de">Zweitbefundung anordnen (§5 Abs.2)</i18n:translation>
+        <i18n:translation lang="en">Order second reading (§5(2))</i18n:translation>
       </extensionElements>
       <incoming>Flow_1a2mew9</incoming>
       <outgoing>Flow_0jd3bdf</outgoing>
@@ -724,7 +769,7 @@ Zweitbefundung (§5 Abs.2)</i18n:translation>
     <exclusiveGateway id="Gateway_0mk0bmb" name="Kontroll- oder abklärungsbedürftiger Befund?">
       <extensionElements>
         <i18n:translation lang="de">Kontroll- oder abklärungsbedürftiger Befund?</i18n:translation>
-        <i18n:translation lang="en">Kontroll- oder abklärungsbedürftiger Befund?</i18n:translation>
+        <i18n:translation lang="en">Finding requiring follow-up or work-up?</i18n:translation>
       </extensionElements>
       <incoming>Flow_1wm0mnp</incoming>
       <outgoing>Flow_1a2mew9</outgoing>
@@ -735,10 +780,8 @@ Zweitbefundung (§5 Abs.2)</i18n:translation>
 
 Die CAD-Software (§1 Abs.3) ist ein Computerprogramm, das den Arzt bei der Befundung von CT-Aufnahmen durch Auswertung der digitalen Bilddaten unterstützt.</documentation>
       <extensionElements>
-        <i18n:translation lang="de">Erstbefundung mit
-CAD-Software (§5 Abs.1)</i18n:translation>
-        <i18n:translation lang="en">Erstbefundung mit
-CAD-Software (§5 Abs.1) durchführen</i18n:translation>
+        <i18n:translation lang="de">Erstbefundung mit CAD-Software (§5 Abs.1) durchführen</i18n:translation>
+        <i18n:translation lang="en">Perform first reading with CAD software (§5(1))</i18n:translation>
       </extensionElements>
       <incoming>Flow_0v6q92j</incoming>
       <outgoing>Flow_1wm0mnp</outgoing>
@@ -748,10 +791,8 @@ CAD-Software (§5 Abs.1) durchführen</i18n:translation>
     </task>
     <dataObjectReference id="DataObjectReference_bildbefund" name="Bilddaten" dataObjectRef="DataObject_bildbefund">
       <extensionElements>
-        <i18n:translation lang="de">Bild- und
-Befund-
-daten</i18n:translation>
-        <i18n:translation lang="en">Bilddaten</i18n:translation>
+        <i18n:translation lang="de">Bilddaten</i18n:translation>
+        <i18n:translation lang="en">Image data</i18n:translation>
       </extensionElements>
     </dataObjectReference>
     <dataObject id="DataObject_bildbefund" isCollection="true" />
@@ -765,10 +806,8 @@ Qualifikation Erstbefunder (§6 Abs.1):
 - Fortbildungswissen im Bereich Lungenkrebsfrüherkennung
 - Laufend: 100 Untersuchungen im 1. Jahr, dann 200/Jahr ab 2. Jahr</documentation>
       <extensionElements>
-        <i18n:translation lang="de">Erstbefundung ohne
-CAD-Software (§5 Abs.1)</i18n:translation>
-        <i18n:translation lang="en">Erstbefundung ohne
-CAD-Software (§5 Abs.1) durchführen</i18n:translation>
+        <i18n:translation lang="de">Erstbefundung ohne CAD-Software (§5 Abs.1) durchführen</i18n:translation>
+        <i18n:translation lang="en">Perform first reading without CAD software (§5(1))</i18n:translation>
       </extensionElements>
       <incoming>Flow_0igif76</incoming>
       <outgoing>Flow_0v6q92j</outgoing>
@@ -796,8 +835,7 @@ Software zur computerassistierten Detektion: Detektion und Volumetrie von Lungen
       <extensionElements>
         <i18n:translation lang="de">Niedrigdosis-CT
 durchführen (§4, §5)</i18n:translation>
-        <i18n:translation lang="en">Niedrigdosis-CT
-durchführen (§4, §5)</i18n:translation>
+        <i18n:translation lang="en">Perform low-dose CT (§4, §5)</i18n:translation>
       </extensionElements>
       <incoming>Flow_1l8y7d5</incoming>
       <outgoing>Flow_0igif76</outgoing>
@@ -810,7 +848,8 @@ durchführen (§4, §5)</i18n:translation>
     </task>
     <exclusiveGateway id="Gateway_0jgpvd3" name="Teilnahme durch Versicherte bestätigt?">
       <extensionElements>
-        <i18n:translation lang="en">Teilnahme durch Versicherte bestätigt?</i18n:translation>
+        <i18n:translation lang="en">Participation confirmed by insured person?</i18n:translation>
+        <i18n:translation lang="de">Teilnahme durch Versicherte bestätigt?</i18n:translation>
       </extensionElements>
       <incoming>Flow_1ywdcp4</incoming>
       <outgoing>Flow_1l8y7d5</outgoing>
@@ -818,14 +857,16 @@ durchführen (§4, §5)</i18n:translation>
     </exclusiveGateway>
     <task id="Activity_1uptzny" name="Aufklärung Niedrigdosis-CT durchführen">
       <extensionElements>
-        <i18n:translation lang="en">Aufklärung Niedrigdosis-CT durchführen</i18n:translation>
+        <i18n:translation lang="en">Provide information on low-dose CT</i18n:translation>
+        <i18n:translation lang="de">Aufklärung Niedrigdosis-CT durchführen</i18n:translation>
       </extensionElements>
       <incoming>Flow_0kvixb6</incoming>
       <outgoing>Flow_1ywdcp4</outgoing>
     </task>
     <exclusiveGateway id="Gateway_0ofbhg1" name="Anforderungen erfüllt?">
       <extensionElements>
-        <i18n:translation lang="en">Anforderungen erfüllt?</i18n:translation>
+        <i18n:translation lang="en">Requirements met?</i18n:translation>
+        <i18n:translation lang="de">Anforderungen erfüllt?</i18n:translation>
       </extensionElements>
       <incoming>Flow_0s1r5f0</incoming>
       <outgoing>Flow_0kvixb6</outgoing>
@@ -834,6 +875,7 @@ durchführen (§4, §5)</i18n:translation>
     <exclusiveGateway id="Gateway_1g1kn3s" name="Zusammenführung Ergebnispfade">
       <extensionElements>
         <i18n:translation lang="de">Zusammenführung Ergebnispfade</i18n:translation>
+        <i18n:translation lang="en">Merging of result paths</i18n:translation>
       </extensionElements>
       <incoming>Flow_11dfdyo</incoming>
       <incoming>Flow_1hdduka</incoming>
@@ -849,6 +891,7 @@ durchführen (§4, §5)</i18n:translation>
       <extensionElements>
         <i18n:translation lang="de">Befund
 kategorie?</i18n:translation>
+        <i18n:translation lang="en">Finding category?</i18n:translation>
       </extensionElements>
       <incoming>Flow_0awyaof</incoming>
       <outgoing>Flow_198vlmg</outgoing>
@@ -862,12 +905,8 @@ Gemäß §2 Abs.2: Nach kontrollbedürftigem Befund ist eine erneute Untersuchun
 
 Bei unauffälligem Befund: Nächste Untersuchung frühestens nach 12 Monaten (§2 Abs.1 Nr.2).</documentation>
       <extensionElements>
-        <i18n:translation lang="de">Empfehlung für (Zeitpunkt der)
-nächste Untersuchung
-abgeben (§5 Abs.3)</i18n:translation>
-        <i18n:translation lang="en">Empfehlung für (Zeitpunkt der)
-nächsten Untersuchung
-abgeben (§5 Abs.3)</i18n:translation>
+        <i18n:translation lang="de">Empfehlung für (Zeitpunkt der) nächsten Untersuchung abgeben (§5 Abs.3)</i18n:translation>
+        <i18n:translation lang="en">Give recommendation for (the time of) the next examination (§5(3))</i18n:translation>
       </extensionElements>
       <incoming>Flow_198vlmg</incoming>
       <outgoing>Flow_1hdduka</outgoing>
@@ -880,17 +919,16 @@ In einer spezialisierten Praxis oder Klinik finden weitere Untersuchungen statt,
 - Weitere bildgebende Diagnostik
 Das Ergebnis wird zeitnah mitgeteilt.</documentation>
       <extensionElements>
-        <i18n:translation lang="de">Klinische Abklärung
-anzeigen</i18n:translation>
-        <i18n:translation lang="en">Klinische Abklärung
-einleiten</i18n:translation>
+        <i18n:translation lang="de">Klinische Abklärung einleiten</i18n:translation>
+        <i18n:translation lang="en">Initiate clinical work-up</i18n:translation>
       </extensionElements>
       <incoming>Flow_0d1n6j8</incoming>
       <outgoing>Flow_0ggpjpe</outgoing>
     </task>
     <task id="Activity_14vmlwn" name="Qualitätsdaten erheben und dokumentieren (§7)">
       <extensionElements>
-        <i18n:translation lang="en">Qualitätsdaten erheben und dokumentieren (§7)</i18n:translation>
+        <i18n:translation lang="en">Collect and document quality data (§7)</i18n:translation>
+        <i18n:translation lang="de">Qualitätsdaten erheben und dokumentieren (§7)</i18n:translation>
       </extensionElements>
       <incoming>Flow_0lu96o3</incoming>
       <outgoing>Flow_1rs3fla</outgoing>
@@ -903,8 +941,8 @@ einleiten</i18n:translation>
     </exclusiveGateway>
     <task id="Activity_12ef5s1" name="Rückmeldung übermitteln">
       <extensionElements>
-        <i18n:translation lang="de">Arzt melden</i18n:translation>
-        <i18n:translation lang="en">Rückmeldung übermitteln</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung übermitteln</i18n:translation>
+        <i18n:translation lang="en">Transmit feedback</i18n:translation>
       </extensionElements>
       <incoming>Flow_1v4yktr</incoming>
       <outgoing>Flow_02amgng</outgoing>
@@ -916,7 +954,8 @@ einleiten</i18n:translation>
     </task>
     <dataObjectReference id="DataObjectReference_0l2c9b0" name="Rückmeldung Radiologie" dataObjectRef="DataObject_09ifvrd">
       <extensionElements>
-        <i18n:translation lang="en">Rückmeldung Radiologie</i18n:translation>
+        <i18n:translation lang="en">feedback from radiology</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung Radiologie</i18n:translation>
       </extensionElements>
     </dataObjectReference>
     <dataObject id="DataObject_09ifvrd" isCollection="true" />
@@ -925,9 +964,8 @@ einleiten</i18n:translation>
 
 Handelt es sich nach der gemeinsamen Beurteilung um einen kontrollbedürftigen Befund, ist eine gemeinsame Empfehlung für den Zeitpunkt der nächsten Untersuchung zur Lungenkrebsfrüherkennung abzugeben.</documentation>
       <extensionElements>
-        <i18n:translation lang="de">Gemeinsame Beurteilung durch
-Erst- und Zweitbefunder (§5 Abs.3)</i18n:translation>
-        <i18n:translation lang="en">Gemeinsame Beurteilung vornehmen (§5 Abs.3)</i18n:translation>
+        <i18n:translation lang="de">Gemeinsame Beurteilung vornehmen (§5 Abs.3)</i18n:translation>
+        <i18n:translation lang="en">Carry out joint assessment (§5(3))</i18n:translation>
       </extensionElements>
       <incoming>Flow_0edgsms</incoming>
       <outgoing>Flow_0rj07cg</outgoing>
@@ -947,18 +985,21 @@ Erst- und Zweitbefunder (§5 Abs.3)</i18n:translation>
     </parallelGateway>
     <dataObjectReference id="DataObjectReference_0bn2m5b" name="Beurteilung" dataObjectRef="DataObject_0njovxk">
       <extensionElements>
-        <i18n:translation lang="en">Beurteilung</i18n:translation>
+        <i18n:translation lang="en">Assessment</i18n:translation>
+        <i18n:translation lang="de">Beurteilung</i18n:translation>
       </extensionElements>
     </dataObjectReference>
     <dataObject id="DataObject_0njovxk" isCollection="true" />
     <dataStoreReference id="DataStoreReference_10mkbcy" name="PACS">
       <extensionElements>
         <i18n:translation lang="en">PACS</i18n:translation>
+        <i18n:translation lang="de">PACS</i18n:translation>
       </extensionElements>
     </dataStoreReference>
     <dataStoreReference id="DataStoreReference_0sls43b" name="PACS">
       <extensionElements>
         <i18n:translation lang="en">PACS</i18n:translation>
+        <i18n:translation lang="de">PACS</i18n:translation>
       </extensionElements>
     </dataStoreReference>
     <task id="Activity_10riunt" name="Gemeinsame Beurteilung vornehmen (§5 Abs.3)">
@@ -966,9 +1007,8 @@ Erst- und Zweitbefunder (§5 Abs.3)</i18n:translation>
 
 Handelt es sich nach der gemeinsamen Beurteilung um einen kontrollbedürftigen Befund, ist eine gemeinsame Empfehlung für den Zeitpunkt der nächsten Untersuchung zur Lungenkrebsfrüherkennung abzugeben.</documentation>
       <extensionElements>
-        <i18n:translation lang="de">Gemeinsame Beurteilung durch
-Erst- und Zweitbefunder (§5 Abs.3)</i18n:translation>
-        <i18n:translation lang="en">Gemeinsame Beurteilung vornehmen (§5 Abs.3)</i18n:translation>
+        <i18n:translation lang="de">Gemeinsame Beurteilung vornehmen (§5 Abs.3)</i18n:translation>
+        <i18n:translation lang="en">Carry out joint assessment (§5(3))</i18n:translation>
       </extensionElements>
       <incoming>Flow_00rwb1l</incoming>
       <outgoing>Flow_18jqku0</outgoing>
@@ -976,24 +1016,24 @@ Erst- und Zweitbefunder (§5 Abs.3)</i18n:translation>
     <endEvent id="Event_10ae0lt" name="Screeningfall abgeschlossen">
       <documentation>Bei unauffälligem Befund kann die Untersuchung frühestens nach 12 Monaten wiederholt werden (§2 Abs.1 Nr.2).</documentation>
       <extensionElements>
-        <i18n:translation lang="de">Untersuchung abgeschlossen</i18n:translation>
-        <i18n:translation lang="en">Screeningfall abgeschlossen</i18n:translation>
+        <i18n:translation lang="de">Screeningfall abgeschlossen</i18n:translation>
+        <i18n:translation lang="en">Screening case completed</i18n:translation>
       </extensionElements>
       <incoming>Flow_02amgng</incoming>
     </endEvent>
     <task id="Activity_0l9ecr6" name="Rechtfertigende Indikation stellen und Voruntersuchung prüfen (§3 und §4 Abs.2)">
       <documentation>Die Praxis stellt eine Überweisung an eine radiologische Praxis oder Klinik aus, die eine Genehmigung zur Durchführung der Niedrigdosis-CT zur Früherkennung von Lungenkrebs hat. Der Bericht gemäß §2 Abs.1 Nr.3 wird mit der Überweisung vorgelegt (G-BA VI, S. 7).</documentation>
       <extensionElements>
-        <i18n:translation lang="de">Überweisung
-ausstellen</i18n:translation>
-        <i18n:translation lang="en">Rechtfertigende Indikation stellen und Voruntersuchung prüfen (§3 und §4 Abs.2)</i18n:translation>
+        <i18n:translation lang="de">Rechtfertigende Indikation stellen und Voruntersuchung prüfen (§3 und §4 Abs.2)</i18n:translation>
+        <i18n:translation lang="en">Establish justifying indication and check previous examination (§3 and §4(2))</i18n:translation>
       </extensionElements>
       <incoming>Flow_1mzo8j3</incoming>
       <outgoing>Flow_0s1r5f0</outgoing>
     </task>
     <task id="Activity_1rd4qnc" name="Bericht lesen und Zulässigkeit prüfen">
       <extensionElements>
-        <i18n:translation lang="en">Bericht lesen und Zulässigkeit prüfen</i18n:translation>
+        <i18n:translation lang="en">Read report and check eligibility</i18n:translation>
+        <i18n:translation lang="de">Bericht lesen und Zulässigkeit prüfen</i18n:translation>
       </extensionElements>
       <incoming>Flow_04b1wln</incoming>
       <outgoing>Flow_1mzo8j3</outgoing>
@@ -1005,15 +1045,15 @@ ausstellen</i18n:translation>
     </task>
     <dataObjectReference id="DataObjectReference_0hhqu1h" name="Bericht gem. §2 Abs.1 Nr.3&#10;PDF" dataObjectRef="DataObject_1cslgak">
       <extensionElements>
-        <i18n:translation lang="de">Bericht gem. §2 Abs.1 Nr.3</i18n:translation>
-        <i18n:translation lang="en">Bericht gem. §2 Abs.1 Nr.3
-PDF</i18n:translation>
+        <i18n:translation lang="de">Bericht gem. §2 Abs.1 Nr.3 PDF</i18n:translation>
+        <i18n:translation lang="en">Report pursuant to §2(1) no. 3, PDF</i18n:translation>
       </extensionElements>
     </dataObjectReference>
     <dataObject id="DataObject_1cslgak" />
     <startEvent id="Event_11h9bwq" name="Überweisung erhalten">
       <extensionElements>
-        <i18n:translation lang="en">Überweisung erhalten</i18n:translation>
+        <i18n:translation lang="en">Referral received</i18n:translation>
+        <i18n:translation lang="de">Überweisung erhalten</i18n:translation>
       </extensionElements>
       <outgoing>Flow_04b1wln</outgoing>
       <messageEventDefinition id="MessageEventDefinition_1tfnj71" />
@@ -1023,42 +1063,49 @@ PDF</i18n:translation>
     <sequenceFlow id="Flow_0jd3bdf" sourceRef="Activity_1rsqdi6" targetRef="Activity_1ww2vbt" />
     <sequenceFlow id="Flow_1a2mew9" name="ja" sourceRef="Gateway_0mk0bmb" targetRef="Activity_1rsqdi6">
       <extensionElements>
-        <i18n:translation lang="en">ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">ja</i18n:translation>
       </extensionElements>
     </sequenceFlow>
     <sequenceFlow id="Flow_1wm0mnp" sourceRef="Activity_1mvivag" targetRef="Gateway_0mk0bmb" />
     <sequenceFlow id="Flow_0mpz81b" name="nein" sourceRef="Gateway_0mk0bmb" targetRef="Gateway_1g1kn3s">
       <extensionElements>
-        <i18n:translation lang="en">nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">nein</i18n:translation>
       </extensionElements>
     </sequenceFlow>
     <sequenceFlow id="Flow_0v6q92j" sourceRef="Activity_1tdikdp" targetRef="Activity_1mvivag" />
     <sequenceFlow id="Flow_0igif76" sourceRef="Activity_12qrin2" targetRef="Activity_1tdikdp" />
     <sequenceFlow id="Flow_1l8y7d5" name="ja" sourceRef="Gateway_0jgpvd3" targetRef="Activity_12qrin2">
       <extensionElements>
-        <i18n:translation lang="en">ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">ja</i18n:translation>
       </extensionElements>
     </sequenceFlow>
     <sequenceFlow id="Flow_1ywdcp4" sourceRef="Activity_1uptzny" targetRef="Gateway_0jgpvd3" />
     <sequenceFlow id="Flow_07gnnbg" name="nein" sourceRef="Gateway_0jgpvd3" targetRef="Gateway_0xwihw3">
       <extensionElements>
-        <i18n:translation lang="en">nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">nein</i18n:translation>
       </extensionElements>
     </sequenceFlow>
     <sequenceFlow id="Flow_0kvixb6" name="ja" sourceRef="Gateway_0ofbhg1" targetRef="Activity_1uptzny">
       <extensionElements>
-        <i18n:translation lang="en">ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">ja</i18n:translation>
       </extensionElements>
     </sequenceFlow>
     <sequenceFlow id="Flow_0s1r5f0" sourceRef="Activity_0l9ecr6" targetRef="Gateway_0ofbhg1" />
     <sequenceFlow id="Flow_1xcrbxm" name="nein" sourceRef="Gateway_0ofbhg1" targetRef="Gateway_0xwihw3">
       <extensionElements>
-        <i18n:translation lang="en">nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">nein</i18n:translation>
       </extensionElements>
     </sequenceFlow>
     <sequenceFlow id="Flow_11dfdyo" name="Unauffällig" sourceRef="Gateway_10udrva" targetRef="Gateway_1g1kn3s">
       <extensionElements>
         <i18n:translation lang="de">Unauffällig</i18n:translation>
+        <i18n:translation lang="en">Unremarkable</i18n:translation>
       </extensionElements>
     </sequenceFlow>
     <sequenceFlow id="Flow_1hdduka" sourceRef="Activity_07i9gmj" targetRef="Gateway_1g1kn3s" />
@@ -1068,12 +1115,14 @@ PDF</i18n:translation>
     <sequenceFlow id="Flow_0d1n6j8" name="Abklärungs-bedürftig" sourceRef="Gateway_10udrva" targetRef="Activity_0es6xoa">
       <extensionElements>
         <i18n:translation lang="de">Abklärungs-bedürftig</i18n:translation>
+        <i18n:translation lang="en">Requiring work-up</i18n:translation>
       </extensionElements>
     </sequenceFlow>
     <sequenceFlow id="Flow_198vlmg" name="Kontroll-&#10;bedürftig" sourceRef="Gateway_10udrva" targetRef="Activity_07i9gmj">
       <extensionElements>
         <i18n:translation lang="de">Kontroll-
 bedürftig</i18n:translation>
+        <i18n:translation lang="en">Requiring follow-up</i18n:translation>
       </extensionElements>
     </sequenceFlow>
     <sequenceFlow id="Flow_1rs3fla" sourceRef="Activity_14vmlwn" targetRef="Gateway_0xwihw3" />

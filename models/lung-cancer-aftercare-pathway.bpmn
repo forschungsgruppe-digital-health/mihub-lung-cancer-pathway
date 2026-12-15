@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<bpmn2:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn2="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" id="sample-diagram" targetNamespace="http://bpmn.io/schema/bpmn" exporter="bpmn-js (https://demo.bpmn.io)" exporterVersion="18.13.2" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd">
+<bpmn2:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn2="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" id="sample-diagram" targetNamespace="http://bpmn.io/schema/bpmn" exporter="bpmn-js (https://demo.bpmn.io)" exporterVersion="18.13.2" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd">
   <bpmn2:collaboration id="Collaboration_0jne9lg">
     <bpmn2:participant id="Participant_08m8ex4" name="Nachsorge (Ambulante Versorgung)" processRef="Process_lung-cancer-aftercare-pathway">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nachsorge (Ambulante Versorgung)</i18n:translation>
+        <i18n:translation lang="en">Aftercare (outpatient care)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:participant>
     <bpmn2:textAnnotation id="TextAnnotation_1kl9ikk">
@@ -11,6 +12,7 @@
         <i18n:translation target="@text" lang="de">- Teilweise nicht vorhanden/übermittelt; muss ggf. angefragt werden
 - Unstrukturiertes Dokument (kein Standard vorhanden); wird strukturiert in PVS übertragen
 - Inhalt: Anamnese (inkl. Nebenwirkungen der Therapie), CT-Befunde, ggf. Laborergebnisse, Lungenfunktion, wünschenswert: Impfungen, Lebensqualität</i18n:translation>
+        <i18n:translation target="@text" lang="en">- Partly not available/not transmitted; may have to be requested - Unstructured document (no standard available); transferred in structured form into the practice management system (PVS) - Content: medical history (incl. side effects of therapy), CT findings, laboratory results where applicable, lung function; desirable: vaccinations, quality of life</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>- Teilweise nicht vorhanden/übermittelt; muss ggf. angefragt werden
 - Unstrukturiertes Dokument (kein Standard vorhanden); wird strukturiert in PVS übertragen
@@ -20,6 +22,7 @@
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">Medikationsplan ggf. aus ePA abrufen, falls
 Zugriffs-berechtigung durch Patient:in nicht entzogen</i18n:translation>
+        <i18n:translation target="@text" lang="en">Retrieve medication plan from the ePA where applicable, unless the patient has withdrawn access authorisation</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Medikationsplan ggf. aus ePA abrufen, falls
 Zugriffs-berechtigung durch Patient:in nicht entzogen</bpmn2:text>
@@ -29,6 +32,7 @@ Zugriffs-berechtigung durch Patient:in nicht entzogen</bpmn2:text>
         <i18n:translation target="@text" lang="de">- Seit letztem Besuch:
 Aktuelle Symptome /Beschwerden, Komplikationen, sozialmedizinische Aspekte, Medikamentenanamnese, Komorbiditäten
 - Optional, falls nicht vorhanden: Familienanamnese</i18n:translation>
+        <i18n:translation target="@text" lang="en">- Since last visit: current symptoms/complaints, complications, socio-medical aspects, medication history, comorbidities - Optional, if not available: family history</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>- Seit letztem Besuch:
 Aktuelle Symptome /Beschwerden, Komplikationen, sozialmedizinische Aspekte, Medikamentenanamnese, Komorbiditäten
@@ -37,7 +41,7 @@ Aktuelle Symptome /Beschwerden, Komplikationen, sozialmedizinische Aspekte, Medi
     <bpmn2:textAnnotation id="TextAnnotation_1poit57">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">Krankheitsbezogene Diagnostik</i18n:translation>
-        <i18n:translation target="@text" lang="en">Krankheitsbezogene Diagnostik</i18n:translation>
+        <i18n:translation target="@text" lang="en">Disease-related diagnostics</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Krankheitsbezogene Diagnostik</bpmn2:text>
     </bpmn2:textAnnotation>
@@ -45,8 +49,7 @@ Aktuelle Symptome /Beschwerden, Komplikationen, sozialmedizinische Aspekte, Medi
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">Je nach Leitlinie oder Diagnose
           unterschiedliche Intervalldauer</i18n:translation>
-        <i18n:translation target="@text" lang="en">Je nach Leitlinie oder Diagnose
-unterschiedliche Intervalldauer</i18n:translation>
+        <i18n:translation target="@text" lang="en">Interval length varies depending on guideline or diagnosis</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Je nach Leitlinie oder Diagnose
           unterschiedliche Intervalldauer</bpmn2:text>
@@ -54,12 +57,14 @@ unterschiedliche Intervalldauer</i18n:translation>
     <bpmn2:textAnnotation id="TextAnnotation_1gkl1qq">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">Tertiärprävention; Rauchentwöhnung; DiGA</i18n:translation>
+        <i18n:translation target="@text" lang="en">Tertiary prevention; smoking cessation; digital health application (DiGA)</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Tertiärprävention; Rauchentwöhnung; DiGA</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_0nk2czw">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">Ggf. Nachsorgeplan per KIM (PDF)</i18n:translation>
+        <i18n:translation target="@text" lang="en">Aftercare plan via KIM (PDF) where applicable</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Ggf. Nachsorgeplan per KIM (PDF)</bpmn2:text>
     </bpmn2:textAnnotation>
@@ -67,6 +72,7 @@ unterschiedliche Intervalldauer</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">Blut-, Leber- und Nierenwerte; spezifisch zu
 Symptomen und Nachsorgeplan</i18n:translation>
+        <i18n:translation target="@text" lang="en">Blood, liver and kidney values; specific to symptoms and aftercare plan</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Blut-, Leber- und Nierenwerte; spezifisch zu
 Symptomen und Nachsorgeplan</bpmn2:text>
@@ -74,6 +80,7 @@ Symptomen und Nachsorgeplan</bpmn2:text>
     <bpmn2:textAnnotation id="TextAnnotation_073gqs1">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">Z.B. Dokument mit QR-Code für Patient:in</i18n:translation>
+        <i18n:translation target="@text" lang="en">E.g. document with QR code for the patient</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Z.B. Dokument mit QR-Code für Patient:in</bpmn2:text>
     </bpmn2:textAnnotation>
@@ -81,6 +88,7 @@ Symptomen und Nachsorgeplan</bpmn2:text>
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">Einzeltermin; wünschenswert wäre eine
 Terminserie, die anhand der Intervalle des Nachsorgeplans vorgeschlagen wird</i18n:translation>
+        <i18n:translation target="@text" lang="en">Single appointment; a series of appointments proposed on the basis of the intervals of the aftercare plan would be desirable</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Einzeltermin; wünschenswert wäre eine
 Terminserie, die anhand der Intervalle des Nachsorgeplans vorgeschlagen wird</bpmn2:text>
@@ -90,6 +98,7 @@ Terminserie, die anhand der Intervalle des Nachsorgeplans vorgeschlagen wird</bp
         <i18n:translation target="@text" lang="de">Raucherstatus:
 Rauchdauer,
 Rauchstopp-Zeitpunkt, Pack-Years (optional, keine klinische Relevanz)</i18n:translation>
+        <i18n:translation target="@text" lang="en">Smoking status: duration of smoking, time of smoking cessation, pack-years (optional, no clinical relevance)</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Raucherstatus:
 Rauchdauer,
@@ -104,6 +113,7 @@ Rauchstopp-Zeitpunkt, Pack-Years (optional, keine klinische Relevanz)</bpmn2:tex
         <i18n:translation target="@text" lang="de">- Teilweise nicht vorhanden/übermittelt; muss ggf. angefragt werden
 - Besonders wichtig: Datum der abschließenden Behandlung (ausschlaggebend für Beginn der Nachsorge)
 - Medikationsplan ggf. Bestandteil/enthalten</i18n:translation>
+        <i18n:translation target="@text" lang="en">- Partly not available/not transmitted; may have to be requested - Particularly important: date of the final treatment (decisive for the start of aftercare) - Medication plan may be part of it/included</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>- Teilweise nicht vorhanden/übermittelt; muss ggf. angefragt werden
 - Besonders wichtig: Datum der abschließenden Behandlung (ausschlaggebend für Beginn der Nachsorge)
@@ -126,6 +136,7 @@ Rauchstopp-Zeitpunkt, Pack-Years (optional, keine klinische Relevanz)</bpmn2:tex
       <bpmn2:lane id="Lane_0jp9v0c" name="Nachsorgende Praxis (hausärztlich, pneumologisch, onkologisch)">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Nachsorgende Praxis (hausärztlich, pneumologisch, onkologisch)</i18n:translation>
+          <i18n:translation lang="en">Aftercare practice (general practice, pneumology, oncology)</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:flowNodeRef>Activity_0nwl5wt</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Activity_0m3qr65</bpmn2:flowNodeRef>
@@ -159,6 +170,7 @@ Rauchstopp-Zeitpunkt, Pack-Years (optional, keine klinische Relevanz)</bpmn2:tex
       <bpmn2:lane id="Lane_0agggag" name="Patient:in">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Patient:in</i18n:translation>
+          <i18n:translation lang="en">patient</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:flowNodeRef>Event_0tfriws</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Activity_1n9pq6v</bpmn2:flowNodeRef>
@@ -168,6 +180,7 @@ Rauchstopp-Zeitpunkt, Pack-Years (optional, keine klinische Relevanz)</bpmn2:tex
     <bpmn2:sequenceFlow id="Flow_04eg41l" name="Ja" sourceRef="Gateway_1wtdudc" targetRef="Gateway_1vrhd1q">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_19qpjlh" sourceRef="Event_1lwreze" targetRef="Gateway_1wtdudc" />
@@ -179,16 +192,19 @@ Rauchstopp-Zeitpunkt, Pack-Years (optional, keine klinische Relevanz)</bpmn2:tex
     <bpmn2:sequenceFlow id="Flow_0zgp4r2" name="Nein" sourceRef="Gateway_1wtdudc" targetRef="Activity_10xvgu6">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_17vdp2x" name="Ja" sourceRef="Gateway_0cyhyvt" targetRef="Event_0efrc83">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_1fiqfwb" name="Nein" sourceRef="Gateway_0cyhyvt" targetRef="Event_1evyaa3">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0ow56f4" sourceRef="Activity_03jenrg" targetRef="Gateway_0zwqhx7" />
@@ -200,12 +216,14 @@ Rauchstopp-Zeitpunkt, Pack-Years (optional, keine klinische Relevanz)</bpmn2:tex
         <i18n:translation lang="de">Symptom-
 behandlung
 erforderlich</i18n:translation>
+        <i18n:translation lang="en">Symptom treatment required</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0sqxmix" name="Bildgebung&#10;erforderlich" sourceRef="Gateway_0fz5j0x" targetRef="Activity_07zq8po">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Bildgebung
 erforderlich</i18n:translation>
+        <i18n:translation lang="en">Imaging required</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_1aq1zvg" name="Weiterer&#10;Termin&#10;erforderlich" sourceRef="Gateway_0fz5j0x" targetRef="Activity_1oo5nju">
@@ -221,20 +239,28 @@ erforderlich</i18n:translation>
         <i18n:translation lang="de">Labor-
 analyse
 erforderlich</i18n:translation>
+        <i18n:translation lang="en">Laboratory analysis required</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0m6sq4i" sourceRef="Gateway_1ea5n5l" targetRef="Gateway_0fz5j0x" />
-    <bpmn2:sequenceFlow id="Flow_0r6z0yj" name="&#62; 60 Monate&#10;(außerhalb von Nachsorge)" sourceRef="Gateway_06y9iu2" targetRef="Gateway_0cyhyvt" />
+    <bpmn2:sequenceFlow id="Flow_0r6z0yj" name="&#62; 60 Monate&#10;(außerhalb von Nachsorge)" sourceRef="Gateway_06y9iu2" targetRef="Gateway_0cyhyvt">
+      <bpmn2:extensionElements>
+        <i18n:translation lang="de">&gt; 60 Monate (außerhalb von Nachsorge)</i18n:translation>
+        <i18n:translation lang="en">&gt; 60 months (outside aftercare)</i18n:translation>
+      </bpmn2:extensionElements>
+    </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_12ay0cz" sourceRef="Gateway_0fsubcf" targetRef="Gateway_06y9iu2" />
     <bpmn2:sequenceFlow id="Flow_18l0eqq" sourceRef="Activity_1xmk697" targetRef="Gateway_0fsubcf" />
     <bpmn2:sequenceFlow id="Flow_10ckumc" name="Nein" sourceRef="Gateway_00xe8zn" targetRef="Gateway_0fsubcf">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0txo0tq" name="Ja" sourceRef="Gateway_00xe8zn" targetRef="Activity_1xmk697">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0z3cln0" sourceRef="Gateway_0zwqhx7" targetRef="Gateway_00xe8zn" />
@@ -243,6 +269,7 @@ erforderlich</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">&lt; 60 Monate
 (innerhalb von Nachsorge)</i18n:translation>
+        <i18n:translation lang="en">&lt; 60 months (within aftercare)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0j56o36" sourceRef="Gateway_0x7rt0v" targetRef="Gateway_1ea5n5l" />
@@ -250,11 +277,13 @@ erforderlich</i18n:translation>
     <bpmn2:sequenceFlow id="Flow_0p43ub3" name="Ja" sourceRef="Gateway_15vcx2u" targetRef="Activity_1u0e88d">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0qy3oev" name="Nein" sourceRef="Gateway_15vcx2u" targetRef="Gateway_0x7rt0v">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_1bjg2a3" sourceRef="Activity_1qz4zl1" targetRef="Gateway_15vcx2u" />
@@ -262,6 +291,7 @@ erforderlich</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Fehlende/ unsichere
 Risikofaktoren</i18n:translation>
+        <i18n:translation lang="en">Missing/uncertain risk factors</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0x5cqxa" sourceRef="Activity_0m3qr65" targetRef="Gateway_1ea5n5l" />
@@ -269,6 +299,7 @@ Risikofaktoren</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Schlechter
 Allgemein-zustand</i18n:translation>
+        <i18n:translation lang="en">Poor general condition</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_1rq7ax9" sourceRef="Activity_0nwl5wt" targetRef="Gateway_1ea5n5l" />
@@ -277,6 +308,7 @@ Allgemein-zustand</i18n:translation>
         <i18n:translation lang="de">Schlechter
 Allgemein-
 zustand oder Beschwerden</i18n:translation>
+        <i18n:translation lang="en">Poor general condition or complaints</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:inclusiveGateway id="Gateway_0jb99j6" name="">
@@ -299,6 +331,7 @@ zustand oder Beschwerden</i18n:translation>
     <bpmn2:exclusiveGateway id="Gateway_1wtdudc" name="Patient:in bereits in Nachsorge aufgenommen?">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Patient:in bereits in Nachsorge aufgenommen?</i18n:translation>
+        <i18n:translation lang="en">Patient already enrolled in aftercare?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_19qpjlh</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0zgp4r2</bpmn2:outgoing>
@@ -307,6 +340,7 @@ zustand oder Beschwerden</i18n:translation>
     <bpmn2:intermediateCatchEvent id="Event_1lwreze" name="Warten bis Nachsorgetermin">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Warten bis Nachsorgetermin</i18n:translation>
+        <i18n:translation lang="en">Wait until aftercare appointment</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_17g9vuh</bpmn2:incoming>
       <bpmn2:outgoing>Flow_19qpjlh</bpmn2:outgoing>
@@ -316,6 +350,7 @@ zustand oder Beschwerden</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Ersten Nachsorge-termin
 vereinbaren</i18n:translation>
+        <i18n:translation lang="en">Arrange first aftercare appointment</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0c8lenn</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0c39xrp</bpmn2:outgoing>
@@ -323,6 +358,7 @@ vereinbaren</i18n:translation>
     <bpmn2:startEvent id="Event_0tfriws" name="Patient:in nach kurativer Therapie">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Patient:in nach kurativer Therapie</i18n:translation>
+        <i18n:translation lang="en">Patient after curative therapy</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:outgoing>Flow_0c8lenn</bpmn2:outgoing>
     </bpmn2:startEvent>
@@ -330,6 +366,7 @@ vereinbaren</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">(Erster)
 Termin</i18n:translation>
+        <i18n:translation lang="en">(First) appointment</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_1xgp4e6" />
@@ -337,21 +374,25 @@ Termin</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Terminbuch-
 ungssystem</i18n:translation>
+        <i18n:translation lang="en">Appointment booking system</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataStoreReference>
     <bpmn2:dataStoreReference id="DataObjectReference_0ii8njk" name="ePA">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">ePA</i18n:translation>
+        <i18n:translation lang="en">ePA</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataStoreReference>
     <bpmn2:dataStoreReference id="DataStoreReference_0chf8ks" name="KIM (TI)">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">KIM (TI)</i18n:translation>
+        <i18n:translation lang="en">KIM (TI)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataStoreReference>
     <bpmn2:dataObjectReference id="DataObjectReference_0520907" name="Arztbrief mit Vorbefunden (Papier)" dataObjectRef="DataObject_0gb6du6">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Arztbrief mit Vorbefunden (Papier)</i18n:translation>
+        <i18n:translation lang="en">Physician's letter with previous findings (paper)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_0gb6du6" isCollection="true" />
@@ -359,6 +400,7 @@ ungssystem</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nachsorgeplan inkl. nächste Vorstellungs-zeitraum
 (PDF)</i18n:translation>
+        <i18n:translation lang="en">Aftercare plan incl. next presentation period (PDF)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_0izf5s0" />
@@ -366,6 +408,7 @@ ungssystem</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nachsorge-termin
 vereinbaren</i18n:translation>
+        <i18n:translation lang="en">Arrange aftercare appointment</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0c39xrp</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1nkfdl8</bpmn2:outgoing>
@@ -380,12 +423,14 @@ vereinbaren</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Überweisung
 (Papier)</i18n:translation>
+        <i18n:translation lang="en">Referral (paper)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_09d3aqn" />
     <bpmn2:dataObjectReference id="DataObjectReference_0zgcm08" name="Medikationsplan (Papier/QR-Code, ePA/PDF)" dataObjectRef="DataObject_0pwmyrz">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Medikationsplan (Papier/QR-Code, ePA/PDF)</i18n:translation>
+        <i18n:translation lang="en">Medication plan (paper/QR code, ePA/PDF)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_0pwmyrz" />
@@ -393,6 +438,7 @@ vereinbaren</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Patient:in
 aufnehmen</i18n:translation>
+        <i18n:translation lang="en">Enrol patient</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0zgp4r2</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0evmvoo</bpmn2:outgoing>
@@ -423,6 +469,10 @@ aufnehmen</i18n:translation>
       </bpmn2:dataInputAssociation>
     </bpmn2:task>
     <bpmn2:exclusiveGateway id="Gateway_0cyhyvt" name="Weiter-&#10;behandlung (Rezidiv, Neubildung) notwendig?">
+      <bpmn2:extensionElements>
+        <i18n:translation lang="de">Weiter- behandlung (Rezidiv, Neubildung) notwendig?</i18n:translation>
+        <i18n:translation lang="en">Further treatment (recurrence, new tumour) necessary?</i18n:translation>
+      </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0r6z0yj</bpmn2:incoming>
       <bpmn2:outgoing>Flow_17vdp2x</bpmn2:outgoing>
       <bpmn2:outgoing>Flow_1fiqfwb</bpmn2:outgoing>
@@ -431,6 +481,7 @@ aufnehmen</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Abschluss spezialfachärztliche Nachsorge und Übergang in
 ausschließlich primärärztliche Versorgung</i18n:translation>
+        <i18n:translation lang="en">End of specialist aftercare and transition to exclusively primary care</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_17vdp2x</bpmn2:incoming>
     </bpmn2:endEvent>
@@ -438,12 +489,14 @@ ausschließlich primärärztliche Versorgung</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Screening und Versorgung
 Langzeitüberlebender</i18n:translation>
+        <i18n:translation lang="en">Screening and care of long-term survivors</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1fiqfwb</bpmn2:incoming>
     </bpmn2:endEvent>
     <bpmn2:task id="Activity_03jenrg" name="Rezept ausstellen">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Rezept ausstellen</i18n:translation>
+        <i18n:translation lang="en">Issue prescription</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1pa03jc</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0ow56f4</bpmn2:outgoing>
@@ -458,14 +511,14 @@ Langzeitüberlebender</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Rezept
           (Papier)</i18n:translation>
-        <i18n:translation lang="en">Rezept
-(Papier)</i18n:translation>
+        <i18n:translation lang="en">Prescription (paper)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_1fcal1p" />
     <bpmn2:dataStoreReference id="DataStoreReference_0snffl6" name="eRezept (TI)">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">eRezept (TI)</i18n:translation>
+        <i18n:translation lang="en">e-prescription (TI)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataStoreReference>
     <bpmn2:dataObjectReference id="DataObjectReference_0n5pk32" name="Überweisung&#10;          Radiologie/&#10;          Innere Medizin&#10;          (Papier)" dataObjectRef="DataObject_0fx5nzd">
@@ -474,16 +527,14 @@ Langzeitüberlebender</i18n:translation>
           Radiologie/
           Innere Medizin
           (Papier)</i18n:translation>
-        <i18n:translation lang="en">Überweisung
-Radiologe/
-Internist
-(Papier)</i18n:translation>
+        <i18n:translation lang="en">Referral to radiology / internal medicine (paper)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_0fx5nzd" />
     <bpmn2:task id="Activity_07zq8po" name="Bildgebung anfordern">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Bildgebung anfordern</i18n:translation>
+        <i18n:translation lang="en">Request imaging</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0sqxmix</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0kt8kkf</bpmn2:outgoing>
@@ -494,17 +545,20 @@ Internist
     <bpmn2:dataStoreReference id="DataStoreReference_19ajse7" name="LIS">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">LIS</i18n:translation>
+        <i18n:translation lang="en">LIS</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataStoreReference>
     <bpmn2:dataObjectReference id="DataObjectReference_1oiae21" name="Labor-anforderung" dataObjectRef="DataObject_0b42wjy">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Labor-anforderung</i18n:translation>
+        <i18n:translation lang="en">Laboratory request</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_0b42wjy" />
     <bpmn2:task id="Activity_1oo5nju" name="Nachsorge-termin vereinbaren">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nachsorge-termin vereinbaren</i18n:translation>
+        <i18n:translation lang="en">Arrange aftercare appointment</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1aq1zvg</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0eccoao</bpmn2:outgoing>
@@ -526,6 +580,7 @@ Internist
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Labor-
 diagnostik anfordern</i18n:translation>
+        <i18n:translation lang="en">Request laboratory diagnostics</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1yw0b52</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0jf6no8</bpmn2:outgoing>
@@ -557,18 +612,21 @@ diagnostik anfordern</i18n:translation>
 oder
 Einweisung
 (Papier)</i18n:translation>
+        <i18n:translation lang="en">Referral or hospital admission order (paper)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_13w0ty0" />
     <bpmn2:dataObjectReference id="DataObjectReference_0af9xhl" name="Arztbrief inkl. Befunde Bildgebung (Papier)" dataObjectRef="DataObject_0skl147">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Arztbrief inkl. Befunde Bildgebung (Papier)</i18n:translation>
+        <i18n:translation lang="en">Physician's letter incl. imaging findings (paper)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_0skl147" isCollection="true" />
     <bpmn2:task id="Activity_1xmk697" name="Weiterbe-handlung anordnen">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Weiterbe-handlung anordnen</i18n:translation>
+        <i18n:translation lang="en">Order further treatment</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0txo0tq</bpmn2:incoming>
       <bpmn2:outgoing>Flow_18l0eqq</bpmn2:outgoing>
@@ -582,6 +640,7 @@ Einweisung
     <bpmn2:exclusiveGateway id="Gateway_00xe8zn" name="Rezidiv oder Neubildung vorhanden?">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Rezidiv oder Neubildung vorhanden?</i18n:translation>
+        <i18n:translation lang="en">Recurrence or new tumour present?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0z3cln0</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0txo0tq</bpmn2:outgoing>
@@ -590,6 +649,7 @@ Einweisung
     <bpmn2:intermediateCatchEvent id="Event_0q69do5" name="Wartezeit Nachsorge-intervall">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Wartezeit Nachsorge-intervall</i18n:translation>
+        <i18n:translation lang="en">Waiting time aftercare interval</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0e0x578</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0v2sepm</bpmn2:outgoing>
@@ -603,6 +663,7 @@ Einweisung
     <bpmn2:task id="Activity_1u0e88d" name="Lebensstil-beratung durchführen">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Lebensstil-beratung durchführen</i18n:translation>
+        <i18n:translation lang="en">Provide lifestyle counselling</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0p43ub3</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1wzfp7t</bpmn2:outgoing>
@@ -611,6 +672,7 @@ Einweisung
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Hohes Risiko vorhanden
 (z.B. aktiver Raucher)?</i18n:translation>
+        <i18n:translation lang="en">High risk present (e.g. active smoker)?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1bjg2a3</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0p43ub3</bpmn2:outgoing>
@@ -619,6 +681,7 @@ Einweisung
     <bpmn2:task id="Activity_1qz4zl1" name="Risikofaktoren erheben">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Risikofaktoren erheben</i18n:translation>
+        <i18n:translation lang="en">Assess risk factors</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0a74770</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1bjg2a3</bpmn2:outgoing>
@@ -626,6 +689,7 @@ Einweisung
     <bpmn2:task id="Activity_0m3qr65" name="Körperliche Untersuchung durchführen">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Körperliche Untersuchung durchführen</i18n:translation>
+        <i18n:translation lang="en">Perform physical examination</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0l0espd</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0x5cqxa</bpmn2:outgoing>
@@ -634,6 +698,7 @@ Einweisung
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Anamnese
 durchführen</i18n:translation>
+        <i18n:translation lang="en">Take medical history</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0ekmvk8</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1rq7ax9</bpmn2:outgoing>
@@ -650,6 +715,7 @@ durchführen</i18n:translation>
     <bpmn2:exclusiveGateway id="Gateway_06y9iu2" name="Aktuelle Dauer der Nachsorge?">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Aktuelle Dauer der Nachsorge?</i18n:translation>
+        <i18n:translation lang="en">Current duration of aftercare?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_12ay0cz</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0r6z0yj</bpmn2:outgoing>
@@ -664,12 +730,14 @@ durchführen</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">(Folge-)
 Termin</i18n:translation>
+        <i18n:translation lang="en">(Follow-up) appointment</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_1wecf2z" />
     <bpmn2:dataStoreReference id="DataStoreReference_0tfbatd" name="Terminbuch-ungssystem">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Terminbuch-ungssystem</i18n:translation>
+        <i18n:translation lang="en">Appointment booking system</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataStoreReference>
     <bpmn2:association id="Association_1ogkf9m" associationDirection="None" sourceRef="DataObjectReference_0tn2oma" targetRef="TextAnnotation_1ek9j74" />
@@ -678,6 +746,7 @@ Termin</i18n:translation>
     <bpmn2:categoryValue id="CategoryValue_0uj3wsc" value="Terminierung Nachsorge">
       <bpmn2:extensionElements>
         <i18n:translation target="@value" lang="de">Terminierung Nachsorge</i18n:translation>
+        <i18n:translation target="@value" lang="en">Scheduling of aftercare</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:categoryValue>
   </bpmn2:category>
@@ -685,6 +754,7 @@ Termin</i18n:translation>
     <bpmn2:categoryValue id="CategoryValue_17jm26s" value="Durchführung Nachsorge">
       <bpmn2:extensionElements>
         <i18n:translation target="@value" lang="de">Durchführung Nachsorge</i18n:translation>
+        <i18n:translation target="@value" lang="en">Conduct of aftercare</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:categoryValue>
   </bpmn2:category>
@@ -692,7 +762,7 @@ Termin</i18n:translation>
     <bpmn2:categoryValue id="CategoryValue_1kpujg3" value="Verlaufs-beobachtung">
       <bpmn2:extensionElements>
         <i18n:translation target="@value" lang="de">Verlaufs-beobachtung</i18n:translation>
-        <i18n:translation target="@value" lang="en">Verlaufs-beobachtung</i18n:translation>
+        <i18n:translation target="@value" lang="en">Follow-up observation</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:categoryValue>
   </bpmn2:category>
@@ -701,8 +771,7 @@ Termin</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation target="@value" lang="de">Weiterführende
           Diagnostik oder Versorgung</i18n:translation>
-        <i18n:translation target="@value" lang="en">Weiterführende
-Diagnostik oder Versorgung</i18n:translation>
+        <i18n:translation target="@value" lang="en">Further diagnostics or care</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:categoryValue>
   </bpmn2:category>

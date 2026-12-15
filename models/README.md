@@ -37,6 +37,14 @@ Die Start-/Endereignisse sind bei Modellen mit mehreren Pools auf die Ereignisse
 alle Ereignisse stehen in der jeweiligen `.bpmn`-Datei. **Qualitätsindikatoren** (`cp:qualityIndicator`, BPMN4CP) tragen
 drei Modelle: Tumorboard 2, Molekulares Tumorboard 2, Studieneinschluss 1 (zusammen 5) — die übrigen neun keine. In den im Projekt feinmodellierten Modellen sind sie bewusst entfernt, weil ihre Erhebung in MiHUB nicht vorgesehen ist (#145). Gängige BPMN-Editoren verwerfen diese Angaben beim Speichern, siehe den Hinweis im [README](../README.md#verwendung).
 
+## Sprachen
+
+**Deutsch ist die maßgebliche Sprache der Modelle.** Der Name eines Elements (`name`, bei Anmerkungen `text`) ist deutsch. Jedes beschriftete Element trägt zusätzlich die Einträge `i18n:translation` für Deutsch (`de`, gleich dem Namen) und Englisch (`en`).
+
+> ⚠️ **Die englischen Beschriftungen sind KI-basierte Übersetzungen** (Claude, Anthropic). Stand 15.12.2026 sind sie in allen zwölf Modellen vollständig, aber **noch nicht von einem Menschen durchgesehen**. Fachbegriffe, Rechtsverweise und Abkürzungen des deutschen Gesundheitswesens (zum Beispiel ePA, KIM, KV, APV/SPV) sind teils beibehalten. Bei Abweichungen gilt der deutsche Text. Einzelheiten: [`AI_USAGE.md`](../AI_USAGE.md).
+>
+> _The English labels are AI-based translations and have not yet been reviewed by a human. German is the authoritative language._
+
 ### Lizenz / Licence
 
 Die Modelle und ihre SVG-Renderings stehen unter **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)** (Weitergabe unter gleichen Bedingungen) — Teile sind aus den CC-BY-SA-4.0-BPMNs der INA-Fachanwender-Journey Onkologie abgeleitet (Herkunft siehe unten; Entscheidung [ADR-0005](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/blob/main/docs/decisions/0005-licensing-of-derived-models.md)). Das Abnahmetest-Instrument und die Dokumentation bleiben CC BY 4.0.

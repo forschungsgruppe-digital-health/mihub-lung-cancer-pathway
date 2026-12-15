@@ -4,21 +4,25 @@
     <bpmn:participant id="Participant_0cqoexi" name="Zuweisende Einrichtung (z. B. fachärztliche Praxis, andere klinische Station)">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Zuweisende Einrichtung (z. B. fachärztliche Praxis, andere klinische Station)</i18n:translation>
+        <i18n:translation lang="en">Referring facility (e.g. specialist practice, another clinical ward)</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:participant>
     <bpmn:participant id="Participant_1b4ho25" name="Hausärztliche Praxis">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Hausärztliche Praxis</i18n:translation>
+        <i18n:translation lang="en">general practitioner</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:participant>
     <bpmn:participant id="Participant_1my67u7" name="Patient:in" processRef="Process_lung-cancer-diagnostic-pathway">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Patient:in</i18n:translation>
+        <i18n:translation lang="en">patient</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:participant>
     <bpmn:participant id="Participant_0z3a0ky" name="Klinik/Zentrum" processRef="Process_lung-cancer-diagnostic-pathway_clinic">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Klinik/Zentrum</i18n:translation>
+        <i18n:translation lang="en">Treatment - Lung Cancer</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:participant>
     <bpmn:messageFlow id="Flow_1lejjbx" sourceRef="Participant_1b4ho25" targetRef="Event_1dd49r8" />
@@ -38,31 +42,36 @@
     <bpmn:messageFlow id="Flow_188ffsq" sourceRef="Activity_1gp7wx6" targetRef="Event_1yjy7ts" />
     <bpmn:textAnnotation id="TextAnnotation_0wlsln2">
       <bpmn:extensionElements>
-        <i18n:translation target="@text" lang="en">Raucher-/Berufs-/ Familienanamnese, ECOG (EK 6.1)</i18n:translation>
+        <i18n:translation target="@text" lang="en">Smoking/occupational/family history, ECOG (EK 6.1)</i18n:translation>
+        <i18n:translation target="@text" lang="de">Raucher-/Berufs-/ Familienanamnese, ECOG (EK 6.1)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>Raucher-/Berufs-/ Familienanamnese, ECOG (EK 6.1)</bpmn:text>
     </bpmn:textAnnotation>
     <bpmn:textAnnotation id="TextAnnotation_1cppt58">
       <bpmn:extensionElements>
-        <i18n:translation target="@text" lang="en">BB, Elektrolyte, Leber/Niere, Gerinnung, Schilddrüsenwerte: THS, Nierenwerte GFR/KREA (6.2)</i18n:translation>
+        <i18n:translation target="@text" lang="en">Blood count, electrolytes, liver/kidney, coagulation, thyroid values: TSH, kidney values GFR/creatinine (6.2)</i18n:translation>
+        <i18n:translation target="@text" lang="de">BB, Elektrolyte, Leber/Niere, Gerinnung, Schilddrüsenwerte: THS, Nierenwerte GFR/KREA (6.2)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>BB, Elektrolyte, Leber/Niere, Gerinnung, Schilddrüsenwerte: THS, Nierenwerte GFR/KREA (6.2)</bpmn:text>
     </bpmn:textAnnotation>
     <bpmn:textAnnotation id="TextAnnotation_19dfqt9">
       <bpmn:extensionElements>
-        <i18n:translation target="@text" lang="en">CT nur bei Verdacht und absehbarer Therapieoption (EK 6.4)</i18n:translation>
+        <i18n:translation target="@text" lang="en">CT only if suspected and a therapy option is foreseeable (EK 6.4)</i18n:translation>
+        <i18n:translation target="@text" lang="de">CT nur bei Verdacht und absehbarer Therapieoption (EK 6.4)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>CT nur bei Verdacht und absehbarer Therapieoption (EK 6.4)</bpmn:text>
     </bpmn:textAnnotation>
     <bpmn:textAnnotation id="TextAnnotation_16011bj">
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="de">CT-Verlaufskontrolle? Oder Übergang ins Screening?</i18n:translation>
+        <i18n:translation target="@text" lang="en">CT follow-up? Or transition to screening?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>CT-Verlaufskontrolle? Oder Übergang ins Screening?</bpmn:text>
     </bpmn:textAnnotation>
     <bpmn:textAnnotation id="TextAnnotation_0u4b9f9">
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="de">Übergang ins Screening? CT-Verlaufskontrolle?</i18n:translation>
+        <i18n:translation target="@text" lang="en">Transition to screening? CT follow-up?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>Übergang ins Screening? CT-Verlaufskontrolle?</bpmn:text>
     </bpmn:textAnnotation>
@@ -70,6 +79,7 @@
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="de">aus pneumologischer oder hausärztlicher Praxis
 Aufgrund von Auffälligkeiten, Screening-Ergebnissen, Abklärung bei stationären Patient:innen</i18n:translation>
+        <i18n:translation target="@text" lang="en">from pneumology or general practice due to abnormalities, screening results, work-up of inpatients</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>aus pneumologischer oder hausärztlicher Praxis
 Aufgrund von Auffälligkeiten, Screening-Ergebnissen, Abklärung bei stationären Patient:innen</bpmn:text>
@@ -77,22 +87,29 @@ Aufgrund von Auffälligkeiten, Screening-Ergebnissen, Abklärung bei stationäre
     <bpmn:textAnnotation id="TextAnnotation_0misvm5">
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="de">z.B. Überweisung in die Rundherdambulanz</i18n:translation>
+        <i18n:translation target="@text" lang="en">e.g. referral to the pulmonary nodule clinic</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>z.B. Überweisung in die Rundherdambulanz</bpmn:text>
     </bpmn:textAnnotation>
     <bpmn:textAnnotation id="TextAnnotation_0xt2yi9">
       <bpmn:extensionElements>
-        <i18n:translation target="@text" lang="en">CT nur bei Verdacht und absehbarer Therapieoption (EK 6.4)</i18n:translation>
+        <i18n:translation target="@text" lang="en">CT only if suspected and a therapy option is foreseeable (EK 6.4)</i18n:translation>
+        <i18n:translation target="@text" lang="de">CT nur bei Verdacht und absehbarer Therapieoption (EK 6.4)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>CT nur bei Verdacht und absehbarer Therapieoption (EK 6.4)</bpmn:text>
     </bpmn:textAnnotation>
     <bpmn:textAnnotation id="TextAnnotation_0th1y3x">
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="de">Ganzkörper-FDG-PET/CT oder Granzkörper MRT, Knochenszintigrafie</i18n:translation>
+        <i18n:translation target="@text" lang="en">Whole-body FDG-PET/CT or whole-body MRI, bone scintigraphy</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>Ganzkörper-FDG-PET/CT oder Granzkörper MRT, Knochenszintigrafie</bpmn:text>
     </bpmn:textAnnotation>
     <bpmn:textAnnotation id="TextAnnotation_1v6ysr7">
+      <bpmn:extensionElements>
+        <i18n:translation target="@text" lang="de">Bronchoskopie oder Lungenbiospie EBUS-TBNA und/oder EUS-FNA ggf. Thorakozentese (Pleurapunktion)</i18n:translation>
+        <i18n:translation target="@text" lang="en">Bronchoscopy or lung biopsy, EBUS-TBNA and/or EUS-FNA, thoracentesis (pleural puncture) where applicable</i18n:translation>
+      </bpmn:extensionElements>
       <bpmn:text>Bronchoskopie oder Lungenbiospie
 
 EBUS-TBNA und/oder EUS-FNA
@@ -102,6 +119,7 @@ ggf. Thorakozentese (Pleurapunktion)</bpmn:text>
     <bpmn:textAnnotation id="TextAnnotation_0vlk0i2">
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="de">CT-gestützte CT-gestützte Punktion oder EBUS</i18n:translation>
+        <i18n:translation target="@text" lang="en">CT-guided puncture or EBUS</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>CT-gestützte CT-gestützte Punktion oder EBUS</bpmn:text>
     </bpmn:textAnnotation>
@@ -110,6 +128,7 @@ ggf. Thorakozentese (Pleurapunktion)</bpmn:text>
         <i18n:translation target="@text" lang="de">Volldiagnostisches CT des Thorax und Abdomen, Sonographie Abdomen, ...
 
 MRT oder CT des Hirnschädels</i18n:translation>
+        <i18n:translation target="@text" lang="en">Fully diagnostic CT of thorax and abdomen, abdominal ultrasound, ... MRI or CT of the skull</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:text>Volldiagnostisches CT des Thorax und Abdomen, Sonographie Abdomen, ...
 
@@ -132,6 +151,7 @@ MRT oder CT des Hirnschädels</bpmn:text>
     <bpmn:intermediateCatchEvent id="Event_04w60k2" name="CT-Aufklärung erhalten">
       <bpmn:extensionElements>
         <i18n:translation lang="de">CT-Aufklärung erhalten</i18n:translation>
+        <i18n:translation lang="en">Receive CT information</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1oagtvp</bpmn:incoming>
       <bpmn:outgoing>Flow_0juv78h</bpmn:outgoing>
@@ -140,6 +160,7 @@ MRT oder CT des Hirnschädels</bpmn:text>
     <bpmn:task id="Activity_0gmr94n" name="in Notaufnahme vorstellen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">in Notaufnahme vorstellen</i18n:translation>
+        <i18n:translation lang="en">Present to emergency department</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1qmwfoy</bpmn:incoming>
       <bpmn:outgoing>Flow_06cc1zo</bpmn:outgoing>
@@ -147,6 +168,7 @@ MRT oder CT des Hirnschädels</bpmn:text>
     <bpmn:startEvent id="Event_013x87v" name="Akuteinweisung erhalten">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Akuteinweisung erhalten</i18n:translation>
+        <i18n:translation lang="en">Emergency admission order received</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:outgoing>Flow_1qmwfoy</bpmn:outgoing>
       <bpmn:messageEventDefinition id="MessageEventDefinition_1i8c2pi" />
@@ -154,6 +176,7 @@ MRT oder CT des Hirnschädels</bpmn:text>
     <bpmn:intermediateCatchEvent id="Event_1r8e2k9" name="Befund erhalten">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Befund erhalten</i18n:translation>
+        <i18n:translation lang="en">Receive findings</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_19tcd4x</bpmn:incoming>
       <bpmn:outgoing>Flow_069x8pi</bpmn:outgoing>
@@ -162,6 +185,7 @@ MRT oder CT des Hirnschädels</bpmn:text>
     <bpmn:exclusiveGateway id="Gateway_01xgb2i" name="CT-Befund/-Bild dabei?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">CT-Befund/-Bild dabei?</i18n:translation>
+        <i18n:translation lang="en">CT report/image at hand?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_06cc1zo</bpmn:incoming>
       <bpmn:outgoing>Flow_1oagtvp</bpmn:outgoing>
@@ -175,6 +199,7 @@ MRT oder CT des Hirnschädels</bpmn:text>
     <bpmn:exclusiveGateway id="Gateway_0bajzr1" name="Verdacht auf Lungenkarzinom?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Verdacht auf Lungenkarzinom?</i18n:translation>
+        <i18n:translation lang="en">Suspected lung carcinoma?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_069x8pi</bpmn:incoming>
       <bpmn:outgoing>Flow_089l336</bpmn:outgoing>
@@ -184,12 +209,14 @@ MRT oder CT des Hirnschädels</bpmn:text>
     <bpmn:endEvent id="Event_0m2dhje" name="Austritt aus Lungenkrebspfad ´">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Austritt aus Lungenkrebspfad ´</i18n:translation>
+        <i18n:translation lang="en">Exit from lung cancer pathway</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1x7oox2</bpmn:incoming>
     </bpmn:endEvent>
     <bpmn:intermediateThrowEvent id="Event_1uz1frm" name="CT-Bild/-Befund übergeben">
       <bpmn:extensionElements>
         <i18n:translation lang="de">CT-Bild/-Befund übergeben</i18n:translation>
+        <i18n:translation lang="en">Hand over CT image/report</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_19hqo7j</bpmn:incoming>
       <bpmn:outgoing>Flow_08lwsxv</bpmn:outgoing>
@@ -198,12 +225,14 @@ MRT oder CT des Hirnschädels</bpmn:text>
     <bpmn:task id="Activity_1t2g2mf" name="...?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">...?</i18n:translation>
+        <i18n:translation lang="en">...?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0vuk1iq</bpmn:incoming>
     </bpmn:task>
     <bpmn:startEvent id="Event_1dd49r8" name="Überweisung erhalten">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Überweisung erhalten</i18n:translation>
+        <i18n:translation lang="en">Referral received</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:outgoing>Flow_0qtp939</bpmn:outgoing>
       <bpmn:messageEventDefinition id="MessageEventDefinition_06unm37" />
@@ -211,6 +240,7 @@ MRT oder CT des Hirnschädels</bpmn:text>
     <bpmn:task id="Activity_1x2gu5m" name="in Ambulanz vorstellen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">in Ambulanz vorstellen</i18n:translation>
+        <i18n:translation lang="en">Present to outpatient clinic</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0qtp939</bpmn:incoming>
       <bpmn:outgoing>Flow_17mezpz</bpmn:outgoing>
@@ -224,6 +254,7 @@ MRT oder CT des Hirnschädels</bpmn:text>
     <bpmn:intermediateCatchEvent id="Event_0u0lg9h" name="Aufklärungs-gespräch erhalten">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Aufklärungs-gespräch erhalten</i18n:translation>
+        <i18n:translation lang="en">Receive informed-consent discussion</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_01un4a9</bpmn:incoming>
       <bpmn:outgoing>Flow_1fuuztc</bpmn:outgoing>
@@ -240,6 +271,7 @@ MRT oder CT des Hirnschädels</bpmn:text>
     <bpmn:exclusiveGateway id="Gateway_1rrvi2d" name="ambulante Untersuchungen geplant?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">ambulante Untersuchungen geplant?</i18n:translation>
+        <i18n:translation lang="en">Outpatient examinations planned?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1uwoyvy</bpmn:incoming>
       <bpmn:outgoing>Flow_16eposn</bpmn:outgoing>
@@ -249,6 +281,7 @@ MRT oder CT des Hirnschädels</bpmn:text>
       <bpmn:extensionElements>
         <i18n:translation lang="de">stationäre/
 invasive Untersuchungen geplant?</i18n:translation>
+        <i18n:translation lang="en">Inpatient/invasive examinations planned?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_19um5t8</bpmn:incoming>
       <bpmn:outgoing>Flow_00dqqgm</bpmn:outgoing>
@@ -257,12 +290,14 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:endEvent id="Event_1nhuepx" name="Übergang in Behandlungs-phase">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Übergang in Behandlungs-phase</i18n:translation>
+        <i18n:translation lang="en">Transition to treatment phase</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0xzy2x0</bpmn:incoming>
     </bpmn:endEvent>
     <bpmn:exclusiveGateway id="Gateway_1kkb3ic" name="weitere Diagnoseschritte notwendig?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">weitere Diagnoseschritte notwendig?</i18n:translation>
+        <i18n:translation lang="en">Further diagnostic steps necessary?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_00vxk7w</bpmn:incoming>
       <bpmn:outgoing>Flow_0qdrlhn</bpmn:outgoing>
@@ -271,12 +306,14 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:endEvent id="Event_13ajrke" name="Übergang in Behandlungs-planungsphase">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Übergang in Behandlungs-planungsphase</i18n:translation>
+        <i18n:translation lang="en">Transition to treatment planning phase</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0v814ul</bpmn:incoming>
     </bpmn:endEvent>
     <bpmn:task id="Activity_000woq8" name="Termin(e) vereinbaren">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Termin(e) vereinbaren</i18n:translation>
+        <i18n:translation lang="en">Arrange appointment(s)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1fuuztc</bpmn:incoming>
       <bpmn:outgoing>Flow_1tu0wha</bpmn:outgoing>
@@ -284,6 +321,7 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:task id="Activity_0prym4y" name="Befund-ergebnisse besprechen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Befund-ergebnisse besprechen</i18n:translation>
+        <i18n:translation lang="en">Discuss findings</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1xyjh6w</bpmn:incoming>
       <bpmn:outgoing>Flow_00vxk7w</bpmn:outgoing>
@@ -291,6 +329,7 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:exclusiveGateway id="Gateway_0z48rvx" name="Lokaltherapie oder diagnostische Schritte notwendig?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Lokaltherapie oder diagnostische Schritte notwendig?</i18n:translation>
+        <i18n:translation lang="en">Local therapy or diagnostic steps necessary?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0b9nmnk</bpmn:incoming>
       <bpmn:outgoing>Flow_0i4xi23</bpmn:outgoing>
@@ -299,6 +338,7 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:intermediateThrowEvent id="Event_1lchijb" name="Hausärztliche Praxis informiert">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Hausärztliche Praxis informiert</i18n:translation>
+        <i18n:translation lang="en">General practice informed</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1tu0wha</bpmn:incoming>
       <bpmn:outgoing>Flow_0b9nmnk</bpmn:outgoing>
@@ -307,6 +347,7 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:task id="Activity_1ejefv5" name="zur ambulanten Untersuchung gehen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">zur ambulanten Untersuchung gehen</i18n:translation>
+        <i18n:translation lang="en">Attend outpatient examination</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_16eposn</bpmn:incoming>
       <bpmn:outgoing>Flow_0c8r80m</bpmn:outgoing>
@@ -320,6 +361,7 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:task id="Activity_063i32n" name="zur invasiven Untersuchung gehen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">zur invasiven Untersuchung gehen</i18n:translation>
+        <i18n:translation lang="en">Attend invasive examination</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0moke7e</bpmn:incoming>
       <bpmn:outgoing>Flow_02mvt2u</bpmn:outgoing>
@@ -333,6 +375,7 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:intermediateCatchEvent id="Event_01cwsky" name="mind. 24h Bedenkfrist">
       <bpmn:extensionElements>
         <i18n:translation lang="de">mind. 24h Bedenkfrist</i18n:translation>
+        <i18n:translation lang="en">Reflection period of at least 24 h</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0z45353</bpmn:incoming>
       <bpmn:outgoing>Flow_02n8mii</bpmn:outgoing>
@@ -341,6 +384,7 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:task id="Activity_1e9m6xd" name="Einweisung in Klinik">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Einweisung in Klinik</i18n:translation>
+        <i18n:translation lang="en">Admission to hospital</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_02n8mii</bpmn:incoming>
       <bpmn:outgoing>Flow_0moke7e</bpmn:outgoing>
@@ -353,6 +397,7 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:intermediateCatchEvent id="Event_1yjy7ts" name="Aufklärungs-gespräch erhalten">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Aufklärungs-gespräch erhalten</i18n:translation>
+        <i18n:translation lang="en">Receive informed-consent discussion</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0024127</bpmn:incoming>
       <bpmn:outgoing>Flow_0z45353</bpmn:outgoing>
@@ -361,6 +406,7 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:sequenceFlow id="Flow_1oagtvp" name="Nein" sourceRef="Gateway_01xgb2i" targetRef="Event_04w60k2">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_0juv78h" sourceRef="Event_04w60k2" targetRef="Gateway_0fz9eo7" />
@@ -371,22 +417,26 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:sequenceFlow id="Flow_19hqo7j" name="Ja" sourceRef="Gateway_01xgb2i" targetRef="Event_1uz1frm">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_08lwsxv" sourceRef="Event_1uz1frm" targetRef="Gateway_0fz9eo7" />
     <bpmn:sequenceFlow id="Flow_089l336" name="Ja" sourceRef="Gateway_0bajzr1" targetRef="Gateway_1u1qp2g">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_1x7oox2" name="Nein" sourceRef="Gateway_0bajzr1" targetRef="Event_0m2dhje">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_0vuk1iq" name="Möglich" sourceRef="Gateway_0bajzr1" targetRef="Activity_1t2g2mf">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Möglich</i18n:translation>
+        <i18n:translation lang="en">Possible</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_0qtp939" sourceRef="Event_1dd49r8" targetRef="Activity_1x2gu5m" />
@@ -394,6 +444,7 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:sequenceFlow id="Flow_0qdrlhn" name="Ja" sourceRef="Gateway_1kkb3ic" targetRef="Gateway_1u1qp2g">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_01un4a9" sourceRef="Gateway_1u1qp2g" targetRef="Event_0u0lg9h" />
@@ -401,6 +452,7 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:sequenceFlow id="Flow_0i4xi23" name="diagnostische Schritte" sourceRef="Gateway_0z48rvx" targetRef="Gateway_0d4g8xz">
       <bpmn:extensionElements>
         <i18n:translation lang="de">diagnostische Schritte</i18n:translation>
+        <i18n:translation lang="en">diagnostic steps</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_1uwoyvy" sourceRef="Gateway_0d4g8xz" targetRef="Gateway_1rrvi2d" />
@@ -408,32 +460,38 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:sequenceFlow id="Flow_16eposn" name="Ja" sourceRef="Gateway_1rrvi2d" targetRef="Activity_1ejefv5">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_1xtcyez" name="Nein" sourceRef="Gateway_1rrvi2d" targetRef="Gateway_06s42vi">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_00dqqgm" name="Nein" sourceRef="Gateway_05bcxqp" targetRef="Gateway_1eep5jt">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_0024127" name="Ja" sourceRef="Gateway_05bcxqp" targetRef="Event_1yjy7ts">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_0xzy2x0" name="Lokaltherapie notwendig" sourceRef="Gateway_0z48rvx" targetRef="Event_1nhuepx">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Lokaltherapie notwendig</i18n:translation>
+        <i18n:translation lang="en">Local therapy necessary</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_00vxk7w" sourceRef="Activity_0prym4y" targetRef="Gateway_1kkb3ic" />
     <bpmn:sequenceFlow id="Flow_0v814ul" name="Nein" sourceRef="Gateway_1kkb3ic" targetRef="Event_13ajrke">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_1tu0wha" sourceRef="Activity_000woq8" targetRef="Event_1lchijb" />
@@ -452,6 +510,7 @@ invasive Untersuchungen geplant?</i18n:translation>
       <bpmn:lane id="Lane_1qhq8zq" name="Pathologie">
         <bpmn:extensionElements>
           <i18n:translation lang="de">Pathologie</i18n:translation>
+          <i18n:translation lang="en">Pathology</i18n:translation>
         </bpmn:extensionElements>
         <bpmn:flowNodeRef>Gateway_0a2ecs8</bpmn:flowNodeRef>
         <bpmn:flowNodeRef>Activity_1sdfc6d</bpmn:flowNodeRef>
@@ -459,12 +518,14 @@ invasive Untersuchungen geplant?</i18n:translation>
       <bpmn:lane id="Lane_0cqs7z7" name="Nuklearmedizin">
         <bpmn:extensionElements>
           <i18n:translation lang="de">Nuklearmedizin</i18n:translation>
+          <i18n:translation lang="en">Nuclear medicine</i18n:translation>
         </bpmn:extensionElements>
         <bpmn:flowNodeRef>Activity_0d1rr00</bpmn:flowNodeRef>
       </bpmn:lane>
       <bpmn:lane id="Lane_17yhx4f" name="Pneumologie">
         <bpmn:extensionElements>
           <i18n:translation lang="de">Pneumologie</i18n:translation>
+          <i18n:translation lang="en">Pneumology</i18n:translation>
         </bpmn:extensionElements>
         <bpmn:flowNodeRef>Activity_091fe3d</bpmn:flowNodeRef>
         <bpmn:flowNodeRef>Activity_1gp7wx6</bpmn:flowNodeRef>
@@ -472,6 +533,7 @@ invasive Untersuchungen geplant?</i18n:translation>
       <bpmn:lane id="Lane_0ubtdn7" name="zuständige Abteilung (Pneumologie, Rundherdambulanz usw.)">
         <bpmn:extensionElements>
           <i18n:translation lang="de">zuständige Abteilung (Pneumologie, Rundherdambulanz usw.)</i18n:translation>
+          <i18n:translation lang="en">Responsible department (pneumology, pulmonary nodule clinic, etc.)</i18n:translation>
         </bpmn:extensionElements>
         <bpmn:flowNodeRef>Event_1jxjz89</bpmn:flowNodeRef>
         <bpmn:flowNodeRef>Gateway_1lyd1az</bpmn:flowNodeRef>
@@ -499,6 +561,7 @@ invasive Untersuchungen geplant?</i18n:translation>
       <bpmn:lane id="Lane_1krqxm2" name="Radiologie">
         <bpmn:extensionElements>
           <i18n:translation lang="de">Radiologie</i18n:translation>
+          <i18n:translation lang="en">Radiology</i18n:translation>
         </bpmn:extensionElements>
         <bpmn:flowNodeRef>Activity_0roel2s</bpmn:flowNodeRef>
         <bpmn:flowNodeRef>Activity_07er6xk</bpmn:flowNodeRef>
@@ -511,6 +574,7 @@ invasive Untersuchungen geplant?</i18n:translation>
       <bpmn:lane id="Lane_08c5d9e" name="Notaufnahme">
         <bpmn:extensionElements>
           <i18n:translation lang="de">Notaufnahme</i18n:translation>
+          <i18n:translation lang="en">Emergency department</i18n:translation>
         </bpmn:extensionElements>
         <bpmn:flowNodeRef>Event_1cqycf4</bpmn:flowNodeRef>
         <bpmn:flowNodeRef>Gateway_1mespf4</bpmn:flowNodeRef>
@@ -530,6 +594,7 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:startEvent id="Event_1cqycf4" name="Patient:in kommt mit Akuteinweisung">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Patient:in kommt mit Akuteinweisung</i18n:translation>
+        <i18n:translation lang="en">Patient arrives with emergency admission order</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:outgoing>Flow_0mnhs2u</bpmn:outgoing>
     </bpmn:startEvent>
@@ -540,13 +605,15 @@ invasive Untersuchungen geplant?</i18n:translation>
     </bpmn:parallelGateway>
     <bpmn:dataObjectReference id="DataObjectReference_0jcoema" name="Anamnesebogen" dataObjectRef="DataObject_1mluexb">
       <bpmn:extensionElements>
-        <i18n:translation lang="en">Anamnesebogen</i18n:translation>
+        <i18n:translation lang="en">Medical history form</i18n:translation>
+        <i18n:translation lang="de">Anamnesebogen</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_1mluexb" />
     <bpmn:task id="Activity_0frr8ic" name="Anamnese &#38; körperl. Untersuchung durchführen">
       <bpmn:extensionElements>
-        <i18n:translation lang="en">Anamnese &amp; körperl. Untersuchung durchführen</i18n:translation>
+        <i18n:translation lang="en">Take medical history &amp; perform physical examination</i18n:translation>
+        <i18n:translation lang="de">Anamnese &amp; körperl. Untersuchung durchführen</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_18en08n</bpmn:incoming>
       <bpmn:outgoing>Flow_0yfncvl</bpmn:outgoing>
@@ -556,7 +623,8 @@ invasive Untersuchungen geplant?</i18n:translation>
     </bpmn:task>
     <bpmn:task id="Activity_1joquyp" name="Basislabor veranlassen">
       <bpmn:extensionElements>
-        <i18n:translation lang="en">Basislabor veranlassen</i18n:translation>
+        <i18n:translation lang="en">Order basic laboratory tests</i18n:translation>
+        <i18n:translation lang="de">Basislabor veranlassen</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1pqqa7q</bpmn:incoming>
       <bpmn:outgoing>Flow_0bhakn5</bpmn:outgoing>
@@ -566,7 +634,8 @@ invasive Untersuchungen geplant?</i18n:translation>
     </bpmn:task>
     <bpmn:dataObjectReference id="DataObjectReference_078b4sd" name="Laborbefund" dataObjectRef="DataObject_1exqhkg">
       <bpmn:extensionElements>
-        <i18n:translation lang="en">Laborbefund</i18n:translation>
+        <i18n:translation lang="en">Laboratory report</i18n:translation>
+        <i18n:translation lang="de">Laborbefund</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_1exqhkg" />
@@ -578,6 +647,7 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:exclusiveGateway id="Gateway_0bcg2t5" name="Hat Patient:in CT-Befund/-Bild dabei?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Hat Patient:in CT-Befund/-Bild dabei?</i18n:translation>
+        <i18n:translation lang="en">Does the patient have a CT report/image at hand?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0unaeny</bpmn:incoming>
       <bpmn:outgoing>Flow_033kb79</bpmn:outgoing>
@@ -586,20 +656,22 @@ invasive Untersuchungen geplant?</i18n:translation>
     <bpmn:task id="Activity_0roel2s" name="Patient:in aufklären (CT)">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Patient:in aufklären (CT)</i18n:translation>
+        <i18n:translation lang="en">Inform patient (CT)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1b6fop3</bpmn:incoming>
       <bpmn:outgoing>Flow_1415bdy</bpmn:outgoing>
     </bpmn:task>
     <bpmn:dataObjectReference id="DataObjectReference_1n04k7m" name="CT Befund" dataObjectRef="DataObject_1p89eur">
       <bpmn:extensionElements>
-        <i18n:translation lang="en">CT Befund</i18n:translation>
+        <i18n:translation lang="en">CT report</i18n:translation>
+        <i18n:translation lang="de">CT Befund</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_1p89eur" />
     <bpmn:task id="Activity_07er6xk" name="CT  durchführen&#10;Thorax + Oberbauch (EK 6.4)">
       <bpmn:extensionElements>
-        <i18n:translation lang="en">CT  durchführen
-Thorax + Oberbauch (EK 6.4)</i18n:translation>
+        <i18n:translation lang="en">Perform CT of thorax + upper abdomen (EK 6.4)</i18n:translation>
+        <i18n:translation lang="de">CT durchführen Thorax + Oberbauch (EK 6.4)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1415bdy</bpmn:incoming>
       <bpmn:outgoing>Flow_1578s1j</bpmn:outgoing>
@@ -615,6 +687,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:task id="Activity_1nls1q7" name="Rundherd-abklärung durchführen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Rundherd-abklärung durchführen</i18n:translation>
+        <i18n:translation lang="en">Work up pulmonary nodule</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1sil535</bpmn:incoming>
       <bpmn:outgoing>Flow_17xu165</bpmn:outgoing>
@@ -622,6 +695,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:exclusiveGateway id="Gateway_057y4za" name="Verdacht auf Lungenkarzinom?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Verdacht auf Lungenkarzinom?</i18n:translation>
+        <i18n:translation lang="en">Suspected lung carcinoma?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_17x41xq</bpmn:incoming>
       <bpmn:outgoing>Flow_01vjy6y</bpmn:outgoing>
@@ -631,13 +705,14 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:task id="Activity_1f66i6o" name="Befund- besprechung mit Patient:in durchführen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Befund- besprechung mit Patient:in durchführen</i18n:translation>
+        <i18n:translation lang="en">Discuss findings with patient</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_17xu165</bpmn:incoming>
       <bpmn:outgoing>Flow_17x41xq</bpmn:outgoing>
     </bpmn:task>
     <bpmn:endEvent id="Event_0s4td5s" name="Patient:in tritt aus Lungenkrebspfad aus">
       <bpmn:extensionElements>
-        <i18n:translation lang="en">Kontrolle beendet</i18n:translation>
+        <i18n:translation lang="en">Patient exits lung cancer pathway</i18n:translation>
         <i18n:translation lang="de">Patient:in tritt aus Lungenkrebspfad aus</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0h13kjt</bpmn:incoming>
@@ -645,26 +720,29 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:task id="Activity_02qsywk" name="...?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">...?</i18n:translation>
+        <i18n:translation lang="en">...?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0ct1hzd</bpmn:incoming>
     </bpmn:task>
     <bpmn:task id="Activity_1ba3jn8" name="...?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">...?</i18n:translation>
+        <i18n:translation lang="en">...?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_01vjy6y</bpmn:incoming>
     </bpmn:task>
     <bpmn:task id="Activity_0gzrsm0" name="Patientenaufklärung (CT)">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Patientenaufklärung (CT)</i18n:translation>
+        <i18n:translation lang="en">Patient information (CT)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_16t0c7q</bpmn:incoming>
       <bpmn:outgoing>Flow_17v596j</bpmn:outgoing>
     </bpmn:task>
     <bpmn:task id="Activity_1hdu93w" name="CT  durchführen&#10;Thorax + Oberbauch (EK 6.4)">
       <bpmn:extensionElements>
-        <i18n:translation lang="en">CT  durchführen
-Thorax + Oberbauch (EK 6.4)</i18n:translation>
+        <i18n:translation lang="en">Perform CT of thorax + upper abdomen (EK 6.4)</i18n:translation>
+        <i18n:translation lang="de">CT durchführen Thorax + Oberbauch (EK 6.4)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_17v596j</bpmn:incoming>
       <bpmn:outgoing>Flow_0t87cj0</bpmn:outgoing>
@@ -674,19 +752,22 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn:task>
     <bpmn:dataObjectReference id="DataObjectReference_1vc3tzz" name="CT Befund" dataObjectRef="DataObject_0wmr0ud">
       <bpmn:extensionElements>
-        <i18n:translation lang="en">CT Befund</i18n:translation>
+        <i18n:translation lang="en">CT report</i18n:translation>
+        <i18n:translation lang="de">CT Befund</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_0wmr0ud" />
     <bpmn:startEvent id="Event_1jxjz89" name="Patient:in wird  überwiesen (/Einweisung)">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Patient:in wird  überwiesen (/Einweisung)</i18n:translation>
+        <i18n:translation lang="en">Patient is referred (/admission order)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:outgoing>Flow_1ik59mz</bpmn:outgoing>
     </bpmn:startEvent>
     <bpmn:exclusiveGateway id="Gateway_1lyd1az" name="In welcher Region ist die Klinik bzw. das Zentrum?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">In welcher Region ist die Klinik bzw. das Zentrum?</i18n:translation>
+        <i18n:translation lang="en">In which region is the hospital or centre located?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_10o1rfu</bpmn:incoming>
       <bpmn:outgoing>Flow_0ofk53u</bpmn:outgoing>
@@ -695,6 +776,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:task id="Activity_1sshh3r" name="Patient:in im Lungentumor-board besprechen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Patient:in im Lungentumor-board besprechen</i18n:translation>
+        <i18n:translation lang="en">Discuss patient in lung tumour board</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0ofk53u</bpmn:incoming>
       <bpmn:outgoing>Flow_1u749np</bpmn:outgoing>
@@ -708,6 +790,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:exclusiveGateway id="Gateway_03qkjwe" name="Hat Patient:in CT-Befund/-Bild dabei?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Hat Patient:in CT-Befund/-Bild dabei?</i18n:translation>
+        <i18n:translation lang="en">Does the patient have a CT report/image at hand?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1ik59mz</bpmn:incoming>
       <bpmn:outgoing>Flow_13amq4d</bpmn:outgoing>
@@ -716,6 +799,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:task id="Activity_1hn7b67" name="Mit Patient:in die nächsten Termine vereinbaren und Befunde besprechen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Mit Patient:in die nächsten Termine vereinbaren und Befunde besprechen</i18n:translation>
+        <i18n:translation lang="en">Arrange next appointments with patient and discuss findings</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0p7v2o2</bpmn:incoming>
       <bpmn:outgoing>Flow_0xnk6ze</bpmn:outgoing>
@@ -735,12 +819,14 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:dataObjectReference id="DataObjectReference_0vkzrn2" name="Bericht [Diagnose, Verlauf, Nebendiagnose, TNM-Status etc.]" dataObjectRef="DataObject_1md9i5h">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Bericht [Diagnose, Verlauf, Nebendiagnose, TNM-Status etc.]</i18n:translation>
+        <i18n:translation lang="en">Report [diagnosis, course, secondary diagnosis, TNM status, etc.]</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_1md9i5h" />
     <bpmn:dataStoreReference id="DataStoreReference_1782nq6" name="TDS">
       <bpmn:extensionElements>
         <i18n:translation lang="de">TDS</i18n:translation>
+        <i18n:translation lang="en">TDS</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataStoreReference>
     <bpmn:parallelGateway id="Gateway_0puftyj" name="">
@@ -753,6 +839,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:exclusiveGateway id="Gateway_1ki45k2" name="invasive Staging-Untersuchung notwendig">
       <bpmn:extensionElements>
         <i18n:translation lang="de">invasive Staging-Untersuchung notwendig</i18n:translation>
+        <i18n:translation lang="en">Invasive staging examination necessary</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_05asv3v</bpmn:incoming>
       <bpmn:outgoing>Flow_0dtzaph</bpmn:outgoing>
@@ -761,6 +848,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:task id="Activity_091fe3d" name="Gewebe-entnahme durchführen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Gewebe-entnahme durchführen</i18n:translation>
+        <i18n:translation lang="en">Take tissue sample</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1rayzfp</bpmn:incoming>
       <bpmn:outgoing>Flow_06tbyic</bpmn:outgoing>
@@ -768,6 +856,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:task id="Activity_1gp7wx6" name="Patientenaufklärung (Gewebe-entnahme)">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Patientenaufklärung (Gewebe-entnahme)</i18n:translation>
+        <i18n:translation lang="en">Patient information (tissue sampling)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1w028l6</bpmn:incoming>
       <bpmn:outgoing>Flow_1rayzfp</bpmn:outgoing>
@@ -775,6 +864,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:exclusiveGateway id="Gateway_187cesz" name="nuklear-medizinische Untersuchung vereinbart?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">nuklear-medizinische Untersuchung vereinbart?</i18n:translation>
+        <i18n:translation lang="en">Nuclear medicine examination arranged?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0z5i732</bpmn:incoming>
       <bpmn:outgoing>Flow_0ishsep</bpmn:outgoing>
@@ -783,6 +873,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:task id="Activity_0d1rr00" name="Bildgebende Staging-Untersuchungen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Bildgebende Staging-Untersuchungen</i18n:translation>
+        <i18n:translation lang="en">Imaging staging examinations</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0prubsb</bpmn:incoming>
       <bpmn:outgoing>Flow_1txo758</bpmn:outgoing>
@@ -798,6 +889,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:task id="Activity_1x169eb" name="Patientenaufklärung (Gewebe-entnahme)">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Patientenaufklärung (Gewebe-entnahme)</i18n:translation>
+        <i18n:translation lang="en">Patient information (tissue sampling)</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1h6pk10</bpmn:incoming>
       <bpmn:outgoing>Flow_1ojymz3</bpmn:outgoing>
@@ -805,6 +897,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:task id="Activity_11lo34m" name="Gewebe-entnahme durchführen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Gewebe-entnahme durchführen</i18n:translation>
+        <i18n:translation lang="en">Take tissue sample</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1ojymz3</bpmn:incoming>
       <bpmn:outgoing>Flow_0uazko9</bpmn:outgoing>
@@ -813,6 +906,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
       <bpmn:extensionElements>
         <i18n:translation lang="de">invasive
 /stationäre radiologische Untersuchung vereinbart?</i18n:translation>
+        <i18n:translation lang="en">Invasive/inpatient radiological examination arranged?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_14kixzw</bpmn:incoming>
       <bpmn:outgoing>Flow_1v8ubm2</bpmn:outgoing>
@@ -821,6 +915,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:task id="Activity_1sdfc6d" name="Material untersuchen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Material untersuchen</i18n:translation>
+        <i18n:translation lang="en">Examine material</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0p0ue5b</bpmn:incoming>
       <bpmn:outgoing>Flow_1mfutvx</bpmn:outgoing>
@@ -845,6 +940,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:exclusiveGateway id="Gateway_1qbd38r" name="ambulante radiologische Untersuchung vereinbart?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">ambulante radiologische Untersuchung vereinbart?</i18n:translation>
+        <i18n:translation lang="en">Outpatient radiological examination arranged?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_14d9lrv</bpmn:incoming>
       <bpmn:outgoing>Flow_0fkqpk7</bpmn:outgoing>
@@ -858,6 +954,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:task id="Activity_0nm0rm6" name="Bildgebende Staging-Untersuchungen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Bildgebende Staging-Untersuchungen</i18n:translation>
+        <i18n:translation lang="en">Imaging staging examinations</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1in78i0</bpmn:incoming>
       <bpmn:outgoing>Flow_0xxlloz</bpmn:outgoing>
@@ -880,6 +977,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:task id="Activity_1s3kk4u" name="Patient:in im Lungentumor-board besprechen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Patient:in im Lungentumor-board besprechen</i18n:translation>
+        <i18n:translation lang="en">Discuss patient in lung tumour board</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1o66dtt</bpmn:incoming>
       <bpmn:outgoing>Flow_1ff6koa</bpmn:outgoing>
@@ -906,6 +1004,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:exclusiveGateway id="Gateway_0fq75gu" name="weitere diagnostische Untersuchungen notwendig?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">weitere diagnostische Untersuchungen notwendig?</i18n:translation>
+        <i18n:translation lang="en">Further diagnostic examinations necessary?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1ff6koa</bpmn:incoming>
       <bpmn:outgoing>Flow_0op50dr</bpmn:outgoing>
@@ -914,35 +1013,41 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:endEvent id="Event_11qa6m4" name="Staging-Diagnostik beendet">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Staging-Diagnostik beendet</i18n:translation>
+        <i18n:translation lang="en">Staging diagnostics completed</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0dog9md</bpmn:incoming>
     </bpmn:endEvent>
     <bpmn:dataStoreReference id="DataStoreReference_0ws3zjk" name="TDS">
       <bpmn:extensionElements>
         <i18n:translation lang="de">TDS</i18n:translation>
+        <i18n:translation lang="en">TDS</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataStoreReference>
     <bpmn:dataObjectReference id="DataObjectReference_0vbf4n3" name="pathologischer Befund (Histologie und/oder Histochemie)" dataObjectRef="DataObject_0f42fyb">
       <bpmn:extensionElements>
         <i18n:translation lang="de">pathologischer Befund (Histologie und/oder Histochemie)</i18n:translation>
+        <i18n:translation lang="en">Pathology report (histology and/or histochemistry)</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_0f42fyb" />
     <bpmn:dataObjectReference id="DataObjectReference_0wmt3xh" name="nuklear-medizinischer Befund (Histologie und/oder Histochemie)" dataObjectRef="DataObject_142aeak">
       <bpmn:extensionElements>
         <i18n:translation lang="de">nuklear-medizinischer Befund (Histologie und/oder Histochemie)</i18n:translation>
+        <i18n:translation lang="en">Nuclear medicine report (histology and/or histochemistry)</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_142aeak" />
     <bpmn:dataObjectReference id="DataObjectReference_1y7o0g4" name="radiologischer Befund" dataObjectRef="DataObject_0lcqlks">
       <bpmn:extensionElements>
         <i18n:translation lang="de">radiologischer Befund</i18n:translation>
+        <i18n:translation lang="en">Radiology report</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_0lcqlks" />
     <bpmn:exclusiveGateway id="Gateway_01vdkv0" name="Lokaltherapie oder diagnostische Schritte notwendig?">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Lokaltherapie oder diagnostische Schritte notwendig?</i18n:translation>
+        <i18n:translation lang="en">Local therapy or diagnostic steps necessary?</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0xnk6ze</bpmn:incoming>
       <bpmn:outgoing>Flow_1s1urr7</bpmn:outgoing>
@@ -951,17 +1056,20 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:endEvent id="Event_0b5jagb" name="Übergang in Behandlungs-phase">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Übergang in Behandlungs-phase</i18n:translation>
+        <i18n:translation lang="en">Transition to treatment phase</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_1s1urr7</bpmn:incoming>
     </bpmn:endEvent>
     <bpmn:dataStoreReference id="DataStoreReference_11dugz3" name="TDS">
       <bpmn:extensionElements>
         <i18n:translation lang="de">TDS</i18n:translation>
+        <i18n:translation lang="en">TDS</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataStoreReference>
     <bpmn:dataObjectReference id="DataObjectReference_1sk6wja" name="Bericht [Diagnose, Verlauf, Nebendiagnose, cTNM-Status etc.]" dataObjectRef="DataObject_1pl21xr">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Bericht [Diagnose, Verlauf, Nebendiagnose, cTNM-Status etc.]</i18n:translation>
+        <i18n:translation lang="en">Report [diagnosis, course, secondary diagnosis, cTNM status, etc.]</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:dataObjectReference>
     <bpmn:dataObject id="DataObject_1pl21xr" />
@@ -974,11 +1082,13 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:sequenceFlow id="Flow_033kb79" name="Ja" sourceRef="Gateway_0bcg2t5" targetRef="Gateway_0mkzql3">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_1b6fop3" name="Nein" sourceRef="Gateway_0bcg2t5" targetRef="Activity_0roel2s">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_1415bdy" sourceRef="Activity_0roel2s" targetRef="Activity_07er6xk" />
@@ -989,21 +1099,25 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:sequenceFlow id="Flow_01vjy6y" name="Ja" sourceRef="Gateway_057y4za" targetRef="Activity_1ba3jn8">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_0h13kjt" name="Nein" sourceRef="Gateway_057y4za" targetRef="Event_0s4td5s">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_0ct1hzd" name="Möglich" sourceRef="Gateway_057y4za" targetRef="Activity_02qsywk">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Möglich</i18n:translation>
+        <i18n:translation lang="en">Possible</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_16t0c7q" name="Nein" sourceRef="Gateway_03qkjwe" targetRef="Activity_0gzrsm0">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_17v596j" sourceRef="Activity_0gzrsm0" targetRef="Activity_1hdu93w" />
@@ -1013,17 +1127,20 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:sequenceFlow id="Flow_0ofk53u" name="Cottbus" sourceRef="Gateway_1lyd1az" targetRef="Activity_1sshh3r">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Cottbus</i18n:translation>
+        <i18n:translation lang="en">Cottbus</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_1mi0xzj" name="Dresden" sourceRef="Gateway_1lyd1az" targetRef="Gateway_1iau4e9">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Dresden</i18n:translation>
+        <i18n:translation lang="en">Dresden</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_1u749np" sourceRef="Activity_1sshh3r" targetRef="Gateway_1iau4e9" />
     <bpmn:sequenceFlow id="Flow_13amq4d" name="Ja" sourceRef="Gateway_03qkjwe" targetRef="Gateway_16ds1kk">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_0p7v2o2" sourceRef="Gateway_1iau4e9" targetRef="Activity_1hn7b67" />
@@ -1031,11 +1148,13 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:sequenceFlow id="Flow_0op50dr" name="Ja" sourceRef="Gateway_0fq75gu" targetRef="Gateway_1iau4e9">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_0107s4g" name="diagnostische Schritte notwendig" sourceRef="Gateway_01vdkv0" targetRef="Gateway_0puftyj">
       <bpmn:extensionElements>
         <i18n:translation lang="de">diagnostische Schritte notwendig</i18n:translation>
+        <i18n:translation lang="en">Diagnostic steps necessary</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_14d9lrv" sourceRef="Gateway_0puftyj" targetRef="Gateway_1qbd38r" />
@@ -1045,6 +1164,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:sequenceFlow id="Flow_0dtzaph" name="Nein" sourceRef="Gateway_1ki45k2" targetRef="Gateway_1d6buk0">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_1w028l6" sourceRef="Gateway_1ki45k2" targetRef="Activity_1gp7wx6" />
@@ -1053,11 +1173,13 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:sequenceFlow id="Flow_0ishsep" name="Nein" sourceRef="Gateway_187cesz" targetRef="Gateway_1xcyowh">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_0prubsb" name="Ja" sourceRef="Gateway_187cesz" targetRef="Activity_0d1rr00">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_1txo758" sourceRef="Activity_0d1rr00" targetRef="Gateway_1xcyowh" />
@@ -1066,12 +1188,14 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:sequenceFlow id="Flow_1h6pk10" name="Ja" sourceRef="Gateway_1d4f72h" targetRef="Activity_1x169eb">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_1ojymz3" sourceRef="Activity_1x169eb" targetRef="Activity_11lo34m" />
     <bpmn:sequenceFlow id="Flow_1v8ubm2" name="Nein" sourceRef="Gateway_1d4f72h" targetRef="Gateway_0y9gg66">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_1mfutvx" sourceRef="Activity_1sdfc6d" targetRef="Gateway_1d6buk0" />
@@ -1081,11 +1205,13 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:sequenceFlow id="Flow_0fkqpk7" name="Nein" sourceRef="Gateway_1qbd38r" targetRef="Gateway_13jglma">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_1in78i0" name="Ja" sourceRef="Gateway_1qbd38r" targetRef="Activity_0nm0rm6">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
     <bpmn:sequenceFlow id="Flow_0xxlloz" sourceRef="Activity_0nm0rm6" targetRef="Gateway_13jglma" />
@@ -1097,6 +1223,7 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn:sequenceFlow id="Flow_1s1urr7" name="Lokaltherapie notwendig" sourceRef="Gateway_01vdkv0" targetRef="Event_0b5jagb">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Lokaltherapie notwendig</i18n:translation>
+        <i18n:translation lang="en">Local therapy necessary</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:sequenceFlow>
   </bpmn:process>

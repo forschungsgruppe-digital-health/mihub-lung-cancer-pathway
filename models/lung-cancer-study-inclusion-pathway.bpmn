@@ -1867,7 +1867,12 @@
       <bpmn:text>Case report, aber auch Kohortenanalyse, sobald es eine relevante Anzahl an Fällen gibt</bpmn:text>
     </bpmn:textAnnotation>
     <bpmn:association id="Association_1awwtvv" sourceRef="Activity_0qaj979" targetRef="TextAnnotation_0y5yw0d" />
-    <cp:qualityIndicator id="QualityIndicator_0zvm9m3" name="PROMs" dataObjectRef="DataObject_1ghry78" />
+    <cp:qualityIndicator id="QualityIndicator_0zvm9m3" name="PROMs" dataObjectRef="DataObject_1ghry78">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">PROMs</i18n:translation>
+        <i18n:translation lang="en">PROMs</i18n:translation>
+      </bpmn:extensionElements>
+    </cp:qualityIndicator>
   </bpmn:process>
   <bpmn:category id="Category_0xx4xqu">
     <bpmn:categoryValue id="CategoryValue_1aaxsyf" value="Sequenzierung und Screening">

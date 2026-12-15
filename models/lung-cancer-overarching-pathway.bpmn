@@ -329,7 +329,12 @@
       </bpmn2:extensionElements>
       <bpmn2:categoryValueRef>CategoryValue_0kwqu46</bpmn2:categoryValueRef>
       <bpmn2:incoming>Flow_0rto8zl</bpmn2:incoming>
-      <bpmn2:linkEventDefinition id="LinkEventDefinition_1v73yvm" name="Keine Überweisung" />
+      <bpmn2:linkEventDefinition id="LinkEventDefinition_1v73yvm" name="Keine Überweisung">
+        <bpmn2:extensionElements>
+          <i18n:translation lang="de">Keine Überweisung</i18n:translation>
+          <i18n:translation lang="en">no referral</i18n:translation>
+        </bpmn2:extensionElements>
+      </bpmn2:linkEventDefinition>
     </bpmn2:intermediateThrowEvent>
     <bpmn2:sequenceFlow id="Flow_1ykx5h2" name="" sourceRef="Event_06iq4pa" targetRef="Gateway_0r2rbhc" />
     <bpmn2:intermediateThrowEvent id="Event_0i29fxn" name="Therapieentscheidung (Shared Decision Making)">
@@ -541,7 +546,12 @@
       </bpmn2:extensionElements>
       <bpmn2:categoryValueRef>CategoryValue_02db0me</bpmn2:categoryValueRef>
       <bpmn2:incoming>Flow_0gvxs06</bpmn2:incoming>
-      <bpmn2:linkEventDefinition id="LinkEventDefinition_15aic3y" name="Palliativversorgung" />
+      <bpmn2:linkEventDefinition id="LinkEventDefinition_15aic3y" name="Palliativversorgung">
+        <bpmn2:extensionElements>
+          <i18n:translation lang="de">Palliativversorgung</i18n:translation>
+          <i18n:translation lang="en">palliative care</i18n:translation>
+        </bpmn2:extensionElements>
+      </bpmn2:linkEventDefinition>
     </bpmn2:intermediateThrowEvent>
     <bpmn2:task id="Activity_08dp53e" name="Entlassungsgespräch durchführen">
       <bpmn2:extensionElements>
@@ -707,7 +717,12 @@
       </bpmn2:extensionElements>
       <bpmn2:categoryValueRef>CategoryValue_0cw1kws</bpmn2:categoryValueRef>
       <bpmn2:outgoing>Flow_13ds1jr</bpmn2:outgoing>
-      <bpmn2:linkEventDefinition id="LinkEventDefinition_1leuyq2" name="Palliativversorgung" />
+      <bpmn2:linkEventDefinition id="LinkEventDefinition_1leuyq2" name="Palliativversorgung">
+        <bpmn2:extensionElements>
+          <i18n:translation lang="de">Palliativversorgung</i18n:translation>
+          <i18n:translation lang="en">palliative care</i18n:translation>
+        </bpmn2:extensionElements>
+      </bpmn2:linkEventDefinition>
     </bpmn2:intermediateCatchEvent>
     <bpmn2:intermediateCatchEvent id="Event_1czz56a" name="Keine Überweisung">
       <bpmn2:extensionElements>
@@ -716,7 +731,12 @@
       </bpmn2:extensionElements>
       <bpmn2:categoryValueRef>CategoryValue_0cw1kws</bpmn2:categoryValueRef>
       <bpmn2:outgoing>Flow_0o30gxz</bpmn2:outgoing>
-      <bpmn2:linkEventDefinition id="LinkEventDefinition_0pj8fst" name="Keine Überweisung" />
+      <bpmn2:linkEventDefinition id="LinkEventDefinition_0pj8fst" name="Keine Überweisung">
+        <bpmn2:extensionElements>
+          <i18n:translation lang="de">Keine Überweisung</i18n:translation>
+          <i18n:translation lang="en">no referral</i18n:translation>
+        </bpmn2:extensionElements>
+      </bpmn2:linkEventDefinition>
     </bpmn2:intermediateCatchEvent>
     <bpmn2:dataObjectReference id="DataObjectReference_0tf0qxi" name="Überweisung" dataObjectRef="DataObject_0n4pdaj">
       <bpmn2:extensionElements>
@@ -1007,7 +1027,12 @@
       </bpmn2:extensionElements>
       <bpmn2:categoryValueRef>CategoryValue_1xhghhl</bpmn2:categoryValueRef>
       <bpmn2:incoming>Flow_0yqwkoa</bpmn2:incoming>
-      <bpmn2:linkEventDefinition id="LinkEventDefinition_0qrpols" name="Palliativversorgung" />
+      <bpmn2:linkEventDefinition id="LinkEventDefinition_0qrpols" name="Palliativversorgung">
+        <bpmn2:extensionElements>
+          <i18n:translation lang="de">Palliativversorgung</i18n:translation>
+          <i18n:translation lang="en">palliative care</i18n:translation>
+        </bpmn2:extensionElements>
+      </bpmn2:linkEventDefinition>
     </bpmn2:intermediateThrowEvent>
     <bpmn2:exclusiveGateway id="Gateway_057o3a9" name="Ergebnis der Nachsorge?">
       <bpmn2:extensionElements>
@@ -1101,6 +1126,8 @@
       <bpmn2:extensionElements>
         <i18n:translation lang="en">access and CCCN entry</i18n:translation>
         <i18n:translation lang="de">Zugang und Aufnahme</i18n:translation>
+        <i18n:translation target="@value" lang="de">Zugang und Aufnahme</i18n:translation>
+        <i18n:translation target="@value" lang="en">Access and admission</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:categoryValue>
   </bpmn2:category>
@@ -1133,6 +1160,8 @@
       <bpmn2:extensionElements>
         <i18n:translation lang="en">after-care and palliative care</i18n:translation>
         <i18n:translation lang="de">Nachsorge und Palliativversorgung</i18n:translation>
+        <i18n:translation target="@value" lang="de">Nachsorge und Palliativversorgung</i18n:translation>
+        <i18n:translation target="@value" lang="en">Aftercare and palliative care</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:categoryValue>
   </bpmn2:category>
@@ -1228,7 +1257,7 @@
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="BPMNShape_02opmy6" bpmnElement="Activity_04dz2ib">
-        <dc:Bounds x="2677" y="890" width="155" height="80" />
+        <dc:Bounds x="2732" y="890" width="100" height="80" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="BPMNShape_0ue6lp5" bpmnElement="Activity_0d6f9vx">
@@ -1647,7 +1676,7 @@
       <bpmndi:BPMNEdge id="BPMNEdge_1rz3hpy" bpmnElement="Flow_0ch5uho">
         <di:waypoint x="2562" y="735" />
         <di:waypoint x="2562" y="930" />
-        <di:waypoint x="2677" y="930" />
+        <di:waypoint x="2732" y="930" />
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="BPMNEdge_0wsnx8n" bpmnElement="Flow_Vorschau_Reha_ja">
         <di:waypoint x="2677" y="600" />
@@ -1984,7 +2013,7 @@
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="BPMNEdge_1exdye8" bpmnElement="DataInputAssociation_0cdamwe">
         <di:waypoint x="2645" y="875" />
-        <di:waypoint x="2677" y="905" />
+        <di:waypoint x="2732" y="905" />
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="DataInputAssociation_1bsgwmb_di" bpmnElement="DataInputAssociation_1bsgwmb">
         <di:waypoint x="2660" y="750" />
