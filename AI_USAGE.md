@@ -208,6 +208,7 @@ ist nicht vorgesehen; die Zuordnung erfolgt über die Commit-Historie.
 | 2026-09-07 | Audit-Korrekturen: Screening-Modell als „Assisted (Erstentwurf)“ ausgewiesen (KI-serialisierter Erstentwurf 2026-03-27, zweimal menschlich überarbeitet; Exporter-Attribut wird von einem Menschen entfernt) — die übrigen neun Modelle bleiben „None“; Nachweiszahlen auf `dev` @ `c0d576e` (61/152) und `main` (54/142) mit Zählregel; Fable-5.1-Commits 16 → 19; Code of Practice als finale Fassung (2026-06-10), COPE-Stellungnahme 2023 mit Direktlink; Issue-Bereich #78–#86, #89 (Elternissue #49); Hinweis, dass v0.4.0-rc.1 die Datei noch nicht enthält; CAEHR-Nennung entfernt; `SECURITY.md`, `.editorconfig`, `.mailmap` als KI-erzeugte Artefakte ergänzt. |
 | 2026-12-14 | Neue Artefaktklassen „Herkunftsdokumentation der Quelldateien“ (`sources/`, ADR-0006) und „Modell Studieneinschluss“ (KI-gestützte Übersetzung) sowie neue Modellversion Claude Fable 5.2 ergänzt |
 | 2026-12-15 | Artefaktklasse „Teilpfad Nachsorge, Fassung vom 15.12.2026“ ergänzt (Modelländerung auf ausdrückliche Anweisung des Maintainers) |
+| 2026-12-15 | Abnahmedokumentation Nachsorge: Sichtprüfung der Strukturkriterien und Gegenlesen von Kapitel 16 der S3-Leitlinie (Langversion 5.1) KI-gestützt ergänzt (#161). Keine Modelländerung, keine Abnahmeentscheidung |
 
 ## 10. Offene Punkte
 
