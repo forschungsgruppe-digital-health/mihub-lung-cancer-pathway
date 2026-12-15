@@ -161,7 +161,7 @@ Alle Modelle liegen im Verzeichnis [`models/`](./models/) (Namenskonvention `lun
 | [`models/lung-cancer-overarching-pathway.bpmn`](./models/lung-cancer-overarching-pathway.bpmn) | BPMN-Quelldatei des übergreifenden Lungenkrebspatientenpfads |
 | [`models/lung-cancer-overarching-pathway.svg`](./models/lung-cancer-overarching-pathway.svg) | Visualisierung des übergreifenden Lungenkrebspatientenpfads  |
 
-Der übergreifende Pfad bildet die vollständige Patient Journey von der Prävention/Früherkennung bis zur Nachsorge ab. Fünf Phasen — Staging/Diagnostik, Patientengespräch, Tumorboard, Molekulares Tumorboard und Behandlung — sind darin als **Platzhalter-Subprozesse** mit externen Verweisen (`cp:definitionCanonical` auf den login-pflichtigen Modeler-Workspace `modeler.helict.eu`) eingebunden; die vier übrigen Teilpfade (Initialer Einstieg, Krebsfrüherkennung, Palliativversorgung, Nachsorge) stehen derzeit **eigenständig** neben dem übergreifenden Modell — siehe [`models/README.md`, Abschnitt „Verknüpfung“](./models/README.md#verknüpfung--linking).
+Der übergreifende Pfad bildet die vollständige Patient Journey von der Prävention/Früherkennung bis zur Nachsorge ab. Er ruft die Teilpfade über **Aufrufaktivitäten** (Call Activities) auf, deren `calledElement` auf den Prozess des jeweiligen Teilpfads in `models/` zeigt (`Process_lung-cancer-<phase>-pathway`). Welche Aktivität welchen Teilpfad aufruft, steht in [`models/README.md`, Abschnitt „Verknüpfung“](./models/README.md#verknüpfung--linking).
 
 ### Teilpfade (Sub-Pathways)
 

@@ -12,7 +12,7 @@
 | Verfahren | ☐ Termin ☐ Kommentierungsverfahren (Frist: ____) |
 | Bisheriger Stand | Erstentwurf am 17.03.2026, Workshop am 20.03.2026, Kommentierung am 03.04.2026 |
 | Kriteriengrundlage | Abnahmetest-Instrument v0.4.0 |
-| Beteiligte | Organisationen und Funktionen |
+| Beteiligte | [PLATZHALTER: AMED, MUL-CT (Projektpartner in MiHUB). Funktionen der Beteiligten zu ergänzen, keine Namen] |
 | Abnahmeentscheidung | ☐ abgenommen ☐ abgenommen mit Auflagen ☐ nicht abgenommen |
 | Protokoll-ID | |
 
