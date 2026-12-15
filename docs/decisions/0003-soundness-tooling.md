@@ -109,3 +109,20 @@ binary (distroless, `linux/amd64`); method: `POST /check_bpmn` with
   as a separate, non-bundled CI process, never vendored/redistributed with the CC-BY model.
 - Docker is available on the maintainers' host, so the pilot is ready to run as the next
   focused step; this ADR is the spec for it.
+
+## Amendment 2026-12-15 — alternative entry routes
+
+The analyzer puts a token on **every** blank start event of a collaboration at once (verified in the
+analyzer source, `create_start_state`). A model with alternative entry routes — screening: "own
+initiative" vs. "invited by the practice" — is therefore checked as if both routes happened in the
+same case, and every end event is reported under `ProperCompletion`. That is an artefact of the
+check, not a defect of the pathway.
+
+Decision (maintainer, 2026-12-15): such models keep their start events. The alternative blank start
+events are declared in [`tools/soundness-routes.json`](../../tools/soundness-routes.json);
+`check-soundness.mjs` then checks **each declared route on its own, in addition to** the combined
+run (`ROUTE …` / `ROUTES …` lines). For one route the other declared start events are disabled in
+memory only ([`tools/soundness-routes.mjs`](../../tools/soundness-routes.mjs)); the model file is
+never changed. The verdict and the counters of the combined run stay as they are — the per-route
+result is evidence for the acceptance record ("Auflage begründet"), not a pass issued by the tool.
+Which start events are alternatives is a modelling statement and is decided by a human.

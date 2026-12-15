@@ -18,6 +18,8 @@ on:
     paths:
       - "**/*.bpmn"
       - "tools/check-soundness.mjs"
+      - "tools/soundness-routes.mjs"
+      - "tools/soundness-routes.json"
       - "tools/bpmn-files.mjs"
       - "tools/element-names.mjs"
       - "tools/moddle/**"
@@ -29,6 +31,8 @@ on:
     paths:
       - "**/*.bpmn"
       - "tools/check-soundness.mjs"
+      - "tools/soundness-routes.mjs"
+      - "tools/soundness-routes.json"
       - "tools/bpmn-files.mjs"
       - "tools/element-names.mjs"
       - "tools/moddle/**"
