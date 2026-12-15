@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.7.0-rc.3](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/compare/v0.7.0-rc.2...v0.7.0-rc.3) (2026-12-15)
+
+
+### ⚠ BREAKING CHANGES
+
+* **models:** models/lung-cancer-patient-consultation-pathway, models/lung-cancer-tumor-board-pathway and models/lung-cancer-molecular-tumor-board-pathway (.bpmn and .svg) are removed.
+
+### Pathway changes
+
+* **models:** remove the adopted patient-consultation, tumor-board and molecular-tumor-board models from models/ ([92290da](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/92290dac3e83c629c6ee39888bfa9fddbf1a0e43))
+
+
+### Documentation & governance
+
+* **readme:** update status and roadmap to the state of 2026-12-15 ([59ebb78](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/59ebb787a1767a3c187131efc66d97bbc9264253))
+* **readme:** update status and roadmap to the state of 2026-12-15 ([7f622a2](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/7f622a2dda08eccf7c35cc5fcfa5b71cb23dacd8))
+
 ## [0.7.0-rc.2](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/compare/v0.7.0-rc.1...v0.7.0-rc.2) (2026-12-15)
 
 
