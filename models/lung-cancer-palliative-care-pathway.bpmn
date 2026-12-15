@@ -4,12 +4,14 @@
     <bpmn2:participant id="Participant_0uio2ad" name="Primärbehandelnde Einrichtungen" processRef="Process_lung-cancer-palliative-care-pathway">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Primärbehandelnde Einrichtungen</i18n:translation>
+        <i18n:translation lang="en">Primary treating facilities</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:participant>
     <bpmn2:textAnnotation id="TextAnnotation_1ooqc6w">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-LK 8.4, LL-PM 5.1: Vier Dimensionen: physisch, psychisch, sozial, spirituell
 LL-PM 5.2: Zurhilfenahme validierter multidimensionaler Erfassungsinstrumente; Goldstandard: Selbst-Assessment PROM; bei Bedarf mit Unterstützung durch Professionelle oder Angehörige</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-LK 8.4, LL-PM 5.1: four dimensions: physical, psychological, social, spiritual. LL-PM 5.2: use of validated multidimensional assessment instruments; gold standard: self-assessment PROM; if needed with support from professionals or relatives</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-LK 8.4, LL-PM 5.1: Vier Dimensionen: physisch, psychisch, sozial, spirituell
 LL-PM 5.2: Zurhilfenahme validierter multidimensionaler Erfassungsinstrumente; Goldstandard: Selbst-Assessment PROM; bei Bedarf mit Unterstützung durch Professionelle oder Angehörige</bpmn2:text>
@@ -18,6 +20,7 @@ LL-PM 5.2: Zurhilfenahme validierter multidimensionaler Erfassungsinstrumente; G
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-LK 8.2 A/2b
 LL-PM 5.1 A</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-LK 8.2 A/2b LL-PM 5.1 A</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-LK 8.2 A/2b
 LL-PM 5.1 A</bpmn2:text>
@@ -25,6 +28,7 @@ LL-PM 5.1 A</bpmn2:text>
     <bpmn2:textAnnotation id="TextAnnotation_1ij3v01">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-LK 8.3 B/2b</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-LK 8.3 B/2b</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-LK 8.3 B/2b</bpmn2:text>
     </bpmn2:textAnnotation>
@@ -32,6 +36,7 @@ LL-PM 5.1 A</bpmn2:text>
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-LK 8.4 B/2b
 LL-PM 5.1 A, 5.2 B</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-LK 8.4 B/2b LL-PM 5.1 A, 5.2 B</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-LK 8.4 B/2b
 LL-PM 5.1 A, 5.2 B</bpmn2:text>
@@ -39,12 +44,14 @@ LL-PM 5.1 A, 5.2 B</bpmn2:text>
     <bpmn2:textAnnotation id="TextAnnotation_1mjmdva">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-LK 8.2, LL-PM 5.1: Informationen und Gespräche über Palliativversorgung; Prognoseeinschätzung</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-LK 8.2, LL-PM 5.1: information and conversations about palliative care; prognosis estimate</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-LK 8.2, LL-PM 5.1: Informationen und Gespräche über Palliativversorgung; Prognoseeinschätzung</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_18l3n58">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-PM 5.3 A, 5.4 A</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-PM 5.3 A, 5.4 A</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-PM 5.3 A, 5.4 A</bpmn2:text>
     </bpmn2:textAnnotation>
@@ -53,6 +60,7 @@ LL-PM 5.1 A, 5.2 B</bpmn2:text>
         <i18n:translation target="@text" lang="de">- Bedürfnisse, Probleme und Belastungen (Patient:in und Angehörige)
 - Funktionsstatus (Quantifizierung Allgemeinzustand und Aktivitäten)
 - Krankheitsphase (stabil, instabil, verschlechternd, sterbend)</i18n:translation>
+        <i18n:translation target="@text" lang="en">- Needs, problems and burdens (patient and relatives) - Functional status (quantification of general condition and activities) - Phase of illness (stable, unstable, deteriorating, dying)</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>- Bedürfnisse, Probleme und Belastungen (Patient:in und Angehörige)
 - Funktionsstatus (Quantifizierung Allgemeinzustand und Aktivitäten)
@@ -61,6 +69,7 @@ LL-PM 5.1 A, 5.2 B</bpmn2:text>
     <bpmn2:textAnnotation id="TextAnnotation_0teci9p">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-PM 5.5 A</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-PM 5.5 A</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-PM 5.5 A</bpmn2:text>
     </bpmn2:textAnnotation>
@@ -70,6 +79,7 @@ LL-PM 5.1 A, 5.2 B</bpmn2:text>
     <bpmn2:textAnnotation id="TextAnnotation_0gj1ln4">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">S.75 - Early Integration (tumorabh.) vs. bedürfnisorientiertes Vorgehen</i18n:translation>
+        <i18n:translation target="@text" lang="en">p. 75 - early integration (tumour-dependent) vs. needs-based approach</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>S.75 - Early Integration (tumorabh.) vs. bedürfnisorientiertes Vorgehen</bpmn2:text>
     </bpmn2:textAnnotation>
@@ -100,6 +110,7 @@ Schritte:
 Beteiligte:
 - Patient und Angehörige
 - Optional Ethikberatung bei schwierigen oder kontroversen Entscheidungssituationen</i18n:translation>
+        <i18n:translation target="@text" lang="en">Input: - disease situation - therapy options - wishes, values and goals (patient). Output (goals of care): - prolongation of life - improvement/maintenance of quality of life / symptom relief - enabling dying with dignity. Steps: - setting the goal of care - establishing the indication - informing - consent (- carrying out the measure) (- review). Participants: - patient and relatives - optionally ethics consultation in difficult or controversial decision situations</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Input:
 - Krankheitssituation
@@ -127,6 +138,7 @@ Beteiligte:
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-PM 6.11 A/2
 LL-PM 6.12 A</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-PM 6.11 A/2 LL-PM 6.12 A</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-PM 6.11 A/2
 LL-PM 6.12 A</bpmn2:text>
@@ -137,6 +149,7 @@ LL-PM 6.12 A</bpmn2:text>
 - Individuelle Präferenzen (Versorgung, Betreuung, Sterbeort, Bestattung)
 - Benennung einer vorsorgebevollmächtigten Person
 - Vorschlag für die rechtliche Betreuung</i18n:translation>
+        <i18n:translation target="@text" lang="en">- Hypothetical future scenarios, limits of treatment and complications - Individual preferences (care, support, place of death, funeral) - Naming of a person holding a health care proxy - Proposal for legal guardianship</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>- Hypothetische zukünftige Szenarien, Behandlungsgrenzen und Komplikationen
 - Individuelle Präferenzen (Versorgung, Betreuung, Sterbeort, Bestattung)
@@ -153,6 +166,7 @@ LL-PM 8.7/EK
 LL-PM 8.8/A
 LL-PM 8.9/A
 LL-PM 8.10/A</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-PM 8.1/A LL-PM 8.2/B LL-PM 8.3/B LL-PM 8.4/A LL-PM 8.7/EK LL-PM 8.8/A LL-PM 8.9/A LL-PM 8.10/A</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-PM 8.1/A
 LL-PM 8.2/B
@@ -172,6 +186,7 @@ LL-PM 8.10/A</bpmn2:text>
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Primärbehandelnde (hausärztlich / onkologisch)
 mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufstätigkeit)</i18n:translation>
+          <i18n:translation lang="en">Primary treating team (general practice / oncology) with basic palliative care training, additional qualification or palliative care as main occupation</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:flowNodeRef>Activity_063e0pm</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Gateway_1hzghvz</bpmn2:flowNodeRef>
@@ -195,6 +210,7 @@ mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufs
       <bpmn2:lane id="Lane_0kc1xsd" name="Onkologie / Pneumologie">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Onkologie / Pneumologie</i18n:translation>
+          <i18n:translation lang="en">Oncology / pneumology</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:flowNodeRef>Event_1p7m63o</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Event_194zc8s</bpmn2:flowNodeRef>
@@ -208,12 +224,14 @@ mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufs
     <bpmn2:startEvent id="Event_1p7m63o" name="Patient:in mit gesicherter Lungenkrebs-diagnose, palliativ/nicht-heilbar">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Patient:in mit gesicherter Lungenkrebs-diagnose, palliativ/nicht-heilbar</i18n:translation>
+        <i18n:translation lang="en">Patient with confirmed lung cancer diagnosis, palliative/incurable</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:outgoing>Flow_0g9k3o5</bpmn2:outgoing>
     </bpmn2:startEvent>
     <bpmn2:intermediateCatchEvent id="Event_194zc8s" name="Innerhalb der ersten 2 Monate">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Innerhalb der ersten 2 Monate</i18n:translation>
+        <i18n:translation lang="en">Within the first 2 months</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1kanb8o</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0uyxvqe</bpmn2:outgoing>
@@ -222,6 +240,7 @@ mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufs
     <bpmn2:task id="Activity_16dcpgg" name="Anbebot von Palliativ-beratung und -versorgung">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Anbebot von Palliativ-beratung und -versorgung</i18n:translation>
+        <i18n:translation lang="en">Offer of palliative care counselling and palliative care</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0uyxvqe</bpmn2:incoming>
       <bpmn2:incoming>Flow_0o9p84r</bpmn2:incoming>
@@ -238,6 +257,7 @@ mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufs
     <bpmn2:exclusiveGateway id="Gateway_1d40pgg" name="Patient:in nimmt Angebot an?">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Patient:in nimmt Angebot an?</i18n:translation>
+        <i18n:translation lang="en">Patient accepts offer?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0k9h4u0</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0fawu6g</bpmn2:outgoing>
@@ -247,6 +267,7 @@ mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufs
     <bpmn2:sequenceFlow id="Flow_0fawu6g" name="Ja" sourceRef="Gateway_1d40pgg" targetRef="Gateway_1hzghvz">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:task id="Activity_063e0pm" name="Symptom- und&#10;Bedürfnis-&#10;erhebung">
@@ -254,6 +275,7 @@ mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufs
         <i18n:translation lang="de">Symptom- und
 Bedürfnis-
 erhebung</i18n:translation>
+        <i18n:translation lang="en">Assessment of symptoms and needs</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1uih5po</bpmn2:incoming>
       <bpmn2:incoming>Flow_0v4iri9</bpmn2:incoming>
@@ -267,6 +289,7 @@ erhebung</i18n:translation>
     <bpmn2:task id="Activity_1s9kslt" name="Komplexität einstufen">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Komplexität einstufen</i18n:translation>
+        <i18n:translation lang="en">Classify complexity</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0py1yku</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0zbxuk1</bpmn2:outgoing>
@@ -274,6 +297,7 @@ erhebung</i18n:translation>
     <bpmn2:intermediateCatchEvent id="Event_0iasulb" name="Re-Evaluation">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Re-Evaluation</i18n:translation>
+        <i18n:translation lang="en">Re-evaluation</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:outgoing>Flow_0v4iri9</bpmn2:outgoing>
       <bpmn2:linkEventDefinition id="LinkEventDefinition_0izxzbx" name="" />
@@ -281,18 +305,21 @@ erhebung</i18n:translation>
     <bpmn2:subProcess id="Activity_1pdo86s" name="Palliativmedizinische Basisversorgung" cp:selectionBehavior="any">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Palliativmedizinische Basisversorgung</i18n:translation>
+        <i18n:translation lang="en">Basic palliative care</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0zbxuk1</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0dk0mih</bpmn2:outgoing>
       <bpmn2:startEvent id="Event_1nb0ueo" name="Patient:in palliativ/nicht-heilbar, beliebige Komplexitäts-einstufung">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Patient:in palliativ/nicht-heilbar, beliebige Komplexitäts-einstufung</i18n:translation>
+          <i18n:translation lang="en">Patient palliative/incurable, any complexity level</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:outgoing>Flow_0lr53g0</bpmn2:outgoing>
       </bpmn2:startEvent>
       <bpmn2:task id="Activity_1w4tfno" name="Symptom-management">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Symptom-management</i18n:translation>
+          <i18n:translation lang="en">Symptom management</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0pewo1l</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1pzvglf</bpmn2:outgoing>
@@ -300,6 +327,7 @@ erhebung</i18n:translation>
       <bpmn2:task id="Activity_16z3mse" name="Therapie-planung und -durchführung">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Therapie-planung und -durchführung</i18n:translation>
+          <i18n:translation lang="en">Therapy planning and delivery</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_1ggwaoi</bpmn2:incoming>
         <bpmn2:outgoing>Flow_0ge92jq</bpmn2:outgoing>
@@ -309,6 +337,7 @@ erhebung</i18n:translation>
       <bpmn2:task id="Activity_0ee5z57" name="Voraus-schauende Versorgungs-planung (ACP)">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Voraus-schauende Versorgungs-planung (ACP)</i18n:translation>
+          <i18n:translation lang="en">Advance care planning (ACP)</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0lysl13</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1xrbc5t</bpmn2:outgoing>
@@ -322,6 +351,7 @@ erhebung</i18n:translation>
       <bpmn2:task id="Activity_0p33whs" name="Behandlungs-koordination">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Behandlungs-koordination</i18n:translation>
+          <i18n:translation lang="en">Care coordination</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0b5iyeq</bpmn2:incoming>
         <bpmn2:outgoing>Flow_0t85iqq</bpmn2:outgoing>
@@ -331,12 +361,14 @@ erhebung</i18n:translation>
       <bpmn2:endEvent id="Event_1bkbxdn" name="Versorgungs-zyklus abgeschlossen">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Versorgungs-zyklus abgeschlossen</i18n:translation>
+          <i18n:translation lang="en">Care cycle completed</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_080omqs</bpmn2:incoming>
       </bpmn2:endEvent>
       <bpmn2:task id="Activity_0opq8yz" name="Partizipative Therapieziel-findung und -dokumentation">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Partizipative Therapieziel-findung und -dokumentation</i18n:translation>
+          <i18n:translation lang="en">Shared setting and documentation of goals of care</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0n37pbt</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1ggwaoi</bpmn2:outgoing>
@@ -368,11 +400,13 @@ erhebung</i18n:translation>
     <bpmn2:sequenceFlow id="Flow_1wund20" name="Nein" sourceRef="Gateway_1d40pgg" targetRef="Event_11tjyob">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:intermediateCatchEvent id="Event_11tjyob" name="Warten bis zum nächsten Kontakt">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Warten bis zum nächsten Kontakt</i18n:translation>
+        <i18n:translation lang="en">Wait until next contact</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1wund20</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0o9p84r</bpmn2:outgoing>
@@ -382,6 +416,7 @@ erhebung</i18n:translation>
     <bpmn2:exclusiveGateway id="Gateway_1c13kir" name="Einbeziehung APV und/oder SPV indiziert?">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Einbeziehung APV und/oder SPV indiziert?</i18n:translation>
+        <i18n:translation lang="en">Involvement of general (APV) and/or specialised palliative care (SPV) indicated?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0dk0mih</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0j9fyu1</bpmn2:outgoing>
@@ -391,6 +426,7 @@ erhebung</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Komplexität
 der Gesamt-situation?</i18n:translation>
+        <i18n:translation lang="en">Complexity of the overall situation?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_14xujjf</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0ydbdk7</bpmn2:outgoing>
@@ -399,6 +435,7 @@ der Gesamt-situation?</i18n:translation>
     <bpmn2:intermediateThrowEvent id="Event_0ls3its" name="Re-evaluation">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Re-evaluation</i18n:translation>
+        <i18n:translation lang="en">Re-evaluation</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0j9fyu1</bpmn2:incoming>
       <bpmn2:linkEventDefinition id="LinkEventDefinition_0exmah4" name="" />
@@ -406,18 +443,21 @@ der Gesamt-situation?</i18n:translation>
     <bpmn2:subProcess id="Activity_1fi72u5" name="Palliativmedizinische Beratung" cp:selectionBehavior="any">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Palliativmedizinische Beratung</i18n:translation>
+        <i18n:translation lang="en">Palliative care consultation</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1p83d6e</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0vpts7i</bpmn2:outgoing>
       <bpmn2:startEvent id="Event_13n65kq" name="Primär-behandelnde mit Unterstützungs-bedarf">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Primär-behandelnde mit Unterstützungs-bedarf</i18n:translation>
+          <i18n:translation lang="en">Primary treating team in need of support</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:outgoing>Flow_0s58nk8</bpmn2:outgoing>
       </bpmn2:startEvent>
       <bpmn2:task id="Activity_0lx1jnv" name="Unterstützung der Primär-behandelnden">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Unterstützung der Primär-behandelnden</i18n:translation>
+          <i18n:translation lang="en">Support for the primary treating team</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_06pibcm</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1xt70ns</bpmn2:outgoing>
@@ -425,6 +465,7 @@ der Gesamt-situation?</i18n:translation>
       <bpmn2:task id="Activity_0kalheo" name="Multiprofes-sionelle Fall-bewertung und -dokumentation">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Multiprofes-sionelle Fall-bewertung und -dokumentation</i18n:translation>
+          <i18n:translation lang="en">Multiprofessional case assessment and documentation</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_17wroe0</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1acaqzx</bpmn2:outgoing>
@@ -449,6 +490,7 @@ der Gesamt-situation?</i18n:translation>
       <bpmn2:endEvent id="Event_067mag1" name="Kein Unterstützungs-bedarf">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Kein Unterstützungs-bedarf</i18n:translation>
+          <i18n:translation lang="en">No need for support</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_1llqspq</bpmn2:incoming>
       </bpmn2:endEvent>
@@ -456,6 +498,7 @@ der Gesamt-situation?</i18n:translation>
       <bpmn2:task id="Activity_1f90xef" name="Angebot externer Supervision">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Angebot externer Supervision</i18n:translation>
+          <i18n:translation lang="en">Offer of external supervision</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_02af89x</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1hvq6jz</bpmn2:outgoing>
@@ -471,6 +514,7 @@ der Gesamt-situation?</i18n:translation>
     <bpmn2:exclusiveGateway id="Gateway_1digeuf" name="Unterstützung der Primär-behandelnden notwendig?">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Unterstützung der Primär-behandelnden notwendig?</i18n:translation>
+        <i18n:translation lang="en">Support for the primary treating team necessary?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1vnkf9q</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1p83d6e</bpmn2:outgoing>
@@ -479,6 +523,7 @@ der Gesamt-situation?</i18n:translation>
     <bpmn2:task id="Activity_0s7p9sh" name="Moderation einer differenzierten Therapieziel-findung">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Moderation einer differenzierten Therapieziel-findung</i18n:translation>
+        <i18n:translation lang="en">Facilitation of a differentiated setting of goals of care</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0ydbdk7</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0rtkesw</bpmn2:outgoing>
@@ -486,6 +531,7 @@ der Gesamt-situation?</i18n:translation>
     <bpmn2:intermediateThrowEvent id="Event_18omkx1" name="Re-evaluation">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Re-evaluation</i18n:translation>
+        <i18n:translation lang="en">Re-evaluation</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0rtkesw</bpmn2:incoming>
       <bpmn2:linkEventDefinition id="LinkEventDefinition_03r71qk" name="" />
@@ -493,11 +539,13 @@ der Gesamt-situation?</i18n:translation>
     <bpmn2:sequenceFlow id="Flow_0j9fyu1" name="Nein" sourceRef="Gateway_1c13kir" targetRef="Event_0ls3its">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_14xujjf" name="Ja" sourceRef="Gateway_1c13kir" targetRef="Gateway_17axhj6">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0ydbdk7" name="Mittlere&#10;Komplexität&#10;(APV indiziert)" sourceRef="Gateway_17axhj6" targetRef="Activity_0s7p9sh">
@@ -505,6 +553,7 @@ der Gesamt-situation?</i18n:translation>
         <i18n:translation lang="de">Mittlere
 Komplexität
 (APV indiziert)</i18n:translation>
+        <i18n:translation lang="en">Medium complexity (general palliative care, APV, indicated)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_1vnkf9q" name="Hohe&#10;Komplexität&#10;(SPV indiziert)" sourceRef="Gateway_17axhj6" targetRef="Gateway_1digeuf">
@@ -512,17 +561,20 @@ Komplexität
         <i18n:translation lang="de">Hohe
 Komplexität
 (SPV indiziert)</i18n:translation>
+        <i18n:translation lang="en">High complexity (specialised palliative care, SPV, indicated)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_1p83d6e" name="Ja" sourceRef="Gateway_1digeuf" targetRef="Activity_1fi72u5">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0vpts7i" sourceRef="Activity_1fi72u5" targetRef="Gateway_1a43io4" />
     <bpmn2:sequenceFlow id="Flow_0o2jgnk" name="Nein" sourceRef="Gateway_1digeuf" targetRef="Gateway_1a43io4">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0rtkesw" sourceRef="Activity_0s7p9sh" targetRef="Event_18omkx1" />
@@ -531,6 +583,7 @@ Komplexität
     <bpmn2:task id="Activity_1up0hvk" name="Diagnostizieren der Sterbephase">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Diagnostizieren der Sterbephase</i18n:translation>
+        <i18n:translation lang="en">Diagnosing the dying phase</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0cblzn9</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0yni6jk</bpmn2:outgoing>
@@ -538,6 +591,7 @@ Komplexität
     <bpmn2:exclusiveGateway id="Gateway_1g9nffv" name="Sterbephase eingetreten?">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Sterbephase eingetreten?</i18n:translation>
+        <i18n:translation lang="en">Dying phase begun?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0yni6jk</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0ycm8q2</bpmn2:outgoing>
@@ -546,6 +600,7 @@ Komplexität
     <bpmn2:subProcess id="Activity_0tjmwl0" name="Sterbephase" cp:selectionBehavior="any">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Sterbephase</i18n:translation>
+        <i18n:translation lang="en">Dying phase</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0ycm8q2</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0vn0fgt</bpmn2:outgoing>
@@ -555,6 +610,7 @@ Komplexität
       <bpmn2:task id="Activity_0haziaj" name="Mitbegleitung in der Sterbephase">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Mitbegleitung in der Sterbephase</i18n:translation>
+          <i18n:translation lang="en">Accompaniment during the dying phase</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0yfxrte</bpmn2:incoming>
         <bpmn2:outgoing>Flow_17qmznw</bpmn2:outgoing>
@@ -562,6 +618,7 @@ Komplexität
       <bpmn2:task id="Activity_0kb6pyj" name="Rituale des Abschied-nehmens und Erinnerns">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Rituale des Abschied-nehmens und Erinnerns</i18n:translation>
+          <i18n:translation lang="en">Rituals of farewell and remembrance</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0yhxsav</bpmn2:incoming>
         <bpmn2:outgoing>Flow_18t9zqq</bpmn2:outgoing>
@@ -569,6 +626,7 @@ Komplexität
       <bpmn2:task id="Activity_1sfuou5" name="Vermittlung von Trauer-begleitung">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Vermittlung von Trauer-begleitung</i18n:translation>
+          <i18n:translation lang="en">Arranging bereavement support</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0wntcxs</bpmn2:incoming>
         <bpmn2:outgoing>Flow_0jxekm5</bpmn2:outgoing>
@@ -601,6 +659,7 @@ Komplexität
       <bpmn2:task id="Activity_1hlcylz" name="Betreuung mit 24-Stunden-Bereitschaft">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Betreuung mit 24-Stunden-Bereitschaft</i18n:translation>
+          <i18n:translation lang="en">Care with 24-hour on-call service</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0fufpmt</bpmn2:incoming>
         <bpmn2:outgoing>Flow_0vl8lg5</bpmn2:outgoing>
@@ -611,6 +670,7 @@ Komplexität
     <bpmn2:intermediateThrowEvent id="Event_1hsljzi" name="Re-Evaluation">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Re-Evaluation</i18n:translation>
+        <i18n:translation lang="en">Re-evaluation</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_01cc746</bpmn2:incoming>
       <bpmn2:linkEventDefinition id="LinkEventDefinition_03wepyy" name="" />
@@ -618,17 +678,20 @@ Komplexität
     <bpmn2:endEvent id="Event_1ccabc5" name="Patient:in verstorben">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Patient:in verstorben</i18n:translation>
+        <i18n:translation lang="en">Patient deceased</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0vn0fgt</bpmn2:incoming>
     </bpmn2:endEvent>
     <bpmn2:sequenceFlow id="Flow_0ycm8q2" name="Ja" sourceRef="Gateway_1g9nffv" targetRef="Activity_0tjmwl0">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_01cc746" name="Nein" sourceRef="Gateway_1g9nffv" targetRef="Event_1hsljzi">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0vn0fgt" sourceRef="Activity_0tjmwl0" targetRef="Event_1ccabc5" />
