@@ -527,10 +527,7 @@ Langzeitüberlebender</i18n:translation>
           Radiologie/
           Innere Medizin
           (Papier)</i18n:translation>
-        <i18n:translation lang="en">Überweisung
-Radiologe/
-Internist
-(Papier)</i18n:translation>
+        <i18n:translation lang="en">Referral to radiology / internal medicine (paper)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_0fx5nzd" />

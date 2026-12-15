@@ -712,7 +712,7 @@ invasive Untersuchungen geplant?</i18n:translation>
     </bpmn:task>
     <bpmn:endEvent id="Event_0s4td5s" name="Patient:in tritt aus Lungenkrebspfad aus">
       <bpmn:extensionElements>
-        <i18n:translation lang="en">Kontrolle beendet</i18n:translation>
+        <i18n:translation lang="en">Patient exits lung cancer pathway</i18n:translation>
         <i18n:translation lang="de">Patient:in tritt aus Lungenkrebspfad aus</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0h13kjt</bpmn:incoming>
