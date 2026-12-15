@@ -1,16 +1,18 @@
 # Abnahmedokumentation: Teilpfad Nachsorge
 
-> **Skelett, noch keine Abnahme.** Auszufüllen nach dem Abnahmetest-Instrument v0.4.0. Genannt werden
-> nur Organisationen und Funktionen, keine Namen und keine Unterschriften.
+> **In Sichtung, noch keine Abnahme.** Die Spalte „Beleg / Bemerkung“ ist KI-gestützt mit den Ergebnissen der
+> Werkzeuge und der Sichtprüfung des Modellierungsteams vorbefüllt (Stand 15.12.2026). Die Spalte „Ergebnis“
+> und die Abnahmeentscheidung füllen die Beteiligten aus, kein Werkzeug und kein Agent. Genannt werden nur
+> Organisationen und Funktionen, keine Namen und keine Unterschriften.
 
 ## 0. Rahmendaten
 
 | Feld | Eintrag |
 |---|---|
 | Pfad / Modellname | [`models/lung-cancer-aftercare-pathway`](../../../models/lung-cancer-aftercare-pathway.bpmn) |
-| Modellversion / Commit-Hash | |
-| Verfahren | ☐ Termin ☐ Kommentierungsverfahren (Frist: ____) |
-| Bisheriger Stand | Erstentwurf am 17.03.2026, Workshop am 20.03.2026, Kommentierung am 03.04.2026 |
+| Modellversion / Commit-Hash | Fassung vom 15.12.2026 auf dem Zweig `refinement/update-aftercare-amed-workshop` (Commit siehe Pull Request), SHA-256 der `.bpmn`-Datei beginnt mit `30ab52b17badf643` |
+| Verfahren | ☐ Termin ☒ Kommentierungsverfahren (Sichtung und Rückmeldung bis 23.12.2026) |
+| Bisheriger Stand | Erstentwurf am 17.03.2026, Workshop am 20.03.2026, Kommentierung vom 24.03. bis 03.04.2026, getrennte Kommentierung desselben Modells durch einen weiteren Projektpartner (Antworten des Modellierungsteams am 13.05.2026), Überarbeitung am 15.12.2026 |
 | Kriteriengrundlage | Abnahmetest-Instrument v0.4.0 |
 | Beteiligte | [PLATZHALTER: AMED, MUL-CT (Projektpartner in MiHUB). Funktionen der Beteiligten zu ergänzen, keine Namen] |
 | Abnahmeentscheidung | ☐ abgenommen ☐ abgenommen mit Auflagen ☐ nicht abgenommen |
@@ -21,25 +23,25 @@
 
 | ID | Kriterium | Ergebnis | Beleg / Bemerkung | Hinweis und Bearbeitung |
 |---|---|---|---|---|
-| SYN-1 | Sprachumfang deklariert und eingehalten | ☐ ja ☐ nein | | |
-| SYN-2 | Genau ein Start- und ein End-Event je Ebene | ☐ ja ☐ nein | | |
-| SYN-3 | Aktivitäten als Verb + Objekt | ☐ ja ☐ nein | | |
-| SYN-4 | Höchstens 50 Symbole, sonst dekomponiert | ☐ ja ☐ nein | | |
-| SYN-5 | Gepaarte Verzweigungen, kein OR-Gateway | ☐ ja ☐ nein | | |
-| STR-1 | Jeder Durchlauf kann das Ende erreichen | ☐ ja ☐ nein | | |
-| STR-2 | Am Ende keine offenen Parallelzweige | ☐ ja ☐ nein | | |
-| STR-3 | Keine toten oder unerreichbaren Aktivitäten | ☐ ja ☐ nein | | |
-| STR-4 | Kein Deadlock oder Livelock | ☐ ja ☐ nein | | |
-| SEM-1 | Alle beteiligten Disziplinen als Lane oder Pool sichtbar | ☐ ja ☐ nein | | |
-| SEM-2 | Leitlinien- und Evidenzbezug vermerkt | ☐ ja ☐ nein | | |
-| SEM-3 | Wesentliche Behandlungsschritte vollständig | ☐ ja ☐ nein | | |
-| SEM-4 | Übergänge an Fristen und Kriterien geknüpft | ☐ ja ☐ nein | | |
-| SEM-5 | Zielpopulation und Standardisierung abgegrenzt | ☐ ja ☐ nein | | |
-| SEM-6 | Face Validity: Konsens der Fachexpert:innen | ☐ ja ☐ nein | | |
-| SEM-7 | Domänen-Artefakte erfasst | ☐ ja ☐ nein | | |
-| PRA-1 | Klinik- und IT-Seite verstehen das Modell gleich | ☐ ja ☐ nein | | |
-| PRA-2 | Übersichts- und Detailsicht vorhanden | ☐ ja ☐ nein | | |
-| PRA-3 | Keine überflüssigen Elemente | ☐ ja ☐ nein | | |
+| SYN-1 | Sprachumfang deklariert und eingehalten | ☐ ja ☐ nein | `lint:bpmn` 0 Fehler, 0 Warnungen. Verwendete Elementtypen: Aufgabe, XOR-, AND- und ereignisbasiertes Gateway, Start-, End- und eintretende Zwischenereignisse (Zeit, Bedingung), aufgeklappte Teilprozesse, Nachrichtenfluss. Keine `businessRuleTask` | |
+| SYN-2 | Genau ein Start- und ein End-Event je Ebene | ☐ ja ☐ nein | Je Ebene ein Startereignis. Beide Teilprozesse haben ein Endereignis. Die Hauptebene hat drei benannte Enden (Abschluss der spezialfachärztlichen Nachsorge, Screening und Versorgung Langzeitüberlebender, Tumorkonferenz-Vorstellung veranlasst). Begründung: drei klinische Endzustände | |
+| SYN-3 | Aktivitäten als Verb + Objekt | ☐ ja ☐ nein | 25 Aufgaben, alle als Verb und Objekt benannt (Sichtprüfung des Modellierungsteams) | |
+| SYN-4 | Höchstens 50 Symbole, sonst dekomponiert | ☐ ja ☐ nein | 42 Knoten auf der Hauptebene, 16 und 10 in den beiden Teilprozessen. `check:metrics` meldet als Hinweis 134 Flusselemente, weil es Sequenzflüsse und Datenobjekte mitzählt | |
+| SYN-5 | Gepaarte Verzweigungen, kein OR-Gateway | ☐ ja ☐ nein | `check:metrics`: kein OR-Gateway (vorher 4). 14 XOR-Verzweigungen mit Frage und beschrifteten Ausgängen, 12 XOR-Zusammenführungen, 2 AND-Paare | |
+| STR-1 | Jeder Durchlauf kann das Ende erreichen | ☐ ja ☐ nein | `check:soundness` im CI-Lauf zum Pull Request #162: INCONCLUSIVE, weil das Werkzeug das Zeitereignis „Warten bis Nachsorgetermin“ (`Event_1lwreze`) nicht unterstützt. Kein gemeldeter Verstoß. Eigene Zustandsraumprüfung des Modellierungsteams ohne Befund: 68 Knoten, 82 Flüsse, 688 Zustände. Sichtprüfung mit Begründung nach Abschnitt 3a steht aus | |
+| STR-2 | Am Ende keine offenen Parallelzweige | ☐ ja ☐ nein | wie STR-1 | |
+| STR-3 | Keine toten oder unerreichbaren Aktivitäten | ☐ ja ☐ nein | wie STR-1 | |
+| STR-4 | Kein Deadlock oder Livelock | ☐ ja ☐ nein | wie STR-1 | |
+| SEM-1 | Alle beteiligten Disziplinen als Lane oder Pool sichtbar | ☐ ja ☐ nein | Lanes „Koordinierende nachsorgende Praxis (hausärztlich, pneumologisch, onkologisch)“, „Mitbehandelnde Einrichtungen (Radiologie, Pneumologie, Nuklearmedizin, Labor)“ und „Patient:in“, dazu der Pool „Behandelndes Krankenhaus (Lungenkrebszentrum)“ | |
+| SEM-2 | Leitlinien- und Evidenzbezug vermerkt | ☐ ja ☐ nein | 13 von 27 Anmerkungen nennen eine Leitlinienstelle (S3-Leitlinie Kapitel 16, Onkopedia NSCLC Tab. 12, DKG-Erhebungsbogen). Abweichungen von der Leitlinie sind als Anmerkung ausgewiesen (körperliche Untersuchung als individuelle Entscheidung) | |
+| SEM-3 | Wesentliche Behandlungsschritte vollständig | ☐ ja ☐ nein | Terminierung, Anamnese, Untersuchung, Anforderungen und Verordnungen, Diagnostik, Befundbesprechung, Komplikationen, Rezidivabklärung, Dokumentation, Folgetermin. Zusätzlich der symptomorientierte Zweig | |
+| SEM-4 | Übergänge an Fristen und Kriterien geknüpft | ☐ ja ☐ nein | Erste Vorstellung und Intervalle nach Leitlinie als Anmerkung, Dauer der Nachsorge von 60 Monaten als Verzweigung | |
+| SEM-5 | Zielpopulation und Standardisierung abgegrenzt | ☐ ja ☐ nein | Nachsorge nach kurativer Therapie. Stadium IV unter Systemtherapie und das kleinzellige Karzinom sind als nicht modelliert ausgewiesen | |
+| SEM-6 | Face Validity: Konsens der Fachexpert:innen | ☐ ja ☐ nein | Offen. Sichtung durch die Projektpartner bis 23.12.2026 | |
+| SEM-7 | Domänen-Artefakte erfasst | ☐ ja ☐ nein | 21 Datenobjekte, 14 Datenspeicher (PVS, ePA, KIM, LIS, Terminbuchungssystem), 2 Nachrichtenflüsse. Qualitätsindikatoren sind in den feinmodellierten Teilpfaden bewusst nicht geführt (#145) | |
+| PRA-1 | Klinik- und IT-Seite verstehen das Modell gleich | ☐ ja ☐ nein | Offen. Sichtung durch die Projektpartner bis 23.12.2026 | |
+| PRA-2 | Übersichts- und Detailsicht vorhanden | ☐ ja ☐ nein | Die Detailsicht liegt vor. Die Übersicht liefert der übergreifende Pfad mit dem Aufruf „Nachsorge durchführen“ | |
+| PRA-3 | Keine überflüssigen Elemente | ☐ ja ☐ nein | „Rezept ausstellen“ und die erneute Erhebung der Risikofaktoren sind nach Rückmeldung entfernt | |
 
 ## 2. Gate-Auswertung
 
@@ -53,7 +55,11 @@
 
 | Nr. | Bezug | Punkt | Maßnahme | Verantwortlich | Frist | Status |
 |---|---|---|---|---|---|---|
-| 1 | | | | | | |
+| 1 | STR-1 bis STR-4 | Die Strukturprüfung endet mit INCONCLUSIVE (Zeitereignis `Event_1lwreze`, #161) | Sichtprüfung mit dokumentierter Begründung nach Abschnitt 3a | Modellierungsteam | vor der Abnahme | offen |
+| 2 | SEM-2 | Leitlinienanmerkungen sind an der Langversion 5.0 der S3-Leitlinie gelesen | Kapitel 16 der Langversion 5.1 gegenlesen | Modellierungsteam | vor der Abnahme | offen |
+| 3 | SEM-6, PRA-1 | Die Fassung vom 15.12.2026 ändert den Ablauf gegenüber dem kommentierten Stand | Sichtung und Rückmeldung der Projektpartner bis 23.12.2026. Die Frist ist kürzer als die zwei Wochen nach Abschnitt 3a des Instruments | Leitung des Arbeitspakets | 23.12.2026 | offen |
+| 4 | Kommentierung | Die Rückfrage zu „engmaschigere Kontrollen“ aus der Kommentierung ist formal offen. Der betroffene Einstieg ist entfernt | Stand in der Kommentierungstabelle des Projekts nachtragen | Leitung des Arbeitspakets | mit der Abnahme | offen |
+| 5 | SYN-3 | Aufgaben in Standardgröße 100 × 80, lange Wörter bricht der Modeler innerhalb des Worts um | Beschriftungen bei der Sichtung prüfen | Modellierungsteam | mit der Abnahme | offen |
 
 ## 4. Quelle
 
