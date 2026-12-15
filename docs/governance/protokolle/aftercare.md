@@ -10,7 +10,7 @@
 | Feld | Eintrag |
 |---|---|
 | Pfad / Modellname | [`models/lung-cancer-aftercare-pathway`](../../../models/lung-cancer-aftercare-pathway.bpmn) |
-| Modellversion / Commit-Hash | Fassung vom 15.12.2026 auf dem Zweig `refinement/update-aftercare-amed-workshop` (Commit siehe Pull Request), SHA-256 der `.bpmn`-Datei beginnt mit `3bfa832996454d8d` |
+| Modellversion / Commit-Hash | Fassung vom 15.12.2026 auf dem Zweig `refinement/update-aftercare-amed-workshop` (Commit siehe Pull Request), SHA-256 der `.bpmn`-Datei beginnt mit `30ab52b17badf643` |
 | Verfahren | ☐ Termin ☒ Kommentierungsverfahren (Sichtung und Rückmeldung bis 23.12.2026) |
 | Bisheriger Stand | Erstentwurf am 17.03.2026, Workshop am 20.03.2026, Kommentierung vom 24.03. bis 03.04.2026, getrennte Kommentierung desselben Modells durch einen weiteren Projektpartner (Antworten des Modellierungsteams am 13.05.2026), Überarbeitung am 15.12.2026 |
 | Kriteriengrundlage | Abnahmetest-Instrument v0.4.0 |
