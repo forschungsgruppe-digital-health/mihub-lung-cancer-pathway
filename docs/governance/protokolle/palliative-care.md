@@ -12,7 +12,7 @@
 | Verfahren | ☐ Termin ☐ Kommentierungsverfahren (Frist: ____) |
 | Bisheriger Stand | Erstentwurf am 05.05.2026, kein Workshop |
 | Kriteriengrundlage | Abnahmetest-Instrument v0.4.0 |
-| Beteiligte | Organisationen und Funktionen |
+| Beteiligte | [PLATZHALTER: NCT Dresden (stellvertretend, im Projekt ist keine Palliativmedizin als Partner beteiligt). Funktionen der Beteiligten zu ergänzen, keine Namen] |
 | Abnahmeentscheidung | ☐ abgenommen ☐ abgenommen mit Auflagen ☐ nicht abgenommen |
 | Protokoll-ID | |
 

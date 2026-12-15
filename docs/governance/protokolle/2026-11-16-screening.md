@@ -14,7 +14,7 @@
 | Modellversion / Commit-Hash | Release 0.6.2-rc.1 vom 16.11.2026, letzter Modell-Commit `100364e` [PLATZHALTER: bestätigen] |
 | Verfahren | Kommentierungsverfahren. Vorher Erstentwurf am 27.03.2026, Workshops am 08.05.2026 und 19.06.2026, Kommentierung am 22.05.2026. Beginn der Abnahme 02.11.2026, Frist für Einwände 16.11.2026 |
 | Kriteriengrundlage | projektinterne Checkliste vom November 2026 (A1 bis A8, B1 bis B7, C1 bis C3), zugeordnet nach Instrument v0.4.0, § 3a |
-| Beteiligte | [PLATZHALTER: Organisationen und Funktionen der Beteiligten, keine Namen] |
+| Beteiligte | [PLATZHALTER: SKC/SWS, AMED, NCT, MUL-CT (Projektpartner). Funktionen der Beteiligten zu ergänzen, keine Namen] |
 | Abnahmeentscheidung | **abgenommen** mit Ablauf der Frist am 16.11.2026 |
 | Protokoll-ID | ABN-2026-11-16-screening |
 

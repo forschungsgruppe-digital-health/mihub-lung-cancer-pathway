@@ -16,7 +16,7 @@ description: Produce a Markdown inventory matrix of the BPMN pathway models (the
 
 Build a first-pass **Feature/Model Inventory Matrix** across every `.bpmn` under
 `models/` (discover with `node tools/bpmn-files.mjs`; currently ten: the overarching
-pathway + nine sub-pathways) so a reviewer can see the whole pathway set at a glance.
+pathway + its sub-pathways) so a reviewer can see the whole pathway set at a glance.
 Read-only.
 
 ## How

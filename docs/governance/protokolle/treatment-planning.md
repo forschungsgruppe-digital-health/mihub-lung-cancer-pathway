@@ -12,7 +12,7 @@
 | Verfahren | ☐ Termin ☐ Kommentierungsverfahren (Frist: ____) |
 | Bisheriger Stand | Erstentwurf am 23.11.2026, Kommentierung am 30.11.2026, Workshop am 01.12.2026. In Abnahme |
 | Kriteriengrundlage | Abnahmetest-Instrument v0.4.0 |
-| Beteiligte | Organisationen und Funktionen |
+| Beteiligte | [PLATZHALTER: NCT Dresden, MUL-CT, SKC/SWS. Funktionen der Beteiligten zu ergänzen, keine Namen] |
 | Abnahmeentscheidung | ☐ abgenommen ☐ abgenommen mit Auflagen ☐ nicht abgenommen |
 | Protokoll-ID | |
 

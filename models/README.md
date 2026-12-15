@@ -84,25 +84,30 @@ Stand 2026-09-07 (Element-ID-Abgleich und Git-Historie, siehe [ADR-0005](https:/
 
 ### Verknüpfung / Linking
 
-Das übergreifende Modell bindet **fünf** Phasen als **Platzhalter-Subprozesse** ein (ohne eigenen Ablauf); jeder trägt ein
-`cp:definitionCanonical` (BPMN4CP) auf den **externen Modeler-Workspace `modeler.helict.eu`** — ein login-pflichtiger Arbeitsbereich,
-der nicht Teil dieses Repositories ist:
+Das übergreifende Modell ruft die Teilpfade über **Aufrufaktivitäten** (Call Activities) auf. Jede trägt ein `calledElement`
+der Form `Process_lung-cancer-<phase>-pathway`, das auf den Prozess des Teilpfads in diesem Ordner zeigt (Stand 15.12.2026):
 
-| Subprozess im übergreifenden Modell (`id`) | entspricht inhaltlich dem Teilpfad |
+| Aufrufaktivität im übergreifenden Modell (`id`) | ruft auf |
 |---|---|
-| „Staging [LC SoS 2.2]“ (`Activity_16oze6f`) | `lung-cancer-diagnostic-pathway` |
-| „Patientengespräch“ (`Activity_1rdfhgh`) | `lung-cancer-patient-consultation-pathway` |
-| „Tumorboard [LC SoS 1.2.3]“ (`Activity_1oagskd`) | `lung-cancer-tumor-board-pathway` |
-| „Molekulares Tumorboard [LC SoS 1.2.4]“ (`Activity_1f73x26`) | `lung-cancer-molecular-tumor-board-pathway` |
-| „Behandlung“ (`Activity_00jcqor`) | `lung-cancer-treatment-pathway` |
+| „Lungenkrebs-Screening durchführen“ (`Activity_09q6006`) | `lung-cancer-screening-pathway` |
+| „Verdacht ambulant abklären“ (`Activity_Vorschau_Einstieg`) | `lung-cancer-initial-entry-pathway` |
+| „Diagnostik durchführen“ (`Activity_16oze6f`) | `lung-cancer-diagnostic-pathway` |
+| „Behandlung planen“ (`Activity_07ykmjo`) | `lung-cancer-treatment-planning-pathway` |
+| „Behandlung durchführen“ (`Activity_00jcqor`) | `lung-cancer-treatment-pathway` |
+| „Patient:in in klinische Studie einschließen“ (`Activity_1bp1ni9`) | `lung-cancer-study-inclusion-pathway` |
+| „Palliativversorgung frühzeitig einbinden“ (`Activity_150mwao`) | `lung-cancer-palliative-care-pathway` |
+| „Palliativversorgung durchführen“ (`Activity_1dixsrq`) | `lung-cancer-palliative-care-pathway` |
+| „Nachsorge durchführen“ (`Activity_1lzf9md`) | `lung-cancer-aftercare-pathway` |
 
-**Nicht verknüpft** sind `lung-cancer-initial-entry-pathway`, `lung-cancer-screening-pathway`,
-`lung-cancer-palliative-care-pathway` und `lung-cancer-aftercare-pathway` — sie stehen als eigenständige Modelle neben dem
-übergreifenden Pfad. Ob und wie die Teilpfade **repo-intern** verknüpft werden (z. B. Call Activities mit `calledElement`
-auf die Prozesse in `models/`), ist eine Modellierungsentscheidung im Rahmen der Ummodellierung
-([#78](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/78),
-[#49](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/49)).
-_The overarching model calls the sub-pathways through nine call activities. All carry a `calledElement` of the form `Process_lung-cancer-<phase>-pathway`. The sub-pathway models receive these process ids with #149. The call activity for the clinical study targets the MASTER study-inclusion pathway by default; the general clinical-study journey of the Interop Council (`sources/interop-council/`) is a permissible second target in another context (maintainer decision 2026-12-14). The treatment-planning model is not on `dev` yet (#136)._
+Der Aufruf für die klinische Studie zeigt standardmäßig auf den Studieneinschluss des MASTER-Programms. Der allgemeine Pfad
+„Klinische Studie“ des Interop Council (`sources/interop-council/`) ist in anderem Kontext als zweites Ziel zulässig
+(Entscheidung des Maintainers vom 14.12.2026).
+
+**Ohne Aufruf** aus einem anderen Modell sind `lung-cancer-patient-consultation-pathway`, `lung-cancer-tumor-board-pathway` und
+`lung-cancer-molecular-tumor-board-pathway`. Sie tragen eine Prozesskennung derselben Form und stehen als eigenständige Modelle
+neben dem übergreifenden Pfad.
+
+_The overarching model calls the sub-pathways through call activities whose `calledElement` has the form `Process_lung-cancer-<phase>-pathway` (table above, as of 2026-12-15). The call activity for the clinical study targets the MASTER study-inclusion pathway by default; the general clinical-study journey of the Interop Council (`sources/interop-council/`) is a permissible second target in another context (maintainer decision 2026-12-14). The patient-consultation, tumor-board and molecular-tumor-board models are not called from another model._
 
 > **Abnahmetest / Status:** siehe [`../docs/governance/`](../docs/governance/); klinische Quellen je Modell in
 > [`../docs/governance/clinical-sources.md`](../docs/governance/clinical-sources.md).
