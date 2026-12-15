@@ -26,6 +26,7 @@
     <bpmn:messageFlow id="MessageFlow_0dokanf" sourceRef="Activity_0dokanf" targetRef="Event_0p7nuh5" />
     <bpmn:messageFlow id="MessageFlow_0doksen" sourceRef="Activity_162kadf" targetRef="Event_0dokerh" />
     <bpmn:messageFlow id="MessageFlow_0lufu01" sourceRef="Activity_0oz9hb4" targetRef="Activity_1m0w71y" />
+    <bpmn:messageFlow id="MessageFlow_0wdgmf1" sourceRef="Event_1l7s0fc" targetRef="Event_0wdgmit" />
     <bpmn:textAnnotation id="TextAnnotation_0lanxt6">
       <bpmn:extensionElements>
         <i18n:translation target="@text" lang="de">inkl. Letalitätsabschätzung (S3-Leitlinie v5.1: S. 180, 184, 188)</i18n:translation>
@@ -249,19 +250,40 @@
     <bpmn:sequenceFlow id="Flow_1vuw5w8" sourceRef="Activity_0oz9hb4" targetRef="Gateway_1qejy1e">
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
     </bpmn:sequenceFlow>
-    <bpmn:sequenceFlow id="Flow_0zj8fcp" sourceRef="Gateway_1qejy1e" targetRef="Event_07chlkt">
+    <bpmn:sequenceFlow id="Flow_0zj8fcp" sourceRef="Gateway_1qejy1e" targetRef="Gateway_0wdgevb">
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
     </bpmn:sequenceFlow>
+    <bpmn:eventBasedGateway id="Gateway_0wdgevb">
+      <bpmn:incoming>Flow_0zj8fcp</bpmn:incoming>
+      <bpmn:outgoing>Flow_0wdgf01</bpmn:outgoing>
+      <bpmn:outgoing>Flow_0wdgf02</bpmn:outgoing>
+    </bpmn:eventBasedGateway>
     <bpmn:intermediateCatchEvent id="Event_07chlkt" name="Gespräch zur Diagnose und Behandlungs-optionen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Gespräch zur Diagnose und Behandlungs-optionen</i18n:translation>
         <i18n:translation lang="en">Discussion of diagnosis and treatment options</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
-      <bpmn:incoming>Flow_0zj8fcp</bpmn:incoming>
+      <bpmn:incoming>Flow_0wdgf01</bpmn:incoming>
       <bpmn:outgoing>Flow_0asearr</bpmn:outgoing>
       <bpmn:messageEventDefinition id="MessageEventDefinition_11qngb4" />
     </bpmn:intermediateCatchEvent>
+    <bpmn:intermediateCatchEvent id="Event_0wdgmit" name="Mitteilung zur weiteren Diagnostik erhalten">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">Mitteilung zur weiteren Diagnostik erhalten</i18n:translation>
+        <i18n:translation lang="en">Notification of further diagnostics received</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_0wdgf02</bpmn:incoming>
+      <bpmn:outgoing>Flow_0wdgf03</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="MessageEventDefinition_0wdgmit" />
+    </bpmn:intermediateCatchEvent>
+    <bpmn:endEvent id="Event_0wdgend" name="Übergang zurück zur Diagnostik-Phase">
+      <bpmn:extensionElements>
+        <i18n:translation lang="de">Übergang zurück zur Diagnostik-Phase</i18n:translation>
+        <i18n:translation lang="en">Transition back to diagnostic phase</i18n:translation>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_0wdgf03</bpmn:incoming>
+    </bpmn:endEvent>
     <bpmn:task id="Activity_0yxhtc6" name="Gespräch mit hausärztlicher Praxis führen">
       <bpmn:extensionElements>
         <i18n:translation lang="de">Gespräch mit hausärztlicher Praxis führen</i18n:translation>
@@ -310,6 +332,9 @@
     <bpmn:sequenceFlow id="Flow_1t0wcvq" sourceRef="Event_1asbpko" targetRef="Event_12xmbg7">
       <bpmn:categoryValueRef>CategoryValue_14ljlt6</bpmn:categoryValueRef>
     </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_0wdgf01" sourceRef="Gateway_0wdgevb" targetRef="Event_07chlkt" />
+    <bpmn:sequenceFlow id="Flow_0wdgf02" sourceRef="Gateway_0wdgevb" targetRef="Event_0wdgmit" />
+    <bpmn:sequenceFlow id="Flow_0wdgf03" sourceRef="Event_0wdgmit" targetRef="Event_0wdgend" />
   </bpmn:process>
   <bpmn:process id="Process_lung-cancer-treatment-planning-pathway_clinic" isExecutable="false">
     <bpmn:startEvent id="StartEvent_1rv13og" name="Patient:in in einem klinisch stabilen Zustand">
@@ -478,6 +503,7 @@
         <i18n:translation lang="en">Transition back to diagnostic phase</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_0xnm49m</bpmn:incoming>
+      <bpmn:messageEventDefinition id="MessageEventDefinition_0wdgsnd" />
     </bpmn:endEvent>
     <bpmn:sequenceFlow id="Flow_0xnm49m" name="Ja" sourceRef="Gateway_0ojv9ah" targetRef="Event_1l7s0fc">
       <bpmn:extensionElements>
@@ -854,7 +880,7 @@
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_0zj8fcp_di" bpmnElement="Flow_0zj8fcp">
         <di:waypoint x="1925" y="620" />
-        <di:waypoint x="2752" y="620" />
+        <di:waypoint x="2575" y="620" />
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_0asearr_di" bpmnElement="Flow_0asearr">
         <di:waypoint x="2788" y="620" />
@@ -1282,6 +1308,39 @@
       <bpmndi:BPMNEdge id="Association_0e5vtiu_di" bpmnElement="Association_0e5vtiu">
         <di:waypoint x="988" y="1160" />
         <di:waypoint x="988" y="1105" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="Gateway_0wdgevb_di" bpmnElement="Gateway_0wdgevb">
+        <dc:Bounds x="2575" y="595" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_0wdgmit_di" bpmnElement="Event_0wdgmit">
+        <dc:Bounds x="2682" y="722" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="2655" y="660" width="90" height="53" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_0wdgend_di" bpmnElement="Event_0wdgend">
+        <dc:Bounds x="2812" y="722" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="2788" y="765" width="84" height="40" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_0wdgf01_di" bpmnElement="Flow_0wdgf01">
+        <di:waypoint x="2625" y="620" />
+        <di:waypoint x="2752" y="620" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0wdgf02_di" bpmnElement="Flow_0wdgf02">
+        <di:waypoint x="2600" y="645" />
+        <di:waypoint x="2600" y="740" />
+        <di:waypoint x="2682" y="740" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0wdgf03_di" bpmnElement="Flow_0wdgf03">
+        <di:waypoint x="2718" y="740" />
+        <di:waypoint x="2812" y="740" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="MessageFlow_0wdgmf1_di" bpmnElement="MessageFlow_0wdgmf1">
+        <di:waypoint x="2638" y="1320" />
+        <di:waypoint x="2700" y="1320" />
+        <di:waypoint x="2700" y="758" />
       </bpmndi:BPMNEdge>
     </bpmndi:BPMNPlane>
   </bpmndi:BPMNDiagram>
