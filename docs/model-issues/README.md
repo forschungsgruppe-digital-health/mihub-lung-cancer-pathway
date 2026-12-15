@@ -55,9 +55,9 @@ INCONCLUSIVE result is recorded in the issue text only, not as a label.
 | overarching | [#78](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/78) | INCONCLUSIVE |
 | screening | [#79](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/79) | VIOLATION (`soundness`) |
 | diagnostic | [#80](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/80) | VIOLATION (`soundness`) |
-| patient-consultation | [#81](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/81) | INCONCLUSIVE |
-| tumor-board | [#82](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/82) | VIOLATION (`soundness`) |
-| molecular-tumor-board | [#83](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/83) | VIOLATION (`soundness`) |
+| patient-consultation | [#81](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/81) | INCONCLUSIVE  — Modell am 2026-12-15 aus `models/` entfernt |
+| tumor-board | [#82](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/82) | VIOLATION (`soundness`)  — Modell am 2026-12-15 aus `models/` entfernt |
+| molecular-tumor-board | [#83](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/83) | VIOLATION (`soundness`)  — Modell am 2026-12-15 aus `models/` entfernt |
 | treatment | [#84](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/84) | INCONCLUSIVE |
 | palliative-care | [#85](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/85) | INCONCLUSIVE |
 | aftercare | [#86](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/86) | INCONCLUSIVE |

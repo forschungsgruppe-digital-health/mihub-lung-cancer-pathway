@@ -106,6 +106,10 @@ NCT Dresden in the predecessor project MiHUBx and is added as a project model un
 `models/lung-cancer-study-inclusion-pathway` (maintainer statement 2026-12-14: publishable under the licence
 of the other models).
 
+### Amendment 2026-12-15 — Adopted models removed from `models/`
+
+**Decision 2026-12-15 (maintainer, Marcel Susky):** the three sub-pathways that were adopted from the upstream work and not refined in MiHUB — `lung-cancer-patient-consultation-pathway`, `lung-cancer-tumor-board-pathway` (both derived from the CraNE template with Interop Council steps) and `lung-cancer-molecular-tumor-board-pathway` (file-level copy of the Interop Council sub-journey via the CraNE import) — are removed from `models/` on `dev` and `main`. `models/` now holds the overarching pathway and the sub-pathways modelled or refined in the project. No model called the three removed models. Their last state (release 0.7.0-rc.2, also in the Zenodo deposit of that version) is kept on the branch `archive/adopted-models-0.7.0-rc.2` for later use. The unchanged Interop Council originals stay in `sources/interop-council/` (Decision 1). The removal was carried out AI-assisted on explicit maintainer instruction (`AGENTS.md`, exception for model changes).
+
 ## Consequences
 
 - Provenance statements become verifiable against a fixed copy; the comparison "derived model vs.
