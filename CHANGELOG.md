@@ -1,5 +1,66 @@
 # Changelog
 
+## [0.7.0-rc.1](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/compare/v0.6.3-rc.1...v0.7.0-rc.1) (2026-12-15)
+
+
+### ⚠ BREAKING CHANGES
+
+* **aftercare:** control flow, activities, lanes and end events of the aftercare sub-pathway changed.
+* **palliative-care:** elements of the palliative-care model removed.
+* **overarching:** structure, element ids and process id of the overarching model changed.
+
+### Pathway changes
+
+* **aftercare:** revised aftercare sub-pathway with interval-based and symptom-oriented aftercare ([4638519](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/463851932bf875398cc69f927023da5024247f71)), closes [#86](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/86)
+* **diagnostic:** process ids and uniform gender-neutral role terms (CONVENTIONS § 4.3) ([450c884](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/450c884c3a6a3c3076095602ca119ec3ea57b69e))
+* **models:** English labels for all twelve models (AI-based translation) ([560bbbd](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/560bbbd7852565e7391cbcfc89019f73550b06cc))
+* **models:** English labels for all twelve models (AI-based translation); German is authoritative ([c73ec80](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/c73ec80af1fbfc485d0f486f57a60ae1cbfb401d))
+* **models:** process ids and process names in the sub-pathways ([36266e6](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/36266e681ce0bb735cb04f3d23bb39ba6b7eadb9))
+* **models:** process ids Process_lung-cancer-&lt;phase&gt;-pathway and process names in the sub-pathways ([d06aa6c](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/d06aa6cd1ed3e7b24bb391adf72cc21d268b8431))
+* **models:** refined sub-pathways into dev; uniform gender-neutral role terms ([ec08083](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/ec080838bdd5c6f0f53c64c8da450dba5ca797f4))
+* **models:** uniform gender-neutral role terms (CONVENTIONS § 4.3) in overarching, aftercare and palliative-care; docs for the refined models ([f7e1427](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/f7e1427c4c66c810b09e0d84cd82f2a15c5d653a))
+* **overarching:** call activity for the clinical study targets the MASTER study-inclusion pathway ([699b627](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/699b627f8a671ede0f10878efba80da6c3a61a75))
+* **overarching:** working version of 2026-12-14 ([#143](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/143)) ([a9d219e](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/a9d219e03a1d75cb8c4048dd6652140a5aaf7651))
+* **palliative-care:** state of the Pathway Modeler of 2026-12-14 ([d464860](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/d4648602f112ba914b1856dd2b718caf141d21c6))
+* **study-inclusion:** add MASTER study-inclusion pathway; add Interop Council source files ([1e55ffc](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/1e55ffccd3e59d455ed15f740b034419c76450df))
+* **study-inclusion:** add MASTER study-inclusion pathway; add Interop Council source files (ADR-0006) ([14ee7a0](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/14ee7a04fc8a483e67bf03058a01de787d77f205))
+* **study-inclusion:** translate group labels, align i18n attributes with the modeler; accept ADR-0006 ([43b1b56](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/43b1b56fdb6a3a0010d5234d61acadd40fc18590))
+* **tools:** check declared alternative entry routes in the soundness run ([37fb567](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/37fb567d125f94e368aa8689011e329370fbc5d1))
+* **tools:** check declared alternative entry routes in the soundness run ([b9979d7](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/b9979d7d4fada63fe54de6cb944fff654694a5fa))
+* **treatment-planning:** process ids and uniform gender-neutral role terms (CONVENTIONS § 4.3) ([241bbe6](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/241bbe640984b094e4674cbe761fc42121f79d65))
+* **treatment:** process ids and uniform gender-neutral role terms (CONVENTIONS § 4.3) ([23021d8](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/23021d89edb3b8f4878ed9f9d067df5f8bb826fe))
+
+
+### Corrections
+
+* **aftercare:** declare German as the document language (xml:lang="de" on definitions) ([ca9e46a](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/ca9e46aac67110eb7c65d9f55e0be120dc59baa0))
+* **models:** replace two leftover German texts in English entries (aftercare, diagnostic) ([8761736](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/876173687e6893d8eb3125326eadb258d3306afb))
+* **overarching:** standard size 100x80 for all activities ([cd1d972](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/cd1d9720f29976f3435f05347975c0c03d4d6c62))
+* **overarching:** standard size 100x80 for all activities ([232973b](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/232973bdb325b25165992aff6150777b17b24398))
+* **overarching:** standard width for the supportive-care activity ([378ce00](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/378ce00f125a466c6a8c77334e6f6116e73aefd7))
+* **treatment-planning:** return path to diagnostics in the patient pool; repair SVG file endings ([b42364c](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/b42364ce4bdafa9877e7dc93c482d06b0a5e9356))
+* **treatment-planning:** return path to diagnostics in the patient pool; repair SVG file endings ([4102a9f](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/4102a9f885350b1e364d8df20ef23c9c735d9fda))
+
+
+### Documentation & governance
+
+* **aftercare:** record the CI soundness result (INCONCLUSIVE, timer event) in the acceptance record ([acea48e](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/acea48e3e7e69e3af6866e8382110eeb95596b71))
+* **conventions:** § 4.3 spelling of roles and persons ([a334120](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/a3341202cad8afdeaa57fe819b558a452ccba714))
+* **conventions:** § 4.3 spelling of roles and persons (gender-neutral, function instead of person) ([f5fed62](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/f5fed627db1a48139c2aa128b60a926ea2056622))
+* **governance:** initial-entry acceptance record — soundness obligation justified, model unchanged ([#89](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/89), option A) ([b70bc87](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/b70bc877c6df91b57f60a026fa4de9091c7a7526))
+* **governance:** instrument v0.4.0 (procedure and evidence, § 3a); acceptance records and skeletons ([#144](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/144)) ([e1b2340](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/e1b2340b6cde704fb2010641d5a56c9a213b1fc7))
+* **governance:** instrument v0.4.0 (procedure and evidence) and acceptance records ([#144](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/144)) ([b8d571d](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/b8d571da8c982a36c3c5649d8e224442d04c0126))
+* **governance:** record the documented acceptance of screening and initial-entry ([#144](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/144)) ([26b9b75](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/26b9b7523a11e8c05ac6cfa08412937ba0d53905))
+* **governance:** S3 and Onkopedia guidelines as general basis; participants are MiHUB project partners ([910d8a0](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/910d8a0a7e8fc0303d41cbe716b206e35a71f7b2))
+* **governance:** screening acceptance record — soundness obligation justified per entry route ([06aae1b](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/06aae1b924edb3d556f464ea24f68bab92ddd961))
+* list the study-inclusion model in the root README; refine its German labels ([b18ce76](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/b18ce769f60022ee3df0cb7d30b9cbb20e1d83db))
+* **overarching:** record AI assistance for the working version in AI_USAGE.md ([e842ade](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/e842ade62c760b4f6cb9f02c2d59c9c65ae360af))
+* **palliative-care:** state the bpmnlint error count precisely in the model inventory ([875f2f9](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/875f2f9190b64e1098731f57c8b9ae821a70f7f7))
+* refresh release metadata and governance docs before 0.7.0-rc.1 ([347b346](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/347b346b8fa3bdb2c8cc40be0d5271a10343b361))
+* refresh release metadata and governance docs before 0.7.0-rc.1 ([b58eb3f](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/b58eb3fd1bcb9543b8ed72047e47b919f3b9ce5e))
+* **sources:** add provenance scaffold for unchanged Interop Council BPMNs (ADR-0006) ([d8e0d1b](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/d8e0d1b20246c53fd665d7264e674a5318d7cc33))
+* **sources:** link the CraNE documents without storing files (no licence published) ([3c0fc4e](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/3c0fc4ecbf2a299875a7f0621317f62a09b3bc4a))
+
 ## [0.6.3-rc.1](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/compare/v0.6.2-rc.1...v0.6.3-rc.1) (2026-11-16)
 
 
