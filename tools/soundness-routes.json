@@ -1,0 +1,9 @@
+{
+  "models/lung-cancer-screening-pathway.bpmn": {
+    "decision": "Alternative entry routes, one per case (maintainer decision 2026-12-15).",
+    "routes": [
+      { "label": "Eigeninitiative der versicherten Person", "start": "Event_1hd295c" },
+      { "label": "Aufforderung durch die Praxis", "start": "Event_1uilxb6" }
+    ]
+  }
+}

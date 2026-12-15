@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bpmn:definitions xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" xmlns:cp="http://www.helict.de/bpmn4cp" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" xmlns:camunda="http://camunda.org/schema/1.0/bpmn" xmlns:modeler="http://camunda.org/schema/modeler/1.0" id="Definitions_1" targetNamespace="http://bpmn.io/schema/bpmn" exporter="Camunda Web Modeler" exporterVersion="a6952c8" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.2.0" camunda:diagramRelationId="8f6a5808-ba20-4af2-a6fe-1c5c782e86b6" xml:lang="de">
   <bpmn:collaboration id="Collaboration_1e2foqa">
-    <bpmn:participant id="Participant_0phwomt" name="Molekulares Tumorboard (MTB)" processRef="Process_e2faa7c4-7c7e-4408-82ce-89d081ca8a1b">
+    <bpmn:participant id="Participant_0phwomt" name="Molekulares Tumorboard (MTB)" processRef="Process_lung-cancer-molecular-tumor-board-pathway">
       <bpmn:extensionElements>
         <i18n:translation xml:lang="en">Molecular Tumorboard (MTB) - Lung Cancer</i18n:translation>
         <i18n:translation xml:lang="de">Molekulares Tumorboard (MTB)</i18n:translation>
@@ -61,7 +61,7 @@ aller genetischen Tests, die dem zuweisenden Leistungserbringer vorliegen [LC So
     </bpmn:textAnnotation>
     <bpmn:association id="Association_0uxqf6y" sourceRef="Activity_1phtl9y" targetRef="TextAnnotation_0ckkl82" />
   </bpmn:collaboration>
-  <bpmn:process id="Process_e2faa7c4-7c7e-4408-82ce-89d081ca8a1b" isExecutable="false">
+  <bpmn:process id="Process_lung-cancer-molecular-tumor-board-pathway" name="Lungenkrebs Teilpfad Molekulares Tumorboard" isExecutable="false">
     <bpmn:startEvent id="StartEvent_1" name="Bestimmte Patienten mit fortgeschrittenen Krebserkrankungen&#10;und Patienten mit besonderen genetischen Konstellationen">
       <bpmn:extensionElements>
         <i18n:translation xml:lang="en">certain patients with advanced cancers and patients with
@@ -167,63 +167,30 @@ humangenetischen/molekularpathologischen Analyse</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_00acios</bpmn:incoming>
     </bpmn:endEvent>
-    <cp:qualityIndicator id="QualityIndicator_17fkpb1" name="#2 prätherapeutisches TB/MTB-Meeting" dataObjectRef="DataObject_1yvxnfd">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#2 pretherapeutic TB/MTB meeting</i18n:translation>
-        <i18n:translation xml:lang="de">#2 prätherapeutisches TB/MTB-Meeting</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="ratio" numerator="Patienten des Denominators, die im prätherapeutischen TB/MTB-Meeting vorgestellt wurden" denumerator="alle LC-Patienten mit Erstdiagnose Lungenkrebs">
-        <bpmn:extensionElements>
-          <i18n:translation target="@numerator" xml:lang="en">patients of the denominator presented
-            in the pretherapeutic TB/MTB meeting</i18n:translation>
-          <i18n:translation target="@numerator" xml:lang="de">Patienten des Denominators, die im
-            prätherapeutischen TB/MTB-Meeting vorgestellt wurden</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="en">all LC patients with first diagnosis
-            of Lung Cancer</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="de">alle LC-Patienten mit Erstdiagnose
-            Lungenkrebs</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
     <bpmn:dataObject id="DataObject_1yvxnfd" />
-    <cp:qualityIndicator id="QualityIndicator_1jvrzkg" name="#18&#10;          &#39;Zugang zu klinischen Studien und Forschungsstudien" dataObjectRef="DataObject_01lkryh">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">#18
-          'clinical trials and research study access</i18n:translation>
-        <i18n:translation xml:lang="de">#18
-          'Zugang zu klinischen Studien und Forschungsstudien</i18n:translation>
-      </bpmn:extensionElements>
-      <cp:qIDefinition type="ratio" numerator="Anzahl der Patienten mit Lungenkrebs, die in eine interventionelle klinische Studie oder translationale Forschung eingeschlossen sind." denumerator="Alle Patienten mit Lungenkrebs">
-        <bpmn:extensionElements>
-          <i18n:translation target="@numerator" xml:lang="en">Number of patients with Lung Cancer
-            enrolled in an interventional clinical trial or translational research.</i18n:translation>
-          <i18n:translation target="@numerator" xml:lang="de">Anzahl der Patienten mit Lungenkrebs,
-            die in eine interventionelle klinische Studie oder translationale Forschung
-            eingeschlossen sind.</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="en">All patients with lung cancer</i18n:translation>
-          <i18n:translation target="@denumerator" xml:lang="de">Alle Patienten mit Lungenkrebs</i18n:translation>
-        </bpmn:extensionElements>
-      </cp:qIDefinition>
-    </cp:qualityIndicator>
     <bpmn:dataObject id="DataObject_01lkryh" />
     <bpmn:task id="Activity_1s1obtx" name="Humangenetische Aufklärung">
       <bpmn:extensionElements>
         <i18n:translation xml:lang="de">Humangenetische Aufklärung</i18n:translation>
+        <i18n:translation xml:lang="en">Human genetic counselling</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:task>
     <bpmn:task id="Activity_11na49y" name="Vorbereitung des Patienten/ Falls">
       <bpmn:extensionElements>
         <i18n:translation xml:lang="de">Vorbereitung des Patienten/ Falls</i18n:translation>
+        <i18n:translation xml:lang="en">Preparation of the patient / case</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:task>
     <bpmn:task id="Activity_1tpwa8j" name="Überweisung/ Übergang Zentren/ Niedergelassene">
       <bpmn:extensionElements>
         <i18n:translation xml:lang="de">Überweisung/ Übergang Zentren/ Niedergelassene</i18n:translation>
+        <i18n:translation xml:lang="en">Referral / transition to centres / office-based physicians</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:task>
     <bpmn:task id="Activity_1kyvkmk" name="Befundübermittlung">
       <bpmn:extensionElements>
         <i18n:translation xml:lang="de">Befundübermittlung</i18n:translation>
+        <i18n:translation xml:lang="en">Transmission of findings</i18n:translation>
       </bpmn:extensionElements>
     </bpmn:task>
     <bpmn:textAnnotation id="TextAnnotation_0rm75di">
@@ -300,6 +267,43 @@ humangenetischen/molekularpathologischen Analyse</i18n:translation>
     <bpmn:association id="Association_1pctzl9" sourceRef="Event_0cokjfx" targetRef="TextAnnotation_116k17m" />
     <bpmn:association id="Association_0yxrote" sourceRef="Event_0cokjfx" targetRef="QualityIndicator_17fkpb1" />
     <bpmn:association id="Association_0r978rr" sourceRef="Event_0cokjfx" targetRef="QualityIndicator_1jvrzkg" />
+    <cp:qualityIndicator id="QualityIndicator_17fkpb1" name="#2 prätherapeutisches TB/MTB-Meeting" dataObjectRef="DataObject_1yvxnfd">
+      <bpmn:extensionElements>
+        <i18n:translation xml:lang="en">#2 pretherapeutic TB/MTB meeting</i18n:translation>
+        <i18n:translation xml:lang="de">#2 prätherapeutisches TB/MTB-Meeting</i18n:translation>
+      </bpmn:extensionElements>
+      <cp:qIDefinition type="ratio" numerator="Patienten des Denominators, die im prätherapeutischen TB/MTB-Meeting vorgestellt wurden" denumerator="alle LC-Patienten mit Erstdiagnose Lungenkrebs">
+        <bpmn:extensionElements>
+          <i18n:translation target="@numerator" xml:lang="en">patients of the denominator presented
+            in the pretherapeutic TB/MTB meeting</i18n:translation>
+          <i18n:translation target="@numerator" xml:lang="de">Patienten des Denominators, die im
+            prätherapeutischen TB/MTB-Meeting vorgestellt wurden</i18n:translation>
+          <i18n:translation target="@denumerator" xml:lang="en">all LC patients with first diagnosis
+            of Lung Cancer</i18n:translation>
+          <i18n:translation target="@denumerator" xml:lang="de">alle LC-Patienten mit Erstdiagnose
+            Lungenkrebs</i18n:translation>
+        </bpmn:extensionElements>
+      </cp:qIDefinition>
+    </cp:qualityIndicator>
+    <cp:qualityIndicator id="QualityIndicator_1jvrzkg" name="#18&#10;          &#39;Zugang zu klinischen Studien und Forschungsstudien" dataObjectRef="DataObject_01lkryh">
+      <bpmn:extensionElements>
+        <i18n:translation xml:lang="en">#18
+          'clinical trials and research study access</i18n:translation>
+        <i18n:translation xml:lang="de">#18
+          'Zugang zu klinischen Studien und Forschungsstudien</i18n:translation>
+      </bpmn:extensionElements>
+      <cp:qIDefinition type="ratio" numerator="Anzahl der Patienten mit Lungenkrebs, die in eine interventionelle klinische Studie oder translationale Forschung eingeschlossen sind." denumerator="Alle Patienten mit Lungenkrebs">
+        <bpmn:extensionElements>
+          <i18n:translation target="@numerator" xml:lang="en">Number of patients with Lung Cancer
+            enrolled in an interventional clinical trial or translational research.</i18n:translation>
+          <i18n:translation target="@numerator" xml:lang="de">Anzahl der Patienten mit Lungenkrebs,
+            die in eine interventionelle klinische Studie oder translationale Forschung
+            eingeschlossen sind.</i18n:translation>
+          <i18n:translation target="@denumerator" xml:lang="en">All patients with lung cancer</i18n:translation>
+          <i18n:translation target="@denumerator" xml:lang="de">Alle Patienten mit Lungenkrebs</i18n:translation>
+        </bpmn:extensionElements>
+      </cp:qIDefinition>
+    </cp:qualityIndicator>
   </bpmn:process>
   <bpmn:category id="Category_0nb44in">
     <bpmn:categoryValue id="CategoryValue_0k3p2j8" value="Molekulare Diagnostik">

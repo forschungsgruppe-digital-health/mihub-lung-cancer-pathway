@@ -4,6 +4,7 @@
  *
  * Rules:
  *   1. Every `.bpmn` model lives under `models/` (no stray models at the repo root).
+ *      Exception: `sources/` — unchanged upstream source files, not project models (ADR-0006).
  *   2. Model files match `lung-cancer-<phase>-pathway.{bpmn,svg}` (kebab-case; `<phase>`
  *      is one or more lowercase-alphanumeric segments). No status/version/date in the
  *      filename — versioning is git's job (version.txt, tags, CHANGELOG). A `<phase>` that
@@ -36,7 +37,9 @@ const PHASE_RE = /^lung-cancer-(.+)-pathway\.(bpmn|svg)$/;
 /** A version / status / date segment inside `<phase>` (segments are `-`-separated). */
 const VERSION_STATUS_RE =
   /(^|-)(v\d+|final|draft|wip|old|new|copy|backup|workshop\d*|\d{4}-\d{2}-\d{2}|\d{6,8})(-|$)/;
-const EXCLUDE = new Set(['node_modules', '.git', 'dist', 'coverage']);
+// `sources/` holds unchanged third-party source files kept for provenance only (ADR-0006):
+// they are not project models, keep their publisher's names and are exempt from rule 1.
+const EXCLUDE = new Set(['node_modules', '.git', 'dist', 'coverage', 'sources']);
 
 /** Every file below `dir`, as paths relative to the repo root. */
 function walk(dir, acc = []) {

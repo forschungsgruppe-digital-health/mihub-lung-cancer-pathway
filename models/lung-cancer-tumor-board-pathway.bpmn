@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bpmn:definitions xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" xmlns:cp="http://www.helict.de/bpmn4cp" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" xmlns:camunda="http://camunda.org/schema/1.0/bpmn" xmlns:modeler="http://camunda.org/schema/modeler/1.0" id="Definitions_1" targetNamespace="http://bpmn.io/schema/bpmn" exporter="Camunda Web Modeler" exporterVersion="a6952c8" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.2.0" camunda:diagramRelationId="8f6a5808-ba20-4af2-a6fe-1c5c782e86b6" xml:lang="de">
   <bpmn:collaboration id="Collaboration_00djj31">
-    <bpmn:participant id="Participant_1qylwsq" name="Tumorboard (TB)" processRef="Process_e2faa7c4-7c7e-4408-82ce-89d081ca8a1b">
+    <bpmn:participant id="Participant_1qylwsq" name="Tumorboard (TB)" processRef="Process_lung-cancer-tumor-board-pathway">
       <bpmn:extensionElements>
         <i18n:translation xml:lang="en">Standard Tumor Board (TB) - Lung Cancer</i18n:translation>
         <i18n:translation xml:lang="de">Tumorboard (TB)</i18n:translation>
@@ -101,7 +101,7 @@
     </bpmn:textAnnotation>
     <bpmn:association id="Association_1vslqwx" associationDirection="None" sourceRef="StartEvent_1" targetRef="TextAnnotation_0cqjbdt" />
   </bpmn:collaboration>
-  <bpmn:process id="Process_e2faa7c4-7c7e-4408-82ce-89d081ca8a1b" isExecutable="false">
+  <bpmn:process id="Process_lung-cancer-tumor-board-pathway" name="Lungenkrebs Teilpfad Tumorboard" isExecutable="false">
     <bpmn:startEvent id="StartEvent_1" name="Therapeutische oder diagnostische&#10;          Fragestellung für den Patienten">
       <bpmn:extensionElements>
         <i18n:translation xml:lang="en">therapeutic or diagnostic question for the
@@ -163,6 +163,54 @@
       <bpmn:incoming>Flow_0bepz2w</bpmn:incoming>
       <bpmn:outgoing>Flow_00acios</bpmn:outgoing>
     </bpmn:task>
+    <bpmn:dataObject id="DataObject_106899o" />
+    <bpmn:dataObject id="DataObject_1kej7en" />
+    <bpmn:dataObjectReference id="DataObjectReference_1h9sxia" name="Tumorboard-Protokoll inkl. interdisziplinärem&#10;          Behandlungsplan [LC SoS 1.2.3.F/H], Teilnehmerliste&#10;          [LC SoS 1.2.3.B]" dataObjectRef="DataObject_144eanx">
+      <bpmn:extensionElements>
+        <i18n:translation xml:lang="en">tumour board minutes incl. interdisciplinary treatment plan
+          [LC SoS 1.2.3.F/H], list of participants
+          [LC SoS 1.2.3.B]</i18n:translation>
+        <i18n:translation xml:lang="en">tumour board minutes incl. interdisciplinary
+          treatment plan [LC SoS 1.2.3.F/H], list of participants
+          [LC SoS 1.2.3.B]</i18n:translation>
+        <i18n:translation xml:lang="de">Tumorboard-Protokoll inkl. interdisziplinärem
+          Behandlungsplan [LC SoS 1.2.3.F/H], Teilnehmerliste
+          [LC SoS 1.2.3.B]</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:dataObjectReference>
+    <bpmn:dataObject id="DataObject_144eanx" isCollection="true" />
+    <bpmn:task id="Activity_0yme8s3" name="Durchführung">
+      <bpmn:extensionElements>
+        <i18n:translation xml:lang="de">Durchführung</i18n:translation>
+        <i18n:translation xml:lang="en">Conduct of the meeting</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:task>
+    <bpmn:task id="Activity_0k6eg9w" name="Beschlussfassung und Protokollierung">
+      <bpmn:extensionElements>
+        <i18n:translation xml:lang="de">Beschlussfassung und Protokollierung</i18n:translation>
+        <i18n:translation xml:lang="en">Decision and minutes</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:task>
+    <bpmn:task id="Activity_1gux0yr" name="Angemeldete Patienten/ Fälle sichten">
+      <bpmn:extensionElements>
+        <i18n:translation xml:lang="de">Angemeldete Patienten/ Fälle sichten</i18n:translation>
+        <i18n:translation xml:lang="en">Review registered patients / cases</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:task>
+    <bpmn:task id="Activity_09vqotg" name="PACS Bilder einlesen">
+      <bpmn:extensionElements>
+        <i18n:translation xml:lang="de">PACS Bilder einlesen</i18n:translation>
+        <i18n:translation xml:lang="en">Load PACS images</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:task>
+    <bpmn:task id="Activity_07zzmzl" name="Fachabteilungen einladen">
+      <bpmn:extensionElements>
+        <i18n:translation xml:lang="de">Fachabteilungen einladen</i18n:translation>
+        <i18n:translation xml:lang="en">Invite specialist departments</i18n:translation>
+      </bpmn:extensionElements>
+    </bpmn:task>
+    <bpmn:association id="Association_0l6qj0j" sourceRef="Event_1gjnvno" targetRef="QualityIndicator_031h1lz" />
+    <bpmn:association id="Association_03umb1u" sourceRef="Event_1gjnvno" targetRef="QualityIndicator_0o1cc2x" />
     <cp:qualityIndicator id="QualityIndicator_031h1lz" name="#18&#10;          Zugang zu klinischen Studien und Forschungsstudien" dataObjectRef="DataObject_106899o">
       <bpmn:extensionElements>
         <i18n:translation xml:lang="en">#18
@@ -182,7 +230,6 @@
         </bpmn:extensionElements>
       </cp:qIDefinition>
     </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_106899o" />
     <cp:qualityIndicator id="QualityIndicator_0o1cc2x" name="#2 prätherapeutisches TB/MTB-Meeting" dataObjectRef="DataObject_1kej7en">
       <bpmn:extensionElements>
         <i18n:translation xml:lang="en">#2 pretherapeutic TB/MTB meeting</i18n:translation>
@@ -201,48 +248,6 @@
         </bpmn:extensionElements>
       </cp:qIDefinition>
     </cp:qualityIndicator>
-    <bpmn:dataObject id="DataObject_1kej7en" />
-    <bpmn:dataObjectReference id="DataObjectReference_1h9sxia" name="Tumorboard-Protokoll inkl. interdisziplinärem&#10;          Behandlungsplan [LC SoS 1.2.3.F/H], Teilnehmerliste&#10;          [LC SoS 1.2.3.B]" dataObjectRef="DataObject_144eanx">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="en">tumour board minutes incl. interdisciplinary treatment plan
-          [LC SoS 1.2.3.F/H], list of participants
-          [LC SoS 1.2.3.B]</i18n:translation>
-        <i18n:translation xml:lang="en">tumour board minutes incl. interdisciplinary
-          treatment plan [LC SoS 1.2.3.F/H], list of participants
-          [LC SoS 1.2.3.B]</i18n:translation>
-        <i18n:translation xml:lang="de">Tumorboard-Protokoll inkl. interdisziplinärem
-          Behandlungsplan [LC SoS 1.2.3.F/H], Teilnehmerliste
-          [LC SoS 1.2.3.B]</i18n:translation>
-      </bpmn:extensionElements>
-    </bpmn:dataObjectReference>
-    <bpmn:dataObject id="DataObject_144eanx" isCollection="true" />
-    <bpmn:task id="Activity_0yme8s3" name="Durchführung">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="de">Durchführung</i18n:translation>
-      </bpmn:extensionElements>
-    </bpmn:task>
-    <bpmn:task id="Activity_0k6eg9w" name="Beschlussfassung und Protokollierung">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="de">Beschlussfassung und Protokollierung</i18n:translation>
-      </bpmn:extensionElements>
-    </bpmn:task>
-    <bpmn:task id="Activity_1gux0yr" name="Angemeldete Patienten/ Fälle sichten">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="de">Angemeldete Patienten/ Fälle sichten</i18n:translation>
-      </bpmn:extensionElements>
-    </bpmn:task>
-    <bpmn:task id="Activity_09vqotg" name="PACS Bilder einlesen">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="de">PACS Bilder einlesen</i18n:translation>
-      </bpmn:extensionElements>
-    </bpmn:task>
-    <bpmn:task id="Activity_07zzmzl" name="Fachabteilungen einladen">
-      <bpmn:extensionElements>
-        <i18n:translation xml:lang="de">Fachabteilungen einladen</i18n:translation>
-      </bpmn:extensionElements>
-    </bpmn:task>
-    <bpmn:association id="Association_0l6qj0j" sourceRef="Event_1gjnvno" targetRef="QualityIndicator_031h1lz" />
-    <bpmn:association id="Association_03umb1u" sourceRef="Event_1gjnvno" targetRef="QualityIndicator_0o1cc2x" />
   </bpmn:process>
   <bpmndi:BPMNDiagram id="BPMNDiagram_1">
     <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Collaboration_00djj31">

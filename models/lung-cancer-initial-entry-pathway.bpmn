@@ -1,141 +1,167 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bpmn2:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn2="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" id="sample-diagram" targetNamespace="http://bpmn.io/schema/bpmn" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd">
   <bpmn2:collaboration id="Collaboration_1gq917d">
-    <bpmn2:participant id="Participant_18lf0ly" name="Überweisende / Allgemeinmedizin / Pulmologie/ Niedergelassene" processRef="Process_0decs29">
+    <bpmn2:participant id="Participant_18lf0ly" name="Überweisende / Allgemeinmedizin / Pulmologie/ Niedergelassene" processRef="Process_lung-cancer-initial-entry-pathway_referrer">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Überweisende / Allgemeinmedizin / Pulmologie/ Niedergelassene</i18n:translation>
+        <i18n:translation lang="en">Referring physicians / general medicine / pneumology / office-based practices</i18n:translation>
+        <i18n:translation lang="de">Überweisende / Allgemeinmedizin / Pulmologie/ Niedergelassene</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:participant>
-    <bpmn2:participant id="Participant_0q88qct" name="Radiologie" processRef="Process_118gy0y">
+    <bpmn2:participant id="Participant_0q88qct" name="Radiologie" processRef="Process_lung-cancer-initial-entry-pathway_radiology">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Radiologie</i18n:translation>
+        <i18n:translation lang="en">Radiology</i18n:translation>
+        <i18n:translation lang="de">Radiologie</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:participant>
-    <bpmn2:participant id="Participant_0dx5hyc" name="Patient:in" processRef="Process_1">
+    <bpmn2:participant id="Participant_0dx5hyc" name="Patient:in" processRef="Process_lung-cancer-initial-entry-pathway">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Patient:in</i18n:translation>
+        <i18n:translation lang="en">patient</i18n:translation>
+        <i18n:translation lang="de">Patient:in</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:participant>
     <bpmn2:messageFlow id="Flow_0zi9fwz" name="Rückmeldung unauffällig" sourceRef="Activity_1vxu103" targetRef="Event_18dhto9">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rückmeldung unauffällig</i18n:translation>
+        <i18n:translation lang="en">Feedback: unremarkable</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung unauffällig</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:messageFlow id="Flow_0ape8ke" name="Rückmeldung keine Diagnostik möglich" sourceRef="Event_0p8a4u4" targetRef="Event_18dhto9">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rückmeldung keine Diagnostik möglich</i18n:translation>
+        <i18n:translation lang="en">Feedback: no diagnostics possible</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung keine Diagnostik möglich</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:messageFlow id="Flow_17ein55" name="Rückmeldung Abklärung nicht erforderlich" sourceRef="Event_10zfw8b" targetRef="Event_18dhto9">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rückmeldung Abklärung nicht erforderlich</i18n:translation>
+        <i18n:translation lang="en">Feedback: work-up not required</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung Abklärung nicht erforderlich</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:messageFlow id="Flow_1cmmlg0" name="Rückmeldung Entlassung aus Kontrolle" sourceRef="Activity_1hgoagp" targetRef="Event_18dhto9">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rückmeldung Entlassung aus Kontrolle</i18n:translation>
+        <i18n:translation lang="en">Feedback: discharge from follow-up</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung Entlassung aus Kontrolle</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:messageFlow id="Flow_1v8fvoz" name="Empfehlung" sourceRef="Activity_0cqhior" targetRef="Event_18dhto9">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Empfehlung</i18n:translation>
+        <i18n:translation lang="en">Recommendation</i18n:translation>
+        <i18n:translation lang="de">Empfehlung</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:messageFlow id="Flow_0h2uv3p" name="Zufallsbefund" sourceRef="Activity_1ty9itk" targetRef="Event_1oidkac">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Zufallsbefund</i18n:translation>
+        <i18n:translation lang="en">Incidental finding</i18n:translation>
+        <i18n:translation lang="de">Zufallsbefund</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:messageFlow id="Flow_15fylb7" name="Rückmeldung unauffällig" sourceRef="Activity_0f6eqtv" targetRef="Event_18dhto9">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rückmeldung unauffällig</i18n:translation>
+        <i18n:translation lang="en">Feedback: unremarkable</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung unauffällig</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:messageFlow id="Flow_0tde74y" name="Überweisung, Befunde" sourceRef="Activity_1ty95ns" targetRef="Event_0asx17v">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Überweisung, Befunde</i18n:translation>
+        <i18n:translation lang="en">Referral, findings</i18n:translation>
+        <i18n:translation lang="de">Überweisung, Befunde</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:messageFlow id="Flow_16a0sf9" name="Rückmeldung" sourceRef="Activity_05vaiqf" targetRef="Event_0ymh30y">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rückmeldung</i18n:translation>
+        <i18n:translation lang="en">Feedback</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:messageFlow id="Flow_1rxgz6r" name="Anfrage zum Termin" sourceRef="Activity_0sa0zjr" targetRef="Event_06p0i5e">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Anfrage zum Termin</i18n:translation>
+        <i18n:translation lang="en">Appointment request</i18n:translation>
+        <i18n:translation lang="de">Anfrage zum Termin</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:messageFlow id="Flow_0m3avm4" name="Überweisung" sourceRef="Activity_0wyhje1" targetRef="Event_19xgx92">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Überweisung</i18n:translation>
+        <i18n:translation lang="en">referral</i18n:translation>
+        <i18n:translation lang="de">Überweisung</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:messageFlow id="Flow_1qniwzl" name="Überweisung" sourceRef="Activity_1ttprm0" targetRef="Event_0m6ynjc">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Überweisung</i18n:translation>
+        <i18n:translation lang="en">referral</i18n:translation>
+        <i18n:translation lang="de">Überweisung</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:messageFlow id="Flow_01uwpgj" name="Zufallsbefund" sourceRef="Activity_176a627" targetRef="Event_05d77mb">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Zufallsbefund</i18n:translation>
+        <i18n:translation lang="en">Incidental finding</i18n:translation>
+        <i18n:translation lang="de">Zufallsbefund</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:messageFlow id="Flow_1emlpkd" name="Befundgespräch" sourceRef="Activity_0067ntm" targetRef="Participant_0dx5hyc">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Befundgespräch</i18n:translation>
+        <i18n:translation lang="en">Discussion of findings</i18n:translation>
+        <i18n:translation lang="de">Befundgespräch</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:messageFlow id="Flow_1gp447k" name="Befundgespräch" sourceRef="Activity_1htndl9" targetRef="Participant_0dx5hyc">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Befundgespräch</i18n:translation>
+        <i18n:translation lang="en">Discussion of findings</i18n:translation>
+        <i18n:translation lang="de">Befundgespräch</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:messageFlow>
     <bpmn2:textAnnotation id="TextAnnotation_0ep49bv">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">posterior-anterior + seitlich (Empf. 6.3)</i18n:translation>
+        <i18n:translation target="@text" lang="en">posterior-anterior + lateral (Rec. 6.3)</i18n:translation>
+        <i18n:translation target="@text" lang="de">posterior-anterior + seitlich (Empf. 6.3)</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>posterior-anterior + seitlich (Empf. 6.3)</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_0da80wq">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">BB inkl. Differenzialblutbild, Elektrolyte, Leber- und Nierenwerte (inkl. Krea/eGFR), Gerinnung. Ergänzend je nach Klinik/AZ zur Differenzialdiagnostik (z. B. CRP/BSG) (S3-LL 6.2)</i18n:translation>
+        <i18n:translation target="@text" lang="en">Blood count incl. differential, electrolytes, liver and kidney values (incl. creatinine/eGFR), coagulation. Additionally, depending on clinical picture/general condition, for differential diagnosis (e.g. CRP/ESR) (S3 guideline 6.2)</i18n:translation>
+        <i18n:translation target="@text" lang="de">BB inkl. Differenzialblutbild, Elektrolyte, Leber- und Nierenwerte (inkl. Krea/eGFR), Gerinnung. Ergänzend je nach Klinik/AZ zur Differenzialdiagnostik (z. B. CRP/BSG) (S3-LL 6.2)</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>BB inkl. Differenzialblutbild, Elektrolyte, Leber- und Nierenwerte (inkl. Krea/eGFR), Gerinnung. Ergänzend je nach Klinik/AZ zur Differenzialdiagnostik (z. B. CRP/BSG) (S3-LL 6.2)</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_1o4lb3n">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">Raucher-/Berufs-/ Familienanamnese, ECOG, Karnofsky Index (EK 6.1)</i18n:translation>
+        <i18n:translation target="@text" lang="en">Smoking/occupational/family history, ECOG, Karnofsky index (EK 6.1)</i18n:translation>
+        <i18n:translation target="@text" lang="de">Raucher-/Berufs-/ Familienanamnese, ECOG, Karnofsky Index (EK 6.1)</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Raucher-/Berufs-/ Familienanamnese, ECOG, Karnofsky Index (EK 6.1)</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_0e6lg4x">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">Voraufnahmen-Vergleich (Empf. 6.28) und Malignitäts-Wahrscheinlichkeit (Empf. 6.29/6.30)</i18n:translation>
+        <i18n:translation target="@text" lang="en">Comparison with previous images (Rec. 6.28) and probability of malignancy (Rec. 6.29/6.30)</i18n:translation>
+        <i18n:translation target="@text" lang="de">Voraufnahmen-Vergleich (Empf. 6.28) und Malignitäts-Wahrscheinlichkeit (Empf. 6.29/6.30)</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Voraufnahmen-Vergleich (Empf. 6.28) und Malignitäts-Wahrscheinlichkeit (Empf. 6.29/6.30)</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_1uhqyxk">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">Rundherd-Management (Größen-/Zeitschwellen, CT-Verlaufskontrollen) nach S3-LL Kap. 6.4 gilt formal für inzidentelle Rundherde (außerhalb der Früherkennung; Schwellen i. A. an British Thoracic Society 2015). Klar malignitätsverdächtige Befunde (symptomatisch bzw. ≥ 8 mm / hohes Risiko) gehen direkt in die pathologische Sicherung/Überweisung (EK 6.37).</i18n:translation>
+        <i18n:translation target="@text" lang="en">Nodule management (size/time thresholds, CT follow-ups) according to S3 guideline ch. 6.4 formally applies to incidental nodules (outside early detection; thresholds generally based on British Thoracic Society 2015). Findings clearly suspicious of malignancy (symptomatic or ≥ 8 mm / high risk) go directly to pathological confirmation/referral (EK 6.37).</i18n:translation>
+        <i18n:translation target="@text" lang="de">Rundherd-Management (Größen-/Zeitschwellen, CT-Verlaufskontrollen) nach S3-LL Kap. 6.4 gilt formal für inzidentelle Rundherde (außerhalb der Früherkennung; Schwellen i. A. an British Thoracic Society 2015). Klar malignitätsverdächtige Befunde (symptomatisch bzw. ≥ 8 mm / hohes Risiko) gehen direkt in die pathologische Sicherung/Überweisung (EK 6.37).</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Rundherd-Management (Größen-/Zeitschwellen, CT-Verlaufskontrollen) nach S3-LL Kap. 6.4 gilt formal für inzidentelle Rundherde (außerhalb der Früherkennung; Schwellen i. A. an British Thoracic Society 2015). Klar malignitätsverdächtige Befunde (symptomatisch bzw. ≥ 8 mm / hohes Risiko) gehen direkt in die pathologische Sicherung/Überweisung (EK 6.37).</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_0pdazv6">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">Auch bei unauffälligem Röntgen: bei klinischem Hochrisiko (z. B. Hämoptyse, &gt; 40 J., Raucher/COPD) weiterführende Diagnostik (CT-Thorax / Bronchoskopie) veranlassen. Röntgen-Sensitivität nur ~77–80 % (S3-LL 6.1.2 / 6.3.1).</i18n:translation>
+        <i18n:translation target="@text" lang="en">Even with an unremarkable X-ray: in case of high clinical risk (e.g. haemoptysis, &gt; 40 years, smoker/COPD) order further diagnostics (chest CT / bronchoscopy). X-ray sensitivity only ~77–80 % (S3 guideline 6.1.2 / 6.3.1).</i18n:translation>
+        <i18n:translation target="@text" lang="de">Auch bei unauffälligem Röntgen: bei klinischem Hochrisiko (z. B. Hämoptyse, &gt; 40 J., Raucher/COPD) weiterführende Diagnostik (CT-Thorax / Bronchoskopie) veranlassen. Röntgen-Sensitivität nur ~77–80 % (S3-LL 6.1.2 / 6.3.1).</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Auch bei unauffälligem Röntgen: bei klinischem Hochrisiko (z. B. Hämoptyse, &gt; 40 J., Raucher/COPD) weiterführende Diagnostik (CT-Thorax / Bronchoskopie) veranlassen. Röntgen-Sensitivität nur ~77–80 % (S3-LL 6.1.2 / 6.3.1).</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_0qlv8ad">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">CT nur bei Verdacht und absehbarer Therapieoption (EK 6.4)</i18n:translation>
+        <i18n:translation target="@text" lang="en">CT only if suspected and a therapy option is foreseeable (EK 6.4)</i18n:translation>
+        <i18n:translation target="@text" lang="de">CT nur bei Verdacht und absehbarer Therapieoption (EK 6.4)</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>CT nur bei Verdacht und absehbarer Therapieoption (EK 6.4)</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_0qkhxne">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">Falls keine tumorgerichtete Abklärung:  weiterhin symptomatische/supportive Versorgung beim Hausarzt (EK 6.31)</i18n:translation>
+        <i18n:translation target="@text" lang="en">If no tumour-directed work-up: continued symptomatic/supportive care by the general practice (EK 6.31)</i18n:translation>
+        <i18n:translation target="@text" lang="de">Falls keine tumorgerichtete Abklärung: weiterhin symptomatische/supportive Versorgung beim Hausarzt (EK 6.31)</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Falls keine tumorgerichtete Abklärung:  weiterhin symptomatische/supportive Versorgung beim Hausarzt (EK 6.31)</bpmn2:text>
     </bpmn2:textAnnotation>
@@ -144,7 +170,8 @@
     <bpmn2:association id="Association_0kkf8sl" associationDirection="None" sourceRef="Activity_1p2a6bi" targetRef="TextAnnotation_1o4lb3n" />
     <bpmn2:textAnnotation id="TextAnnotation_1a13idv">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">Auch bei unauffälligem Röntgen: bei klinischem Hochrisiko (z. B. Hämoptyse, &gt; 40 J., Raucher/COPD) weiterführende Diagnostik (CT-Thorax / Bronchoskopie) veranlassen. Röntgen-Sensitivität nur ~77–80 % (S3-LL 6.1.2 / 6.3.1).</i18n:translation>
+        <i18n:translation target="@text" lang="en">Even with an unremarkable X-ray: in case of high clinical risk (e.g. haemoptysis, &gt; 40 years, smoker/COPD) order further diagnostics (chest CT / bronchoscopy). X-ray sensitivity only ~77–80 % (S3 guideline 6.1.2 / 6.3.1).</i18n:translation>
+        <i18n:translation target="@text" lang="de">Auch bei unauffälligem Röntgen: bei klinischem Hochrisiko (z. B. Hämoptyse, &gt; 40 J., Raucher/COPD) weiterführende Diagnostik (CT-Thorax / Bronchoskopie) veranlassen. Röntgen-Sensitivität nur ~77–80 % (S3-LL 6.1.2 / 6.3.1).</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Auch bei unauffälligem Röntgen: bei klinischem Hochrisiko (z. B. Hämoptyse, &gt; 40 J., Raucher/COPD) weiterführende Diagnostik (CT-Thorax / Bronchoskopie) veranlassen. Röntgen-Sensitivität nur ~77–80 % (S3-LL 6.1.2 / 6.3.1).</bpmn2:text>
     </bpmn2:textAnnotation>
@@ -152,27 +179,30 @@
     <bpmn2:association id="Association_1rcmxrl" associationDirection="None" sourceRef="TextAnnotation_1a13idv" targetRef="Activity_1vxu103" />
     <bpmn2:textAnnotation id="TextAnnotation_19cabbu">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">Verschiedene Diagnosen möglich (u. U. hier keine MiHUB-/ Lungenkrebs- relevanz)</i18n:translation>
+        <i18n:translation target="@text" lang="en">Various diagnoses possible (possibly not relevant to MiHUB / lung cancer here)</i18n:translation>
+        <i18n:translation target="@text" lang="de">Verschiedene Diagnosen möglich (u. U. hier keine MiHUB-/ Lungenkrebs- relevanz)</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Verschiedene Diagnosen möglich (u. U. hier keine MiHUB-/ Lungenkrebs- relevanz)</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_0czjt3t">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">Bei Lungenkrebsrisiko und Empfehlung zur Teilnahme an jährlichem Screening, hier Erinnerung bei AMED einpflegen</i18n:translation>
+        <i18n:translation target="@text" lang="en">In case of lung cancer risk and recommendation to take part in annual screening, enter a reminder with the occupational physician here</i18n:translation>
+        <i18n:translation target="@text" lang="de">Bei Lungenkrebsrisiko und Empfehlung zur Teilnahme an jährlichem Screening, hier Erinnerung bei AMED einpflegen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Bei Lungenkrebsrisiko und Empfehlung zur Teilnahme an jährlichem Screening, hier Erinnerung bei AMED einpflegen</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_08z8gi4">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">Bei sehr akutem Zustand direkt Überweisung ins Zentrum</i18n:translation>
+        <i18n:translation target="@text" lang="en">In a very acute condition, direct referral to the centre</i18n:translation>
+        <i18n:translation target="@text" lang="de">Bei sehr akutem Zustand direkt Überweisung ins Zentrum</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Bei sehr akutem Zustand direkt Überweisung ins Zentrum</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:association id="Association_030a4p0" associationDirection="None" sourceRef="Event_19xgx92" targetRef="TextAnnotation_08z8gi4" />
     <bpmn2:textAnnotation id="TextAnnotation_128c58t">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">Praxis: suspekter Befund → Empfehlung CT an Hausarzt → Gespräch mit Pat. → neue Überweisung CT
-Direkte CT-Veranlassung durch Radiologie: vorher Gespräch mit Pat. erforderlich</i18n:translation>
+        <i18n:translation target="@text" lang="en">In practice: suspicious finding → CT recommendation to general practice → discussion with patient → new referral for CT. Direct ordering of CT by radiology: prior discussion with patient required</i18n:translation>
+        <i18n:translation target="@text" lang="de">Praxis: suspekter Befund → Empfehlung CT an Hausarzt → Gespräch mit Pat. → neue Überweisung CT Direkte CT-Veranlassung durch Radiologie: vorher Gespräch mit Pat. erforderlich</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Praxis: suspekter Befund → Empfehlung CT an Hausarzt → Gespräch mit Pat. → neue Überweisung CT
 Direkte CT-Veranlassung durch Radiologie: vorher Gespräch mit Pat. erforderlich</bpmn2:text>
@@ -184,15 +214,16 @@ Direkte CT-Veranlassung durch Radiologie: vorher Gespräch mit Pat. erforderlich
     <bpmn2:association id="Association_1lg2aib" associationDirection="None" sourceRef="Activity_1snw1y2" targetRef="TextAnnotation_0e6lg4x" />
     <bpmn2:textAnnotation id="TextAnnotation_0xhuuix">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">Radiologie oder Überweiser</i18n:translation>
+        <i18n:translation target="@text" lang="en">Radiology or referrer</i18n:translation>
+        <i18n:translation target="@text" lang="de">Radiologie oder Überweiser</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Radiologie oder Überweiser</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:association id="Association_0hs5afj" associationDirection="None" sourceRef="Activity_0067ntm" targetRef="TextAnnotation_0xhuuix" />
     <bpmn2:textAnnotation id="TextAnnotation_0epfrrf">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="en">Grundsatz: Jeder Befund wird Pat. und Überweiser mitgeteilt und besprochen. Pat. kann jeden Schritt ablehnen, auch Verlaufskontrollen.
-Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</i18n:translation>
+        <i18n:translation target="@text" lang="en">Principle: every finding is communicated to and discussed with patient and referrer. The patient can decline any step, including follow-ups. For clarity, modelled only at central points.</i18n:translation>
+        <i18n:translation target="@text" lang="de">Grundsatz: Jeder Befund wird Pat. und Überweiser mitgeteilt und besprochen. Pat. kann jeden Schritt ablehnen, auch Verlaufskontrollen. Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Grundsatz: Jeder Befund wird Pat. und Überweiser mitgeteilt und besprochen. Pat. kann jeden Schritt ablehnen, auch Verlaufskontrollen.
 Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
@@ -201,14 +232,15 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
     <bpmn2:association id="Association_1szcvtm" associationDirection="None" sourceRef="Activity_05vaiqf" targetRef="TextAnnotation_0czjt3t" />
     <bpmn2:association id="Association_1qg0mq7" associationDirection="None" sourceRef="Gateway_1rj76cy" targetRef="TextAnnotation_0pdazv6" />
   </bpmn2:collaboration>
-  <bpmn2:process id="Process_0decs29">
+  <bpmn2:process id="Process_lung-cancer-initial-entry-pathway_referrer">
     <bpmn2:sequenceFlow id="Flow_0ij0ein" sourceRef="Activity_0wyhje1" targetRef="Gateway_0anjn4t" />
     <bpmn2:sequenceFlow id="Flow_0fqmc8w" sourceRef="Event_05d77mb" targetRef="Activity_1ty9itk" />
     <bpmn2:sequenceFlow id="Flow_1sefj6f" sourceRef="Gateway_0anjn4t" targetRef="Event_18dhto9" />
     <bpmn2:sequenceFlow id="Flow_1242hxs" sourceRef="Activity_1ty9itk" targetRef="Gateway_0anjn4t" />
     <bpmn2:task id="Activity_1p2a6bi" name="Anamnese &#38; körperl. Untersuchung durchführen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Anamnese &amp; körperl. Untersuchung durchführen</i18n:translation>
+        <i18n:translation lang="en">Take medical history &amp; perform physical examination</i18n:translation>
+        <i18n:translation lang="de">Anamnese &amp; körperl. Untersuchung durchführen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1pwt0b9</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0vueix4</bpmn2:outgoing>
@@ -218,7 +250,8 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
     </bpmn2:task>
     <bpmn2:task id="Activity_0k0i0gr" name="Basislabor veranlassen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Basislabor veranlassen</i18n:translation>
+        <i18n:translation lang="en">Order basic laboratory tests</i18n:translation>
+        <i18n:translation lang="de">Basislabor veranlassen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0vueix4</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1qk8te8</bpmn2:outgoing>
@@ -228,14 +261,16 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
     </bpmn2:task>
     <bpmn2:task id="Activity_0wyhje1" name="Röntgen-Thorax veranlassen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Röntgen-Thorax veranlassen</i18n:translation>
+        <i18n:translation lang="en">Order chest X-ray</i18n:translation>
+        <i18n:translation lang="de">Röntgen-Thorax veranlassen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1qk8te8</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0ij0ein</bpmn2:outgoing>
     </bpmn2:task>
     <bpmn2:startEvent id="Event_06p0i5e" name="Anfrage von Patient:in mit Symptomen erhalten">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Anfrage von Patient:in mit Symptomen erhalten</i18n:translation>
+        <i18n:translation lang="en">Request from patient with symptoms received</i18n:translation>
+        <i18n:translation lang="de">Anfrage von Patient:in mit Symptomen erhalten</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:outgoing>Flow_1pwt0b9</bpmn2:outgoing>
       <bpmn2:messageEventDefinition id="MessageEventDefinition_170guyy" />
@@ -253,33 +288,38 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
     </bpmn2:exclusiveGateway>
     <bpmn2:task id="Activity_1ty9itk" name="Abklärung des Rundherds veranlassen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Abklärung des Rundherds veranlassen</i18n:translation>
+        <i18n:translation lang="en">Order work-up of pulmonary nodule</i18n:translation>
+        <i18n:translation lang="de">Abklärung des Rundherds veranlassen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0fqmc8w</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1242hxs</bpmn2:outgoing>
     </bpmn2:task>
     <bpmn2:startEvent id="Event_05d77mb" name="Zufallsbefund- Meldung erhalten">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Zufallsbefund- Meldung erhalten</i18n:translation>
+        <i18n:translation lang="en">Notification of incidental finding received</i18n:translation>
+        <i18n:translation lang="de">Zufallsbefund- Meldung erhalten</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:outgoing>Flow_0fqmc8w</bpmn2:outgoing>
       <bpmn2:messageEventDefinition id="MessageEventDefinition_02rni4a" />
     </bpmn2:startEvent>
     <bpmn2:dataObjectReference id="DataObjectReference_0ixaunr" name="Anamnesebogen" dataObjectRef="DataObject_1mng2k6">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Anamnesebogen</i18n:translation>
+        <i18n:translation lang="en">Medical history form</i18n:translation>
+        <i18n:translation lang="de">Anamnesebogen</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_1mng2k6" />
     <bpmn2:dataObjectReference id="DataObjectReference_0g575hh" name="Laborbefund" dataObjectRef="DataObject_017zxnm">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Laborbefund</i18n:translation>
+        <i18n:translation lang="en">Laboratory report</i18n:translation>
+        <i18n:translation lang="de">Laborbefund</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_017zxnm" />
     <bpmn2:intermediateCatchEvent id="Event_18dhto9" name="Befund / Rückmeldung erhalten">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Befund / Rückmeldung erhalten</i18n:translation>
+        <i18n:translation lang="en">Findings / feedback received</i18n:translation>
+        <i18n:translation lang="de">Befund / Rückmeldung erhalten</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1sefj6f</bpmn2:incoming>
       <bpmn2:outgoing>Flow_095q4eu</bpmn2:outgoing>
@@ -289,7 +329,8 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
     <bpmn2:sequenceFlow id="Flow_09j3o6h" sourceRef="Activity_1htndl9" targetRef="Gateway_1rj76cy" />
     <bpmn2:exclusiveGateway id="Gateway_1rj76cy" name="Überweisung erforderlich und gewünscht?">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Überweisung erforderlich und gewünscht?</i18n:translation>
+        <i18n:translation lang="en">Referral required and desired?</i18n:translation>
+        <i18n:translation lang="de">Überweisung erforderlich und gewünscht?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_09j3o6h</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0g8mj6b</bpmn2:outgoing>
@@ -297,7 +338,8 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
     </bpmn2:exclusiveGateway>
     <bpmn2:task id="Activity_1ty95ns" name="Befunde und Überweisung übermitteln">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Befunde und Überweisung übermitteln</i18n:translation>
+        <i18n:translation lang="en">Transmit findings and referral</i18n:translation>
+        <i18n:translation lang="de">Befunde und Überweisung übermitteln</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0g8mj6b</bpmn2:incoming>
       <bpmn2:outgoing>Flow_03wsrhs</bpmn2:outgoing>
@@ -313,13 +355,15 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
     </bpmn2:task>
     <bpmn2:dataObjectReference id="DataObjectReference_1d9xepu" name="Befunde (Anamnese, Labor, Radiologie, Medikationsplan)" dataObjectRef="DataObject_0be3cpq">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Befunde (Anamnese, Labor, Radiologie, Medikationsplan)</i18n:translation>
+        <i18n:translation lang="en">findings (medical history, laboratory, radiology, medication plan)</i18n:translation>
+        <i18n:translation lang="de">Befunde (Anamnese, Labor, Radiologie, Medikationsplan)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_0be3cpq" isCollection="true" />
     <bpmn2:dataObjectReference id="DataObjectReference_0994jjf" name="Überweisung" dataObjectRef="DataObject_0n99j2s">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Überweisung</i18n:translation>
+        <i18n:translation lang="en">referral</i18n:translation>
+        <i18n:translation lang="de">Überweisung</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_0n99j2s" />
@@ -330,7 +374,8 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
     </bpmn2:exclusiveGateway>
     <bpmn2:task id="Activity_05vaiqf" name="Rückmeldung weiterleiten">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rückmeldung weiterleiten</i18n:translation>
+        <i18n:translation lang="en">Forward feedback</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung weiterleiten</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_11al191</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1x4914z</bpmn2:outgoing>
@@ -342,18 +387,21 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
     </bpmn2:task>
     <bpmn2:dataObjectReference id="DataObjectReference_1ks2p84" name="Rückmeldung" dataObjectRef="DataObject_096atar">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rückmeldung</i18n:translation>
+        <i18n:translation lang="en">Feedback</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_096atar" />
     <bpmn2:sequenceFlow id="Flow_11al191" name="nein" sourceRef="Gateway_1rj76cy" targetRef="Activity_05vaiqf">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">nein</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0g8mj6b" name="ja" sourceRef="Gateway_1rj76cy" targetRef="Activity_1ty95ns">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">ja</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_03wsrhs" sourceRef="Activity_1ty95ns" targetRef="Gateway_13cd87v" />
@@ -361,19 +409,21 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
     <bpmn2:sequenceFlow id="Flow_01trcwo" sourceRef="Gateway_13cd87v" targetRef="Event_1e2ie7t" />
     <bpmn2:task id="Activity_1htndl9" name="Befund / Rückmeldung mit Pat. besprechen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Befund / Rückmeldung mit Pat. besprechen</i18n:translation>
+        <i18n:translation lang="en">Discuss findings / feedback with patient</i18n:translation>
+        <i18n:translation lang="de">Befund / Rückmeldung mit Pat. besprechen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_095q4eu</bpmn2:incoming>
       <bpmn2:outgoing>Flow_09j3o6h</bpmn2:outgoing>
     </bpmn2:task>
     <bpmn2:endEvent id="Event_1e2ie7t" name="Abklärung abgeschlossen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Abklärung abgeschlossen</i18n:translation>
+        <i18n:translation lang="en">Work-up completed</i18n:translation>
+        <i18n:translation lang="de">Abklärung abgeschlossen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_01trcwo</bpmn2:incoming>
     </bpmn2:endEvent>
   </bpmn2:process>
-  <bpmn2:process id="Process_118gy0y">
+  <bpmn2:process id="Process_lung-cancer-initial-entry-pathway_radiology">
     <bpmn2:laneSet id="LaneSet_1bjddmj" />
     <bpmn2:sequenceFlow id="Flow_098aojk" sourceRef="Activity_1xo270x" targetRef="Activity_1sb446l" />
     <bpmn2:sequenceFlow id="Flow_1tr7c7q" sourceRef="Event_0m6ynjc" targetRef="Activity_1xo270x" />
@@ -382,76 +432,88 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
     <bpmn2:sequenceFlow id="Flow_1adr6w0" sourceRef="Gateway_0lawy3n" targetRef="Activity_1snw1y2" />
     <bpmn2:sequenceFlow id="Flow_1vpjrj4" name="nein" sourceRef="Gateway_157abif" targetRef="Event_0p8a4u4">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">nein</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0fw4zoq" name="ja" sourceRef="Gateway_157abif" targetRef="Gateway_1volm8e">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">ja</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_1k3vh59" sourceRef="Activity_1snw1y2" targetRef="Activity_0067ntm" />
     <bpmn2:sequenceFlow id="Flow_0d1yjg3" name="ja" sourceRef="Gateway_00o6f2o" targetRef="Activity_11tz00x">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">ja</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_1bejxpk" name="nein" sourceRef="Gateway_00o6f2o" targetRef="Activity_1vxu103">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">nein</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_1ig6hww" sourceRef="Activity_05a73d3" targetRef="Gateway_00o6f2o" />
     <bpmn2:sequenceFlow id="Flow_07wed6y" sourceRef="Activity_1vxu103" targetRef="Event_159bo86" />
     <bpmn2:sequenceFlow id="Flow_0627a4c" name="ja" sourceRef="Gateway_03tc0de" targetRef="Gateway_0lawy3n">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">ja</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_07310im" sourceRef="Activity_11tz00x" targetRef="Gateway_03tc0de" />
     <bpmn2:sequenceFlow id="Flow_1ud7f1q" sourceRef="Activity_0f6eqtv" targetRef="Event_0hpzrdv" />
     <bpmn2:sequenceFlow id="Flow_0g4i30j" name="nein" sourceRef="Gateway_03tc0de" targetRef="Activity_0f6eqtv">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">nein</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:startEvent id="Event_1oidkac" name="Rundherd als Zufallsbefund bei Bildgebung aus anderer Indikation erhalten">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rundherd als Zufallsbefund bei Bildgebung aus anderer Indikation erhalten</i18n:translation>
+        <i18n:translation lang="en">Pulmonary nodule received as incidental finding in imaging for another indication</i18n:translation>
+        <i18n:translation lang="de">Rundherd als Zufallsbefund bei Bildgebung aus anderer Indikation erhalten</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:outgoing>Flow_139hezo</bpmn2:outgoing>
       <bpmn2:messageEventDefinition id="MessageEventDefinition_0gj9pgf" />
     </bpmn2:startEvent>
     <bpmn2:startEvent id="Event_0m6ynjc" name="Überweisung erhalten">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Überweisung erhalten</i18n:translation>
+        <i18n:translation lang="en">Referral received</i18n:translation>
+        <i18n:translation lang="de">Überweisung erhalten</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:outgoing>Flow_1tr7c7q</bpmn2:outgoing>
       <bpmn2:messageEventDefinition id="MessageEventDefinition_0mlxrm0" />
     </bpmn2:startEvent>
     <bpmn2:task id="Activity_1sb446l" name="Röntgen Thorax durchführen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Röntgen Thorax durchführen</i18n:translation>
+        <i18n:translation lang="en">Perform chest X-ray</i18n:translation>
+        <i18n:translation lang="de">Röntgen Thorax durchführen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_098aojk</bpmn2:incoming>
       <bpmn2:outgoing>Flow_08mcjy7</bpmn2:outgoing>
     </bpmn2:task>
     <bpmn2:task id="Activity_1xo270x" name="Rechtfertigende Indikation (§83 StrlSchG) stellen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rechtfertigende Indikation (§83 StrlSchG) stellen</i18n:translation>
+        <i18n:translation lang="en">Establish justifying indication (§83 StrlSchG)</i18n:translation>
+        <i18n:translation lang="de">Rechtfertigende Indikation (§83 StrlSchG) stellen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1tr7c7q</bpmn2:incoming>
       <bpmn2:outgoing>Flow_098aojk</bpmn2:outgoing>
     </bpmn2:task>
     <bpmn2:dataObjectReference id="DataObjectReference_01m5wx2" name="Röntgenbefund" dataObjectRef="DataObject_18ec9fr">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Röntgenbefund</i18n:translation>
+        <i18n:translation lang="en">X-ray report</i18n:translation>
+        <i18n:translation lang="de">Röntgenbefund</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_18ec9fr" />
     <bpmn2:task id="Activity_05a73d3" name="Befund erstellen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Befund erstellen</i18n:translation>
+        <i18n:translation lang="en">Prepare report</i18n:translation>
+        <i18n:translation lang="de">Befund erstellen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_08mcjy7</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1ig6hww</bpmn2:outgoing>
@@ -461,7 +523,8 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
     </bpmn2:task>
     <bpmn2:exclusiveGateway id="Gateway_0lawy3n" name="Rundherd vorhanden">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rundherd vorhanden</i18n:translation>
+        <i18n:translation lang="en">Pulmonary nodule present</i18n:translation>
+        <i18n:translation lang="de">Rundherd vorhanden</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0627a4c</bpmn2:incoming>
       <bpmn2:incoming>Flow_139hezo</bpmn2:incoming>
@@ -469,8 +532,8 @@ Aus Gründen der Übersicht nur an zentralen Stellen modelliert.</bpmn2:text>
     </bpmn2:exclusiveGateway>
     <bpmn2:task id="Activity_11tz00x" name="CT  durchführen&#10;Thorax + Oberbauch (EK 6.4)">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">CT  durchführen
-Thorax + Oberbauch (EK 6.4)</i18n:translation>
+        <i18n:translation lang="en">Perform CT of thorax + upper abdomen (EK 6.4)</i18n:translation>
+        <i18n:translation lang="de">CT durchführen Thorax + Oberbauch (EK 6.4)</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0d1yjg3</bpmn2:incoming>
       <bpmn2:outgoing>Flow_07310im</bpmn2:outgoing>
@@ -480,7 +543,8 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:task>
     <bpmn2:task id="Activity_1vxu103" name="Rückmeldung &#34;unauffällig&#34; an Hausarzt übermitteln">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rückmeldung "unauffällig" an Hausarzt übermitteln</i18n:translation>
+        <i18n:translation lang="en">Transmit feedback "unremarkable" to general practice</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung "unauffällig" an Hausarzt übermitteln</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1bejxpk</bpmn2:incoming>
       <bpmn2:outgoing>Flow_07wed6y</bpmn2:outgoing>
@@ -492,7 +556,8 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:task>
     <bpmn2:exclusiveGateway id="Gateway_00o6f2o" name="Auffälliger Befund?">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Auffälliger Befund?</i18n:translation>
+        <i18n:translation lang="en">Abnormal finding?</i18n:translation>
+        <i18n:translation lang="de">Auffälliger Befund?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1ig6hww</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1bejxpk</bpmn2:outgoing>
@@ -500,13 +565,15 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:exclusiveGateway>
     <bpmn2:dataObjectReference id="DataObjectReference_140ry3g" name="Röntgenbefund" dataObjectRef="DataObject_10rc1mv">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Röntgenbefund</i18n:translation>
+        <i18n:translation lang="en">X-ray report</i18n:translation>
+        <i18n:translation lang="de">Röntgenbefund</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_10rc1mv" />
     <bpmn2:exclusiveGateway id="Gateway_03tc0de" name="Rundherd vorhanden?">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rundherd vorhanden?</i18n:translation>
+        <i18n:translation lang="en">Pulmonary nodule present?</i18n:translation>
+        <i18n:translation lang="de">Rundherd vorhanden?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_07310im</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0g4i30j</bpmn2:outgoing>
@@ -514,28 +581,32 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:exclusiveGateway>
     <bpmn2:dataObjectReference id="DataObjectReference_07c02km" name="CT Befund" dataObjectRef="DataObject_04isjic">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">CT Befund</i18n:translation>
+        <i18n:translation lang="en">CT report</i18n:translation>
+        <i18n:translation lang="de">CT Befund</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_04isjic" />
     <bpmn2:sequenceFlow id="Flow_11d0zn7" sourceRef="Activity_0067ntm" targetRef="Gateway_157abif" />
     <bpmn2:endEvent id="Event_0p8a4u4" name="Keine Diagnostik AZ-bedingt gesendet / Patient lehnt Abklärung ab">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Keine Diagnostik AZ-bedingt gesendet / Patient lehnt Abklärung ab</i18n:translation>
+        <i18n:translation lang="en">"No diagnostics due to general condition" sent / patient declines work-up</i18n:translation>
+        <i18n:translation lang="de">Keine Diagnostik AZ-bedingt gesendet / Patient lehnt Abklärung ab</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1vpjrj4</bpmn2:incoming>
       <bpmn2:messageEventDefinition id="MessageEventDefinition_1yg6446" />
     </bpmn2:endEvent>
     <bpmn2:endEvent id="Event_10zfw8b" name="Abklärung nicht erforderlich gesendet">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Abklärung nicht erforderlich gesendet</i18n:translation>
+        <i18n:translation lang="en">"Work-up not required" sent</i18n:translation>
+        <i18n:translation lang="de">Abklärung nicht erforderlich gesendet</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_08nyp69</bpmn2:incoming>
       <bpmn2:messageEventDefinition id="MessageEventDefinition_0khq35j" />
     </bpmn2:endEvent>
     <bpmn2:exclusiveGateway id="Gateway_1volm8e" name="Rundherdgröße/ Risiko?">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rundherdgröße/ Risiko?</i18n:translation>
+        <i18n:translation lang="en">Nodule size / risk?</i18n:translation>
+        <i18n:translation lang="de">Rundherdgröße/ Risiko?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0fw4zoq</bpmn2:incoming>
       <bpmn2:outgoing>Flow_04klyxx</bpmn2:outgoing>
@@ -549,14 +620,16 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:exclusiveGateway>
     <bpmn2:task id="Activity_07tpu7l" name="Pathologische Diagnose-sicherung  festlegen (EK 6.37)">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Pathologische Diagnose-sicherung  festlegen (EK 6.37)</i18n:translation>
+        <i18n:translation lang="en">Determine pathological confirmation of diagnosis (EK 6.37)</i18n:translation>
+        <i18n:translation lang="de">Pathologische Diagnose-sicherung festlegen (EK 6.37)</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0trh29i</bpmn2:incoming>
       <bpmn2:outgoing>Flow_08nwn4x</bpmn2:outgoing>
     </bpmn2:task>
     <bpmn2:task id="Activity_0cqhior" name="Empfehlung Pneumologie / Zentrum ausstellen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Empfehlung Pneumologie / Zentrum ausstellen</i18n:translation>
+        <i18n:translation lang="en">Issue recommendation for pneumology / centre</i18n:translation>
+        <i18n:translation lang="de">Empfehlung Pneumologie / Zentrum ausstellen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_08nwn4x</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0mjx60s</bpmn2:outgoing>
@@ -566,20 +639,23 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:task>
     <bpmn2:dataObjectReference id="DataObjectReference_0x7xzu2" name="Empfehlung" dataObjectRef="DataObject_1g8ool3">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Empfehlung</i18n:translation>
+        <i18n:translation lang="en">Recommendation</i18n:translation>
+        <i18n:translation lang="de">Empfehlung</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_1g8ool3" />
     <bpmn2:task id="Activity_1flc187" name="CT-Verlaufs-kontrollen (3/6-12 bzw. 18-24 Monate) veranlassen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">CT-Verlaufs-kontrollen (3/6-12 bzw. 18-24 Monate) veranlassen</i18n:translation>
+        <i18n:translation lang="en">Order CT follow-ups (3/6-12 or 18-24 months)</i18n:translation>
+        <i18n:translation lang="de">CT-Verlaufs-kontrollen (3/6-12 bzw. 18-24 Monate) veranlassen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0p6su8u</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1t9jcjq</bpmn2:outgoing>
     </bpmn2:task>
     <bpmn2:exclusiveGateway id="Gateway_0zozacf" name="Wachstum?">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Wachstum?</i18n:translation>
+        <i18n:translation lang="en">Growth?</i18n:translation>
+        <i18n:translation lang="de">Wachstum?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1t9jcjq</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1kn946q</bpmn2:outgoing>
@@ -587,35 +663,41 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:exclusiveGateway>
     <bpmn2:task id="Activity_1hgoagp" name="Aus Kontrolle entlassen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Aus Kontrolle entlassen</i18n:translation>
+        <i18n:translation lang="en">Discharge from follow-up</i18n:translation>
+        <i18n:translation lang="de">Aus Kontrolle entlassen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1kn946q</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1fdz97w</bpmn2:outgoing>
     </bpmn2:task>
     <bpmn2:endEvent id="Event_01i1z7w" name="Kontrolle beendet">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Kontrolle beendet</i18n:translation>
+        <i18n:translation lang="en">Follow-up ended</i18n:translation>
+        <i18n:translation lang="de">Kontrolle beendet</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1fdz97w</bpmn2:incoming>
     </bpmn2:endEvent>
     <bpmn2:sequenceFlow id="Flow_08nyp69" name="&#60;5 mm" sourceRef="Gateway_1volm8e" targetRef="Event_10zfw8b">
       <bpmn2:extensionElements>
         <i18n:translation lang="en">&lt;5 mm</i18n:translation>
+        <i18n:translation lang="de">&lt;5 mm</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_04klyxx" name="&#62;= 8 mm /hohes Risiko" sourceRef="Gateway_1volm8e" targetRef="Gateway_1xcbq9y">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">&gt;= 8 mm /hohes Risiko</i18n:translation>
+        <i18n:translation lang="en">&gt;= 8 mm / high risk</i18n:translation>
+        <i18n:translation lang="de">&gt;= 8 mm /hohes Risiko</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0p6su8u" name="5-8 mm" sourceRef="Gateway_1volm8e" targetRef="Activity_1flc187">
       <bpmn2:extensionElements>
         <i18n:translation lang="en">5-8 mm</i18n:translation>
+        <i18n:translation lang="de">5-8 mm</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0f9srzp" name="progredient" sourceRef="Gateway_0zozacf" targetRef="Gateway_1xcbq9y">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">progredient</i18n:translation>
+        <i18n:translation lang="en">progressive</i18n:translation>
+        <i18n:translation lang="de">progredient</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0trh29i" sourceRef="Gateway_1xcbq9y" targetRef="Activity_07tpu7l" />
@@ -624,19 +706,22 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn2:sequenceFlow id="Flow_1t9jcjq" sourceRef="Activity_1flc187" targetRef="Gateway_0zozacf" />
     <bpmn2:sequenceFlow id="Flow_1kn946q" name="stabil" sourceRef="Gateway_0zozacf" targetRef="Activity_1hgoagp">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">stabil</i18n:translation>
+        <i18n:translation lang="en">stable</i18n:translation>
+        <i18n:translation lang="de">stabil</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_1fdz97w" sourceRef="Activity_1hgoagp" targetRef="Event_01i1z7w" />
     <bpmn2:endEvent id="Event_0hpzrdv" name="Abklärung abgeschlossen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Abklärung abgeschlossen</i18n:translation>
+        <i18n:translation lang="en">Work-up completed</i18n:translation>
+        <i18n:translation lang="de">Abklärung abgeschlossen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1ud7f1q</bpmn2:incoming>
     </bpmn2:endEvent>
     <bpmn2:task id="Activity_0f6eqtv" name="Rückmeldung &#34;unauffällig&#34; an Hausarzt übermitteln">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rückmeldung "unauffällig" an Hausarzt übermitteln</i18n:translation>
+        <i18n:translation lang="en">Transmit feedback "unremarkable" to general practice</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung "unauffällig" an Hausarzt übermitteln</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0g4i30j</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1ud7f1q</bpmn2:outgoing>
@@ -648,19 +733,22 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:task>
     <bpmn2:endEvent id="Event_159bo86" name="Abklärung abgeschlossen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Abklärung abgeschlossen</i18n:translation>
+        <i18n:translation lang="en">Work-up completed</i18n:translation>
+        <i18n:translation lang="de">Abklärung abgeschlossen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_07wed6y</bpmn2:incoming>
     </bpmn2:endEvent>
     <bpmn2:dataObjectReference id="DataObjectReference_1ynxhdl" name="CT Befund" dataObjectRef="DataObject_0cvl3sd">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">CT Befund</i18n:translation>
+        <i18n:translation lang="en">CT report</i18n:translation>
+        <i18n:translation lang="de">CT Befund</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_0cvl3sd" />
     <bpmn2:exclusiveGateway id="Gateway_157abif" name="Allgemein-zustand erlaubt Abklärung (EK 6.31) / Patient wünscht weitere Abklärung?">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Allgemein-zustand erlaubt Abklärung (EK 6.31) / Patient wünscht weitere Abklärung?</i18n:translation>
+        <i18n:translation lang="en">General condition permits work-up (EK 6.31) / patient wishes further work-up?</i18n:translation>
+        <i18n:translation lang="de">Allgemein-zustand erlaubt Abklärung (EK 6.31) / Patient wünscht weitere Abklärung?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_11d0zn7</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0fw4zoq</bpmn2:outgoing>
@@ -668,14 +756,16 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:exclusiveGateway>
     <bpmn2:task id="Activity_0067ntm" name="Befund mit Pat. besprechen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Befund mit Pat. besprechen</i18n:translation>
+        <i18n:translation lang="en">Discuss findings with patient</i18n:translation>
+        <i18n:translation lang="de">Befund mit Pat. besprechen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1k3vh59</bpmn2:incoming>
       <bpmn2:outgoing>Flow_11d0zn7</bpmn2:outgoing>
     </bpmn2:task>
     <bpmn2:task id="Activity_1snw1y2" name="Lungenrund-herd bewerten">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Lungenrund-herd bewerten</i18n:translation>
+        <i18n:translation lang="en">Assess pulmonary nodule</i18n:translation>
+        <i18n:translation lang="de">Lungenrund-herd bewerten</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1adr6w0</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1k3vh59</bpmn2:outgoing>
@@ -685,22 +775,25 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:task>
     <bpmn2:dataObjectReference id="DataObjectReference_0h686i5" name="Rundherd-Bewertung /Risikoeinschätzung" dataObjectRef="DataObject_0w3lh53">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rundherd-Bewertung /Risikoeinschätzung</i18n:translation>
+        <i18n:translation lang="en">Nodule assessment / risk estimate</i18n:translation>
+        <i18n:translation lang="de">Rundherd-Bewertung /Risikoeinschätzung</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:dataObjectReference>
     <bpmn2:dataObject id="DataObject_0w3lh53" />
     <bpmn2:endEvent id="Event_1iu3czl" name="Empfehlung übermittelt">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Empfehlung übermittelt</i18n:translation>
+        <i18n:translation lang="en">Recommendation transmitted</i18n:translation>
+        <i18n:translation lang="de">Empfehlung übermittelt</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0mjx60s</bpmn2:incoming>
     </bpmn2:endEvent>
     <bpmn2:association id="Association_14iqm9g" associationDirection="None" sourceRef="Gateway_157abif" targetRef="TextAnnotation_0qkhxne" />
   </bpmn2:process>
-  <bpmn2:process id="Process_1" isExecutable="false">
+  <bpmn2:process id="Process_lung-cancer-initial-entry-pathway" name="Lungenkrebs Teilpfad Initialer Einstieg" isExecutable="false">
     <bpmn2:task id="Activity_1j86qnm" name="Notaufnahme aufsuchen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Notaufnahme aufsuchen</i18n:translation>
+        <i18n:translation lang="en">Go to emergency department</i18n:translation>
+        <i18n:translation lang="de">Notaufnahme aufsuchen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0jgxdrh</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0tnz5y9</bpmn2:outgoing>
@@ -714,7 +807,8 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn2:sequenceFlow id="Flow_1hqfrzj" sourceRef="Gateway_1f49pmz" targetRef="Gateway_11xnbu6" />
     <bpmn2:intermediateCatchEvent id="Event_19xgx92" name="Überweisung erhalten">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Überweisung erhalten</i18n:translation>
+        <i18n:translation lang="en">Referral received</i18n:translation>
+        <i18n:translation lang="de">Überweisung erhalten</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0gebppq</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0f5rckp</bpmn2:outgoing>
@@ -723,7 +817,8 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn2:sequenceFlow id="Flow_0gebppq" sourceRef="Activity_0sa0zjr" targetRef="Event_19xgx92" />
     <bpmn2:task id="Activity_1ttprm0" name="Überweisung in der Radiologie vorlegen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Überweisung in der Radiologie vorlegen</i18n:translation>
+        <i18n:translation lang="en">Present referral at radiology</i18n:translation>
+        <i18n:translation lang="de">Überweisung in der Radiologie vorlegen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0f5rckp</bpmn2:incoming>
       <bpmn2:outgoing>Flow_14vcvak</bpmn2:outgoing>
@@ -732,7 +827,8 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn2:sequenceFlow id="Flow_0f5rckp" sourceRef="Event_19xgx92" targetRef="Activity_1ttprm0" />
     <bpmn2:task id="Activity_176a627" name="Zufallsbefund beim Hausarzt vorstellen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Zufallsbefund beim Hausarzt vorstellen</i18n:translation>
+        <i18n:translation lang="en">Present incidental finding to general practice</i18n:translation>
+        <i18n:translation lang="de">Zufallsbefund beim Hausarzt vorstellen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0i81i2i</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0yq6m1h</bpmn2:outgoing>
@@ -740,7 +836,8 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn2:sequenceFlow id="Flow_0yq6m1h" sourceRef="Activity_176a627" targetRef="Gateway_1f49pmz" />
     <bpmn2:startEvent id="Event_1lj2wra" name="Zufallsbefund erhalten">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Zufallsbefund erhalten</i18n:translation>
+        <i18n:translation lang="en">Incidental finding received</i18n:translation>
+        <i18n:translation lang="de">Zufallsbefund erhalten</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:outgoing>Flow_0i81i2i</bpmn2:outgoing>
       <bpmn2:messageEventDefinition id="MessageEventDefinition_152xf7w" />
@@ -748,25 +845,29 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn2:sequenceFlow id="Flow_0i81i2i" sourceRef="Event_1lj2wra" targetRef="Activity_176a627" />
     <bpmn2:sequenceFlow id="Flow_0aqfowy" name="nein" sourceRef="Gateway_1cs9nvr" targetRef="Activity_0sa0zjr">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">nein</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0jgxdrh" name="ja" sourceRef="Gateway_1cs9nvr" targetRef="Activity_1j86qnm">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">ja</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0vnqq8z" sourceRef="Event_064dlw4" targetRef="Gateway_1cs9nvr" />
     <bpmn2:task id="Activity_0sa0zjr" name="Hausärztliche Praxis kontaktieren">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Hausärztliche Praxis kontaktieren</i18n:translation>
+        <i18n:translation lang="en">Contact general practice</i18n:translation>
+        <i18n:translation lang="de">Hausärztliche Praxis kontaktieren</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0aqfowy</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0gebppq</bpmn2:outgoing>
     </bpmn2:task>
     <bpmn2:exclusiveGateway id="Gateway_1cs9nvr" name="Notfall / akute Beschwerden?">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Notfall / akute Beschwerden?</i18n:translation>
+        <i18n:translation lang="en">Emergency / acute complaints?</i18n:translation>
+        <i18n:translation lang="de">Notfall / akute Beschwerden?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0vnqq8z</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0aqfowy</bpmn2:outgoing>
@@ -774,7 +875,8 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:exclusiveGateway>
     <bpmn2:startEvent id="Event_064dlw4" name="Symptome bemerkt">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Symptome bemerkt</i18n:translation>
+        <i18n:translation lang="en">Symptoms noticed</i18n:translation>
+        <i18n:translation lang="de">Symptome bemerkt</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:outgoing>Flow_0vnqq8z</bpmn2:outgoing>
     </bpmn2:startEvent>
@@ -785,19 +887,22 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:eventBasedGateway>
     <bpmn2:endEvent id="Event_13vosun" name="Ins klinische Setting / Lungenzentrum verwiesen">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Ins klinische Setting / Lungenzentrum verwiesen</i18n:translation>
+        <i18n:translation lang="en">Referred to clinical setting / lung centre</i18n:translation>
+        <i18n:translation lang="de">Ins klinische Setting / Lungenzentrum verwiesen</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1ebn848</bpmn2:incoming>
     </bpmn2:endEvent>
     <bpmn2:endEvent id="Event_1xji28j" name="Abklärung abgeschlossen/ Versorgung zu Hause (ggf. palliativ)">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Abklärung abgeschlossen/ Versorgung zu Hause (ggf. palliativ)</i18n:translation>
+        <i18n:translation lang="en">Work-up completed / care at home (palliative where applicable)</i18n:translation>
+        <i18n:translation lang="de">Abklärung abgeschlossen/ Versorgung zu Hause (ggf. palliativ)</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0ia1qmg</bpmn2:incoming>
     </bpmn2:endEvent>
     <bpmn2:intermediateCatchEvent id="Event_0ymh30y" name="Rückmeldung erhalten">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Rückmeldung erhalten</i18n:translation>
+        <i18n:translation lang="en">Feedback received</i18n:translation>
+        <i18n:translation lang="de">Rückmeldung erhalten</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1byxitn</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1m8b62m</bpmn2:outgoing>
@@ -815,7 +920,8 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     <bpmn2:sequenceFlow id="Flow_1m8b62m" sourceRef="Event_0ymh30y" targetRef="Gateway_1g0bx33" />
     <bpmn2:intermediateCatchEvent id="Event_0asx17v" name="Überweisung/ Empfehlung erhalten">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Überweisung/ Empfehlung erhalten</i18n:translation>
+        <i18n:translation lang="en">Referral / recommendation received</i18n:translation>
+        <i18n:translation lang="de">Überweisung/ Empfehlung erhalten</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_10l2s4x</bpmn2:incoming>
       <bpmn2:outgoing>Flow_12cuwjc</bpmn2:outgoing>
@@ -823,12 +929,14 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:intermediateCatchEvent>
     <bpmn2:sequenceFlow id="Flow_1ebn848" name="ja" sourceRef="Gateway_13kpg07" targetRef="Event_13vosun">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
+        <i18n:translation lang="de">ja</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_01qepx5" name="nein" sourceRef="Gateway_13kpg07" targetRef="Gateway_1g0bx33">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
+        <i18n:translation lang="de">nein</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0ia1qmg" sourceRef="Gateway_1g0bx33" targetRef="Event_1xji28j" />
@@ -839,7 +947,8 @@ Thorax + Oberbauch (EK 6.4)</i18n:translation>
     </bpmn2:exclusiveGateway>
     <bpmn2:exclusiveGateway id="Gateway_13kpg07" name="Pat. wünscht weitere Behandlung?">
       <bpmn2:extensionElements>
-        <i18n:translation lang="en">Pat. wünscht weitere Behandlung?</i18n:translation>
+        <i18n:translation lang="en">Patient wishes further treatment?</i18n:translation>
+        <i18n:translation lang="de">Pat. wünscht weitere Behandlung?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_13u6q8t</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1ebn848</bpmn2:outgoing>

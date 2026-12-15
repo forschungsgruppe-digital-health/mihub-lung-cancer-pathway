@@ -1,48 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bpmn2:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn2="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:cp="http://www.helict.de/bpmn4cp" xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" id="sample-diagram" targetNamespace="http://bpmn.io/schema/bpmn" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd">
   <bpmn2:collaboration id="Collaboration_1a2uh21">
-    <bpmn2:participant id="Participant_0uio2ad" name="Primärbehandelnde Einrichtungen" processRef="Process_1">
+    <bpmn2:participant id="Participant_0uio2ad" name="Primärbehandelnde Einrichtungen" processRef="Process_lung-cancer-palliative-care-pathway">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Primärbehandelnde Einrichtungen</i18n:translation>
+        <i18n:translation lang="en">Primary treating facilities</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:participant>
-    <bpmn2:textAnnotation id="TextAnnotation_0i4kxeg">
-      <bpmn2:text>Entlassbericht</bpmn2:text>
-    </bpmn2:textAnnotation>
-    <bpmn2:textAnnotation id="TextAnnotation_1fdepu2">
-      <bpmn2:text>ÄNo-Bogen,
-Patientenverfügung, Versorgungsvollmacht</bpmn2:text>
-    </bpmn2:textAnnotation>
-    <bpmn2:textAnnotation id="TextAnnotation_13jqcae">
-      <bpmn2:text>Verlaufsdokumentation</bpmn2:text>
-    </bpmn2:textAnnotation>
-    <bpmn2:textAnnotation id="TextAnnotation_0gij2ee">
-      <bpmn2:text>Verlaufsdokumentation</bpmn2:text>
-    </bpmn2:textAnnotation>
-    <bpmn2:textAnnotation id="TextAnnotation_172feal">
-      <bpmn2:text>Verlaufsdokumentation</bpmn2:text>
-    </bpmn2:textAnnotation>
-    <bpmn2:textAnnotation id="TextAnnotation_0t4vgij">
-      <bpmn2:text>Verlaufsdokumentation</bpmn2:text>
-    </bpmn2:textAnnotation>
-    <bpmn2:textAnnotation id="TextAnnotation_030up9g">
-      <bpmn2:text>Verlaufsdokumentation</bpmn2:text>
-    </bpmn2:textAnnotation>
-    <bpmn2:textAnnotation id="TextAnnotation_1ajut2o">
-      <bpmn2:text>Verlaufsdokumentation</bpmn2:text>
-    </bpmn2:textAnnotation>
-    <bpmn2:association id="Association_1dtvqcv" sourceRef="Activity_1524ffr" targetRef="TextAnnotation_0i4kxeg" />
-    <bpmn2:association id="Association_0eop8i9" sourceRef="Activity_143tnjo" targetRef="TextAnnotation_1fdepu2" />
-    <bpmn2:association id="Association_0b8126w" sourceRef="Activity_0r2vr4b" targetRef="TextAnnotation_13jqcae" />
-    <bpmn2:association id="Association_1k945uv" sourceRef="Activity_10yl8cq" targetRef="TextAnnotation_0gij2ee" />
-    <bpmn2:association id="Association_165azaq" sourceRef="Activity_00a22ir" targetRef="TextAnnotation_172feal" />
-    <bpmn2:association id="Association_1d1qzp2" sourceRef="Activity_0b92egj" targetRef="TextAnnotation_0t4vgij" />
-    <bpmn2:association id="Association_05xuy2s" sourceRef="Activity_000j8qd" targetRef="TextAnnotation_030up9g" />
-    <bpmn2:association id="Association_1f9h0cx" sourceRef="Activity_0xgj40h" targetRef="TextAnnotation_1ajut2o" />
     <bpmn2:textAnnotation id="TextAnnotation_1ooqc6w">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-LK 8.4, LL-PM 5.1: Vier Dimensionen: physisch, psychisch, sozial, spirituell
 LL-PM 5.2: Zurhilfenahme validierter multidimensionaler Erfassungsinstrumente; Goldstandard: Selbst-Assessment PROM; bei Bedarf mit Unterstützung durch Professionelle oder Angehörige</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-LK 8.4, LL-PM 5.1: four dimensions: physical, psychological, social, spiritual. LL-PM 5.2: use of validated multidimensional assessment instruments; gold standard: self-assessment PROM; if needed with support from professionals or relatives</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-LK 8.4, LL-PM 5.1: Vier Dimensionen: physisch, psychisch, sozial, spirituell
 LL-PM 5.2: Zurhilfenahme validierter multidimensionaler Erfassungsinstrumente; Goldstandard: Selbst-Assessment PROM; bei Bedarf mit Unterstützung durch Professionelle oder Angehörige</bpmn2:text>
@@ -51,6 +20,7 @@ LL-PM 5.2: Zurhilfenahme validierter multidimensionaler Erfassungsinstrumente; G
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-LK 8.2 A/2b
 LL-PM 5.1 A</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-LK 8.2 A/2b LL-PM 5.1 A</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-LK 8.2 A/2b
 LL-PM 5.1 A</bpmn2:text>
@@ -58,6 +28,7 @@ LL-PM 5.1 A</bpmn2:text>
     <bpmn2:textAnnotation id="TextAnnotation_1ij3v01">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-LK 8.3 B/2b</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-LK 8.3 B/2b</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-LK 8.3 B/2b</bpmn2:text>
     </bpmn2:textAnnotation>
@@ -65,6 +36,7 @@ LL-PM 5.1 A</bpmn2:text>
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-LK 8.4 B/2b
 LL-PM 5.1 A, 5.2 B</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-LK 8.4 B/2b LL-PM 5.1 A, 5.2 B</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-LK 8.4 B/2b
 LL-PM 5.1 A, 5.2 B</bpmn2:text>
@@ -72,28 +44,32 @@ LL-PM 5.1 A, 5.2 B</bpmn2:text>
     <bpmn2:textAnnotation id="TextAnnotation_1mjmdva">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-LK 8.2, LL-PM 5.1: Informationen und Gespräche über Palliativversorgung; Prognoseeinschätzung</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-LK 8.2, LL-PM 5.1: information and conversations about palliative care; prognosis estimate</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-LK 8.2, LL-PM 5.1: Informationen und Gespräche über Palliativversorgung; Prognoseeinschätzung</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_18l3n58">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-PM 5.3 A, 5.4 A</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-PM 5.3 A, 5.4 A</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-PM 5.3 A, 5.4 A</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_0quuov5">
       <bpmn2:extensionElements>
-        <i18n:translation target="@text" lang="de">- Bedürfnisse, Probleme und Belastungen (Patienten und Angehörige)
+        <i18n:translation target="@text" lang="de">- Bedürfnisse, Probleme und Belastungen (Patient:in und Angehörige)
 - Funktionsstatus (Quantifizierung Allgemeinzustand und Aktivitäten)
 - Krankheitsphase (stabil, instabil, verschlechternd, sterbend)</i18n:translation>
+        <i18n:translation target="@text" lang="en">- Needs, problems and burdens (patient and relatives) - Functional status (quantification of general condition and activities) - Phase of illness (stable, unstable, deteriorating, dying)</i18n:translation>
       </bpmn2:extensionElements>
-      <bpmn2:text>- Bedürfnisse, Probleme und Belastungen (Patienten und Angehörige)
+      <bpmn2:text>- Bedürfnisse, Probleme und Belastungen (Patient:in und Angehörige)
 - Funktionsstatus (Quantifizierung Allgemeinzustand und Aktivitäten)
 - Krankheitsphase (stabil, instabil, verschlechternd, sterbend)</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_0teci9p">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-PM 5.5 A</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-PM 5.5 A</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-PM 5.5 A</bpmn2:text>
     </bpmn2:textAnnotation>
@@ -103,6 +79,7 @@ LL-PM 5.1 A, 5.2 B</bpmn2:text>
     <bpmn2:textAnnotation id="TextAnnotation_0gj1ln4">
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">S.75 - Early Integration (tumorabh.) vs. bedürfnisorientiertes Vorgehen</i18n:translation>
+        <i18n:translation target="@text" lang="en">p. 75 - early integration (tumour-dependent) vs. needs-based approach</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>S.75 - Early Integration (tumorabh.) vs. bedürfnisorientiertes Vorgehen</bpmn2:text>
     </bpmn2:textAnnotation>
@@ -115,7 +92,7 @@ LL-PM 5.1 A, 5.2 B</bpmn2:text>
         <i18n:translation target="@text" lang="de">Input:
 - Krankheitssituation
 - Therapieoptionen
-- Wünsche, Werte und Ziele des Patienten
+- Wünsche, Werte und Ziele (Patient:in)
 
 Output (Therapieziele):
 - Lebenszeitverlängerung
@@ -133,11 +110,12 @@ Schritte:
 Beteiligte:
 - Patient und Angehörige
 - Optional Ethikberatung bei schwierigen oder kontroversen Entscheidungssituationen</i18n:translation>
+        <i18n:translation target="@text" lang="en">Input: - disease situation - therapy options - wishes, values and goals (patient). Output (goals of care): - prolongation of life - improvement/maintenance of quality of life / symptom relief - enabling dying with dignity. Steps: - setting the goal of care - establishing the indication - informing - consent (- carrying out the measure) (- review). Participants: - patient and relatives - optionally ethics consultation in difficult or controversial decision situations</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>Input:
 - Krankheitssituation
 - Therapieoptionen
-- Wünsche, Werte und Ziele des Patienten
+- Wünsche, Werte und Ziele (Patient:in)
 
 Output (Therapieziele):
 - Lebenszeitverlängerung
@@ -160,6 +138,7 @@ Beteiligte:
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">LL-PM 6.11 A/2
 LL-PM 6.12 A</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-PM 6.11 A/2 LL-PM 6.12 A</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-PM 6.11 A/2
 LL-PM 6.12 A</bpmn2:text>
@@ -168,13 +147,14 @@ LL-PM 6.12 A</bpmn2:text>
       <bpmn2:extensionElements>
         <i18n:translation target="@text" lang="de">- Hypothetische zukünftige Szenarien, Behandlungsgrenzen und Komplikationen
 - Individuelle Präferenzen (Versorgung, Betreuung, Sterbeort, Bestattung)
-- Benennung Vorsorgebevollmächtigter
-- Vorschlag Betreuer</i18n:translation>
+- Benennung einer vorsorgebevollmächtigten Person
+- Vorschlag für die rechtliche Betreuung</i18n:translation>
+        <i18n:translation target="@text" lang="en">- Hypothetical future scenarios, limits of treatment and complications - Individual preferences (care, support, place of death, funeral) - Naming of a person holding a health care proxy - Proposal for legal guardianship</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>- Hypothetische zukünftige Szenarien, Behandlungsgrenzen und Komplikationen
 - Individuelle Präferenzen (Versorgung, Betreuung, Sterbeort, Bestattung)
-- Benennung Vorsorgebevollmächtigter
-- Vorschlag Betreuer</bpmn2:text>
+- Benennung einer vorsorgebevollmächtigten Person
+- Vorschlag für die rechtliche Betreuung</bpmn2:text>
     </bpmn2:textAnnotation>
     <bpmn2:textAnnotation id="TextAnnotation_0lgqfdz">
       <bpmn2:extensionElements>
@@ -186,6 +166,7 @@ LL-PM 8.7/EK
 LL-PM 8.8/A
 LL-PM 8.9/A
 LL-PM 8.10/A</i18n:translation>
+        <i18n:translation target="@text" lang="en">LL-PM 8.1/A LL-PM 8.2/B LL-PM 8.3/B LL-PM 8.4/A LL-PM 8.7/EK LL-PM 8.8/A LL-PM 8.9/A LL-PM 8.10/A</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:text>LL-PM 8.1/A
 LL-PM 8.2/B
@@ -199,21 +180,18 @@ LL-PM 8.10/A</bpmn2:text>
     <bpmn2:association id="Association_0p4tjnf" associationDirection="None" sourceRef="Activity_0opq8yz" targetRef="TextAnnotation_0lgqfdz" />
     <bpmn2:association id="Association_0znnst2" associationDirection="None" sourceRef="Activity_0opq8yz" targetRef="TextAnnotation_1a4829p" />
   </bpmn2:collaboration>
-  <bpmn2:process id="Process_1" isExecutable="false">
+  <bpmn2:process id="Process_lung-cancer-palliative-care-pathway" name="Lungenkrebs Teilpfad Palliativversorgung" isExecutable="false">
     <bpmn2:laneSet id="LaneSet_1xrxrkb">
-      <bpmn2:lane id="Lane_08ibiar" name="Primärbehandelnde (Hausarzt / Onkologe)&#10;mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufstätigkeit)">
+      <bpmn2:lane id="Lane_08ibiar" name="Primärbehandelnde (hausärztlich / onkologisch)&#10;mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufstätigkeit)">
         <bpmn2:extensionElements>
-          <i18n:translation lang="de">Primärbehandelnde (Hausarzt / Onkologe)
+          <i18n:translation lang="de">Primärbehandelnde (hausärztlich / onkologisch)
 mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufstätigkeit)</i18n:translation>
+          <i18n:translation lang="en">Primary treating team (general practice / oncology) with basic palliative care training, additional qualification or palliative care as main occupation</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:flowNodeRef>Activity_063e0pm</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Gateway_1hzghvz</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Activity_1s9kslt</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Event_0iasulb</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Activity_1up0hvk</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Gateway_1g9nffv</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Event_1hsljzi</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Event_1ccabc5</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Activity_1pdo86s</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Gateway_1c13kir</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Gateway_17axhj6</bpmn2:flowNodeRef>
@@ -223,11 +201,16 @@ mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufs
         <bpmn2:flowNodeRef>Gateway_1digeuf</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Activity_0s7p9sh</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Event_18omkx1</bpmn2:flowNodeRef>
+        <bpmn2:flowNodeRef>Activity_1up0hvk</bpmn2:flowNodeRef>
+        <bpmn2:flowNodeRef>Gateway_1g9nffv</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Activity_0tjmwl0</bpmn2:flowNodeRef>
+        <bpmn2:flowNodeRef>Event_1hsljzi</bpmn2:flowNodeRef>
+        <bpmn2:flowNodeRef>Event_1ccabc5</bpmn2:flowNodeRef>
       </bpmn2:lane>
-      <bpmn2:lane id="Lane_0kc1xsd" name="Onkologe / Pneumologe">
+      <bpmn2:lane id="Lane_0kc1xsd" name="Onkologie / Pneumologie">
         <bpmn2:extensionElements>
-          <i18n:translation lang="de">Onkologe / Pneumologe</i18n:translation>
+          <i18n:translation lang="de">Onkologie / Pneumologie</i18n:translation>
+          <i18n:translation lang="en">Oncology / pneumology</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:flowNodeRef>Event_1p7m63o</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Event_194zc8s</bpmn2:flowNodeRef>
@@ -236,112 +219,19 @@ mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufs
         <bpmn2:flowNodeRef>Gateway_1d40pgg</bpmn2:flowNodeRef>
         <bpmn2:flowNodeRef>Event_11tjyob</bpmn2:flowNodeRef>
       </bpmn2:lane>
-      <bpmn2:lane id="Lane_0og0dqf">
-        <bpmn2:flowNodeRef>StartEvent_1</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Activity_0m7do34</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Activity_0r2vr4b</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Gateway_1u7tkwc</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Activity_0b92egj</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Activity_0xgj40h</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Activity_000j8qd</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Gateway_1om5qpu</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Activity_1524ffr</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Activity_00a22ir</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Gateway_1kybsfv</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Activity_143tnjo</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Event_14oxtwj</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Activity_10yl8cq</bpmn2:flowNodeRef>
-        <bpmn2:flowNodeRef>Gateway_1yti5bo</bpmn2:flowNodeRef>
-      </bpmn2:lane>
     </bpmn2:laneSet>
-    <bpmn2:sequenceFlow id="Flow_1viu1wn" sourceRef="StartEvent_1" targetRef="Activity_0m7do34" />
-    <bpmn2:sequenceFlow id="Flow_0c9u1r5" sourceRef="Activity_0m7do34" targetRef="Activity_10yl8cq" />
-    <bpmn2:sequenceFlow id="Flow_0hgleva" sourceRef="Activity_10yl8cq" targetRef="Activity_0r2vr4b" />
-    <bpmn2:sequenceFlow id="Flow_17silvk" sourceRef="Activity_0r2vr4b" targetRef="Gateway_1u7tkwc" />
-    <bpmn2:sequenceFlow id="Flow_1cpyzmz" name="Ja" sourceRef="Gateway_1u7tkwc" targetRef="Activity_0b92egj" />
-    <bpmn2:sequenceFlow id="Flow_0b6kzjy" name="Nein" sourceRef="Gateway_1u7tkwc" targetRef="Activity_0xgj40h" />
-    <bpmn2:sequenceFlow id="Flow_1r4xwsq" sourceRef="Activity_0b92egj" targetRef="Gateway_1om5qpu" />
-    <bpmn2:sequenceFlow id="Flow_1n4qrut" sourceRef="Activity_0xgj40h" targetRef="Activity_000j8qd" />
-    <bpmn2:sequenceFlow id="Flow_1p7pzdx" sourceRef="Activity_000j8qd" targetRef="Gateway_1om5qpu" />
-    <bpmn2:sequenceFlow id="Flow_1h1n6ym" sourceRef="Gateway_1om5qpu" targetRef="Gateway_1yti5bo" />
-    <bpmn2:sequenceFlow id="Flow_0yv7u4a" name="Ja" sourceRef="Gateway_1yti5bo" targetRef="Activity_1524ffr" />
-    <bpmn2:sequenceFlow id="Flow_0ulooyv" sourceRef="Activity_1524ffr" targetRef="Gateway_1kybsfv" />
-    <bpmn2:sequenceFlow id="Flow_0a4ushw" name="Nein" sourceRef="Gateway_1yti5bo" targetRef="Activity_00a22ir" />
-    <bpmn2:sequenceFlow id="Flow_17cdl0p" sourceRef="Activity_00a22ir" targetRef="Gateway_1kybsfv" />
-    <bpmn2:sequenceFlow id="Flow_0poybv5" sourceRef="Gateway_1kybsfv" targetRef="Activity_143tnjo" />
-    <bpmn2:sequenceFlow id="Flow_1hpvrl1" sourceRef="Activity_143tnjo" targetRef="Event_14oxtwj" />
-    <bpmn2:startEvent id="StartEvent_1">
-      <bpmn2:outgoing>Flow_1viu1wn</bpmn2:outgoing>
-    </bpmn2:startEvent>
-    <bpmn2:task id="Activity_0m7do34" name="Konsil, Zweitmeinung, Screening">
-      <bpmn2:incoming>Flow_1viu1wn</bpmn2:incoming>
-      <bpmn2:outgoing>Flow_0c9u1r5</bpmn2:outgoing>
-    </bpmn2:task>
-    <bpmn2:task id="Activity_0r2vr4b" name="Evaluation des Schweregrads">
-      <bpmn2:incoming>Flow_0hgleva</bpmn2:incoming>
-      <bpmn2:outgoing>Flow_17silvk</bpmn2:outgoing>
-    </bpmn2:task>
-    <bpmn2:exclusiveGateway id="Gateway_1u7tkwc" name="kausale Therapie möglich?">
-      <bpmn2:incoming>Flow_17silvk</bpmn2:incoming>
-      <bpmn2:outgoing>Flow_1cpyzmz</bpmn2:outgoing>
-      <bpmn2:outgoing>Flow_0b6kzjy</bpmn2:outgoing>
-    </bpmn2:exclusiveGateway>
-    <bpmn2:task id="Activity_0b92egj" name="kausale Therapie">
-      <bpmn2:incoming>Flow_1cpyzmz</bpmn2:incoming>
-      <bpmn2:outgoing>Flow_1r4xwsq</bpmn2:outgoing>
-    </bpmn2:task>
-    <bpmn2:task id="Activity_0xgj40h" name="sympto-matische Linderung laut Leitlinie">
-      <bpmn2:incoming>Flow_0b6kzjy</bpmn2:incoming>
-      <bpmn2:outgoing>Flow_1n4qrut</bpmn2:outgoing>
-    </bpmn2:task>
-    <bpmn2:task id="Activity_000j8qd" name="Alternative Therapien laut Leitlinie">
-      <bpmn2:incoming>Flow_1n4qrut</bpmn2:incoming>
-      <bpmn2:outgoing>Flow_1p7pzdx</bpmn2:outgoing>
-    </bpmn2:task>
-    <bpmn2:parallelGateway id="Gateway_1om5qpu">
-      <bpmn2:incoming>Flow_1r4xwsq</bpmn2:incoming>
-      <bpmn2:incoming>Flow_1p7pzdx</bpmn2:incoming>
-      <bpmn2:outgoing>Flow_1h1n6ym</bpmn2:outgoing>
-    </bpmn2:parallelGateway>
-    <bpmn2:task id="Activity_1524ffr" name="Übergabe an SAPV, Hospitz,.. Entlassung">
-      <bpmn2:incoming>Flow_0yv7u4a</bpmn2:incoming>
-      <bpmn2:outgoing>Flow_0ulooyv</bpmn2:outgoing>
-    </bpmn2:task>
-    <bpmn2:task id="Activity_00a22ir" name="Verbleibt auf Station">
-      <bpmn2:incoming>Flow_0a4ushw</bpmn2:incoming>
-      <bpmn2:outgoing>Flow_17cdl0p</bpmn2:outgoing>
-    </bpmn2:task>
-    <bpmn2:exclusiveGateway id="Gateway_1kybsfv">
-      <bpmn2:incoming>Flow_0ulooyv</bpmn2:incoming>
-      <bpmn2:incoming>Flow_17cdl0p</bpmn2:incoming>
-      <bpmn2:outgoing>Flow_0poybv5</bpmn2:outgoing>
-    </bpmn2:exclusiveGateway>
-    <bpmn2:task id="Activity_143tnjo" name="Sterbephase">
-      <bpmn2:incoming>Flow_0poybv5</bpmn2:incoming>
-      <bpmn2:outgoing>Flow_1hpvrl1</bpmn2:outgoing>
-    </bpmn2:task>
-    <bpmn2:endEvent id="Event_14oxtwj" name="Hospiz, Pflegeeinrichtung, nach Hause oder Tod">
-      <bpmn2:incoming>Flow_1hpvrl1</bpmn2:incoming>
-    </bpmn2:endEvent>
-    <bpmn2:task id="Activity_10yl8cq" name="Start der palliativen Komplex-behandlung">
-      <bpmn2:incoming>Flow_0c9u1r5</bpmn2:incoming>
-      <bpmn2:outgoing>Flow_0hgleva</bpmn2:outgoing>
-    </bpmn2:task>
-    <bpmn2:exclusiveGateway id="Gateway_1yti5bo" name="Entlassung möglich?">
-      <bpmn2:incoming>Flow_1h1n6ym</bpmn2:incoming>
-      <bpmn2:outgoing>Flow_0yv7u4a</bpmn2:outgoing>
-      <bpmn2:outgoing>Flow_0a4ushw</bpmn2:outgoing>
-    </bpmn2:exclusiveGateway>
     <bpmn2:sequenceFlow id="Flow_1uih5po" sourceRef="Gateway_1q5ph3b" targetRef="Activity_063e0pm" />
-    <bpmn2:startEvent id="Event_1p7m63o" name="Patient mit gesicherter Lungenkrebs-diagnose, palliativ/nicht-heilbar">
+    <bpmn2:startEvent id="Event_1p7m63o" name="Patient:in mit gesicherter Lungenkrebs-diagnose, palliativ/nicht-heilbar">
       <bpmn2:extensionElements>
-        <i18n:translation lang="de">Patient mit gesicherter Lungenkrebs-diagnose, palliativ/nicht-heilbar</i18n:translation>
+        <i18n:translation lang="de">Patient:in mit gesicherter Lungenkrebs-diagnose, palliativ/nicht-heilbar</i18n:translation>
+        <i18n:translation lang="en">Patient with confirmed lung cancer diagnosis, palliative/incurable</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:outgoing>Flow_0g9k3o5</bpmn2:outgoing>
     </bpmn2:startEvent>
     <bpmn2:intermediateCatchEvent id="Event_194zc8s" name="Innerhalb der ersten 2 Monate">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Innerhalb der ersten 2 Monate</i18n:translation>
+        <i18n:translation lang="en">Within the first 2 months</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1kanb8o</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0uyxvqe</bpmn2:outgoing>
@@ -350,6 +240,7 @@ mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufs
     <bpmn2:task id="Activity_16dcpgg" name="Anbebot von Palliativ-beratung und -versorgung">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Anbebot von Palliativ-beratung und -versorgung</i18n:translation>
+        <i18n:translation lang="en">Offer of palliative care counselling and palliative care</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0uyxvqe</bpmn2:incoming>
       <bpmn2:incoming>Flow_0o9p84r</bpmn2:incoming>
@@ -363,9 +254,10 @@ mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufs
     <bpmn2:sequenceFlow id="Flow_0g9k3o5" sourceRef="Event_1p7m63o" targetRef="Gateway_1q5ph3b" />
     <bpmn2:sequenceFlow id="Flow_1kanb8o" sourceRef="Gateway_1q5ph3b" targetRef="Event_194zc8s" />
     <bpmn2:sequenceFlow id="Flow_0uyxvqe" sourceRef="Event_194zc8s" targetRef="Activity_16dcpgg" />
-    <bpmn2:exclusiveGateway id="Gateway_1d40pgg" name="Patient nimmt Angebot an?">
+    <bpmn2:exclusiveGateway id="Gateway_1d40pgg" name="Patient:in nimmt Angebot an?">
       <bpmn2:extensionElements>
-        <i18n:translation lang="de">Patient nimmt Angebot an?</i18n:translation>
+        <i18n:translation lang="de">Patient:in nimmt Angebot an?</i18n:translation>
+        <i18n:translation lang="en">Patient accepts offer?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0k9h4u0</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0fawu6g</bpmn2:outgoing>
@@ -375,6 +267,7 @@ mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufs
     <bpmn2:sequenceFlow id="Flow_0fawu6g" name="Ja" sourceRef="Gateway_1d40pgg" targetRef="Gateway_1hzghvz">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:task id="Activity_063e0pm" name="Symptom- und&#10;Bedürfnis-&#10;erhebung">
@@ -382,6 +275,7 @@ mit palliativmedizinischer Grundausbildung, Zusatzqualifikation oder Hauptberufs
         <i18n:translation lang="de">Symptom- und
 Bedürfnis-
 erhebung</i18n:translation>
+        <i18n:translation lang="en">Assessment of symptoms and needs</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1uih5po</bpmn2:incoming>
       <bpmn2:incoming>Flow_0v4iri9</bpmn2:incoming>
@@ -395,6 +289,7 @@ erhebung</i18n:translation>
     <bpmn2:task id="Activity_1s9kslt" name="Komplexität einstufen">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Komplexität einstufen</i18n:translation>
+        <i18n:translation lang="en">Classify complexity</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0py1yku</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0zbxuk1</bpmn2:outgoing>
@@ -402,6 +297,7 @@ erhebung</i18n:translation>
     <bpmn2:intermediateCatchEvent id="Event_0iasulb" name="Re-Evaluation">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Re-Evaluation</i18n:translation>
+        <i18n:translation lang="en">Re-evaluation</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:outgoing>Flow_0v4iri9</bpmn2:outgoing>
       <bpmn2:linkEventDefinition id="LinkEventDefinition_0izxzbx" name="" />
@@ -409,18 +305,21 @@ erhebung</i18n:translation>
     <bpmn2:subProcess id="Activity_1pdo86s" name="Palliativmedizinische Basisversorgung" cp:selectionBehavior="any">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Palliativmedizinische Basisversorgung</i18n:translation>
+        <i18n:translation lang="en">Basic palliative care</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0zbxuk1</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0dk0mih</bpmn2:outgoing>
-      <bpmn2:startEvent id="Event_1nb0ueo" name="Patient palliativ/nicht-helibar, beliebige Komplexitäts-einstufung">
+      <bpmn2:startEvent id="Event_1nb0ueo" name="Patient:in palliativ/nicht-heilbar, beliebige Komplexitäts-einstufung">
         <bpmn2:extensionElements>
-          <i18n:translation lang="de">Patient palliativ/nicht-helibar, beliebige Komplexitäts-einstufung</i18n:translation>
+          <i18n:translation lang="de">Patient:in palliativ/nicht-heilbar, beliebige Komplexitäts-einstufung</i18n:translation>
+          <i18n:translation lang="en">Patient palliative/incurable, any complexity level</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:outgoing>Flow_0lr53g0</bpmn2:outgoing>
       </bpmn2:startEvent>
       <bpmn2:task id="Activity_1w4tfno" name="Symptom-management">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Symptom-management</i18n:translation>
+          <i18n:translation lang="en">Symptom management</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0pewo1l</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1pzvglf</bpmn2:outgoing>
@@ -428,6 +327,7 @@ erhebung</i18n:translation>
       <bpmn2:task id="Activity_16z3mse" name="Therapie-planung und -durchführung">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Therapie-planung und -durchführung</i18n:translation>
+          <i18n:translation lang="en">Therapy planning and delivery</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_1ggwaoi</bpmn2:incoming>
         <bpmn2:outgoing>Flow_0ge92jq</bpmn2:outgoing>
@@ -437,6 +337,7 @@ erhebung</i18n:translation>
       <bpmn2:task id="Activity_0ee5z57" name="Voraus-schauende Versorgungs-planung (ACP)">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Voraus-schauende Versorgungs-planung (ACP)</i18n:translation>
+          <i18n:translation lang="en">Advance care planning (ACP)</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0lysl13</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1xrbc5t</bpmn2:outgoing>
@@ -450,6 +351,7 @@ erhebung</i18n:translation>
       <bpmn2:task id="Activity_0p33whs" name="Behandlungs-koordination">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Behandlungs-koordination</i18n:translation>
+          <i18n:translation lang="en">Care coordination</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0b5iyeq</bpmn2:incoming>
         <bpmn2:outgoing>Flow_0t85iqq</bpmn2:outgoing>
@@ -459,12 +361,14 @@ erhebung</i18n:translation>
       <bpmn2:endEvent id="Event_1bkbxdn" name="Versorgungs-zyklus abgeschlossen">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Versorgungs-zyklus abgeschlossen</i18n:translation>
+          <i18n:translation lang="en">Care cycle completed</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_080omqs</bpmn2:incoming>
       </bpmn2:endEvent>
       <bpmn2:task id="Activity_0opq8yz" name="Partizipative Therapieziel-findung und -dokumentation">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Partizipative Therapieziel-findung und -dokumentation</i18n:translation>
+          <i18n:translation lang="en">Shared setting and documentation of goals of care</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0n37pbt</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1ggwaoi</bpmn2:outgoing>
@@ -496,11 +400,13 @@ erhebung</i18n:translation>
     <bpmn2:sequenceFlow id="Flow_1wund20" name="Nein" sourceRef="Gateway_1d40pgg" targetRef="Event_11tjyob">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:intermediateCatchEvent id="Event_11tjyob" name="Warten bis zum nächsten Kontakt">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Warten bis zum nächsten Kontakt</i18n:translation>
+        <i18n:translation lang="en">Wait until next contact</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1wund20</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0o9p84r</bpmn2:outgoing>
@@ -510,6 +416,7 @@ erhebung</i18n:translation>
     <bpmn2:exclusiveGateway id="Gateway_1c13kir" name="Einbeziehung APV und/oder SPV indiziert?">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Einbeziehung APV und/oder SPV indiziert?</i18n:translation>
+        <i18n:translation lang="en">Involvement of general (APV) and/or specialised palliative care (SPV) indicated?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0dk0mih</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0j9fyu1</bpmn2:outgoing>
@@ -519,6 +426,7 @@ erhebung</i18n:translation>
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Komplexität
 der Gesamt-situation?</i18n:translation>
+        <i18n:translation lang="en">Complexity of the overall situation?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_14xujjf</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0ydbdk7</bpmn2:outgoing>
@@ -527,6 +435,7 @@ der Gesamt-situation?</i18n:translation>
     <bpmn2:intermediateThrowEvent id="Event_0ls3its" name="Re-evaluation">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Re-evaluation</i18n:translation>
+        <i18n:translation lang="en">Re-evaluation</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0j9fyu1</bpmn2:incoming>
       <bpmn2:linkEventDefinition id="LinkEventDefinition_0exmah4" name="" />
@@ -534,18 +443,21 @@ der Gesamt-situation?</i18n:translation>
     <bpmn2:subProcess id="Activity_1fi72u5" name="Palliativmedizinische Beratung" cp:selectionBehavior="any">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Palliativmedizinische Beratung</i18n:translation>
+        <i18n:translation lang="en">Palliative care consultation</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1p83d6e</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0vpts7i</bpmn2:outgoing>
       <bpmn2:startEvent id="Event_13n65kq" name="Primär-behandelnde mit Unterstützungs-bedarf">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Primär-behandelnde mit Unterstützungs-bedarf</i18n:translation>
+          <i18n:translation lang="en">Primary treating team in need of support</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:outgoing>Flow_0s58nk8</bpmn2:outgoing>
       </bpmn2:startEvent>
       <bpmn2:task id="Activity_0lx1jnv" name="Unterstützung der Primär-behandelnden">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Unterstützung der Primär-behandelnden</i18n:translation>
+          <i18n:translation lang="en">Support for the primary treating team</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_06pibcm</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1xt70ns</bpmn2:outgoing>
@@ -553,6 +465,7 @@ der Gesamt-situation?</i18n:translation>
       <bpmn2:task id="Activity_0kalheo" name="Multiprofes-sionelle Fall-bewertung und -dokumentation">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Multiprofes-sionelle Fall-bewertung und -dokumentation</i18n:translation>
+          <i18n:translation lang="en">Multiprofessional case assessment and documentation</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_17wroe0</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1acaqzx</bpmn2:outgoing>
@@ -577,6 +490,7 @@ der Gesamt-situation?</i18n:translation>
       <bpmn2:endEvent id="Event_067mag1" name="Kein Unterstützungs-bedarf">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Kein Unterstützungs-bedarf</i18n:translation>
+          <i18n:translation lang="en">No need for support</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_1llqspq</bpmn2:incoming>
       </bpmn2:endEvent>
@@ -584,6 +498,7 @@ der Gesamt-situation?</i18n:translation>
       <bpmn2:task id="Activity_1f90xef" name="Angebot externer Supervision">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Angebot externer Supervision</i18n:translation>
+          <i18n:translation lang="en">Offer of external supervision</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_02af89x</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1hvq6jz</bpmn2:outgoing>
@@ -599,6 +514,7 @@ der Gesamt-situation?</i18n:translation>
     <bpmn2:exclusiveGateway id="Gateway_1digeuf" name="Unterstützung der Primär-behandelnden notwendig?">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Unterstützung der Primär-behandelnden notwendig?</i18n:translation>
+        <i18n:translation lang="en">Support for the primary treating team necessary?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_1vnkf9q</bpmn2:incoming>
       <bpmn2:outgoing>Flow_1p83d6e</bpmn2:outgoing>
@@ -607,6 +523,7 @@ der Gesamt-situation?</i18n:translation>
     <bpmn2:task id="Activity_0s7p9sh" name="Moderation einer differenzierten Therapieziel-findung">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Moderation einer differenzierten Therapieziel-findung</i18n:translation>
+        <i18n:translation lang="en">Facilitation of a differentiated setting of goals of care</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0ydbdk7</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0rtkesw</bpmn2:outgoing>
@@ -614,6 +531,7 @@ der Gesamt-situation?</i18n:translation>
     <bpmn2:intermediateThrowEvent id="Event_18omkx1" name="Re-evaluation">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Re-evaluation</i18n:translation>
+        <i18n:translation lang="en">Re-evaluation</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0rtkesw</bpmn2:incoming>
       <bpmn2:linkEventDefinition id="LinkEventDefinition_03r71qk" name="" />
@@ -621,11 +539,13 @@ der Gesamt-situation?</i18n:translation>
     <bpmn2:sequenceFlow id="Flow_0j9fyu1" name="Nein" sourceRef="Gateway_1c13kir" targetRef="Event_0ls3its">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_14xujjf" name="Ja" sourceRef="Gateway_1c13kir" targetRef="Gateway_17axhj6">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0ydbdk7" name="Mittlere&#10;Komplexität&#10;(APV indiziert)" sourceRef="Gateway_17axhj6" targetRef="Activity_0s7p9sh">
@@ -633,6 +553,7 @@ der Gesamt-situation?</i18n:translation>
         <i18n:translation lang="de">Mittlere
 Komplexität
 (APV indiziert)</i18n:translation>
+        <i18n:translation lang="en">Medium complexity (general palliative care, APV, indicated)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_1vnkf9q" name="Hohe&#10;Komplexität&#10;(SPV indiziert)" sourceRef="Gateway_17axhj6" targetRef="Gateway_1digeuf">
@@ -640,17 +561,20 @@ Komplexität
         <i18n:translation lang="de">Hohe
 Komplexität
 (SPV indiziert)</i18n:translation>
+        <i18n:translation lang="en">High complexity (specialised palliative care, SPV, indicated)</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_1p83d6e" name="Ja" sourceRef="Gateway_1digeuf" targetRef="Activity_1fi72u5">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0vpts7i" sourceRef="Activity_1fi72u5" targetRef="Gateway_1a43io4" />
     <bpmn2:sequenceFlow id="Flow_0o2jgnk" name="Nein" sourceRef="Gateway_1digeuf" targetRef="Gateway_1a43io4">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0rtkesw" sourceRef="Activity_0s7p9sh" targetRef="Event_18omkx1" />
@@ -659,6 +583,7 @@ Komplexität
     <bpmn2:task id="Activity_1up0hvk" name="Diagnostizieren der Sterbephase">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Diagnostizieren der Sterbephase</i18n:translation>
+        <i18n:translation lang="en">Diagnosing the dying phase</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0cblzn9</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0yni6jk</bpmn2:outgoing>
@@ -666,6 +591,7 @@ Komplexität
     <bpmn2:exclusiveGateway id="Gateway_1g9nffv" name="Sterbephase eingetreten?">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Sterbephase eingetreten?</i18n:translation>
+        <i18n:translation lang="en">Dying phase begun?</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0yni6jk</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0ycm8q2</bpmn2:outgoing>
@@ -674,6 +600,7 @@ Komplexität
     <bpmn2:subProcess id="Activity_0tjmwl0" name="Sterbephase" cp:selectionBehavior="any">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Sterbephase</i18n:translation>
+        <i18n:translation lang="en">Dying phase</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0ycm8q2</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0vn0fgt</bpmn2:outgoing>
@@ -683,6 +610,7 @@ Komplexität
       <bpmn2:task id="Activity_0haziaj" name="Mitbegleitung in der Sterbephase">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Mitbegleitung in der Sterbephase</i18n:translation>
+          <i18n:translation lang="en">Accompaniment during the dying phase</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0yfxrte</bpmn2:incoming>
         <bpmn2:outgoing>Flow_17qmznw</bpmn2:outgoing>
@@ -690,6 +618,7 @@ Komplexität
       <bpmn2:task id="Activity_0kb6pyj" name="Rituale des Abschied-nehmens und Erinnerns">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Rituale des Abschied-nehmens und Erinnerns</i18n:translation>
+          <i18n:translation lang="en">Rituals of farewell and remembrance</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0yhxsav</bpmn2:incoming>
         <bpmn2:outgoing>Flow_18t9zqq</bpmn2:outgoing>
@@ -697,6 +626,7 @@ Komplexität
       <bpmn2:task id="Activity_1sfuou5" name="Vermittlung von Trauer-begleitung">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Vermittlung von Trauer-begleitung</i18n:translation>
+          <i18n:translation lang="en">Arranging bereavement support</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0wntcxs</bpmn2:incoming>
         <bpmn2:outgoing>Flow_0jxekm5</bpmn2:outgoing>
@@ -729,6 +659,7 @@ Komplexität
       <bpmn2:task id="Activity_1hlcylz" name="Betreuung mit 24-Stunden-Bereitschaft">
         <bpmn2:extensionElements>
           <i18n:translation lang="de">Betreuung mit 24-Stunden-Bereitschaft</i18n:translation>
+          <i18n:translation lang="en">Care with 24-hour on-call service</i18n:translation>
         </bpmn2:extensionElements>
         <bpmn2:incoming>Flow_0fufpmt</bpmn2:incoming>
         <bpmn2:outgoing>Flow_0vl8lg5</bpmn2:outgoing>
@@ -739,24 +670,28 @@ Komplexität
     <bpmn2:intermediateThrowEvent id="Event_1hsljzi" name="Re-Evaluation">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Re-Evaluation</i18n:translation>
+        <i18n:translation lang="en">Re-evaluation</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_01cc746</bpmn2:incoming>
       <bpmn2:linkEventDefinition id="LinkEventDefinition_03wepyy" name="" />
     </bpmn2:intermediateThrowEvent>
-    <bpmn2:endEvent id="Event_1ccabc5" name="Tod des Patienten">
+    <bpmn2:endEvent id="Event_1ccabc5" name="Patient:in verstorben">
       <bpmn2:extensionElements>
-        <i18n:translation lang="de">Tod des Patienten</i18n:translation>
+        <i18n:translation lang="de">Patient:in verstorben</i18n:translation>
+        <i18n:translation lang="en">Patient deceased</i18n:translation>
       </bpmn2:extensionElements>
       <bpmn2:incoming>Flow_0vn0fgt</bpmn2:incoming>
     </bpmn2:endEvent>
     <bpmn2:sequenceFlow id="Flow_0ycm8q2" name="Ja" sourceRef="Gateway_1g9nffv" targetRef="Activity_0tjmwl0">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Ja</i18n:translation>
+        <i18n:translation lang="en">yes</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_01cc746" name="Nein" sourceRef="Gateway_1g9nffv" targetRef="Event_1hsljzi">
       <bpmn2:extensionElements>
         <i18n:translation lang="de">Nein</i18n:translation>
+        <i18n:translation lang="en">no</i18n:translation>
       </bpmn2:extensionElements>
     </bpmn2:sequenceFlow>
     <bpmn2:sequenceFlow id="Flow_0vn0fgt" sourceRef="Activity_0tjmwl0" targetRef="Event_1ccabc5" />
@@ -766,82 +701,16 @@ Komplexität
   <bpmndi:BPMNDiagram id="BPMNDiagram_1">
     <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Collaboration_1a2uh21">
       <bpmndi:BPMNShape id="Participant_0uio2ad_di" bpmnElement="Participant_0uio2ad" isHorizontal="true">
-        <dc:Bounds x="-412" y="-130" width="3772" height="2110" />
+        <dc:Bounds x="-412" y="300" width="3772" height="1680" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Lane_0og0dqf_di" bpmnElement="Lane_0og0dqf" isHorizontal="true">
-        <dc:Bounds x="-382" y="-130" width="3742" height="460" />
-      </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Lane_0kc1xsd_di" bpmnElement="Lane_0kc1xsd" isHorizontal="true">
-        <dc:Bounds x="-382" y="330" width="3742" height="393" />
+        <dc:Bounds x="-382" y="300" width="3742" height="423" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Lane_08ibiar_di" bpmnElement="Lane_08ibiar" isHorizontal="true">
         <dc:Bounds x="-382" y="723" width="3742" height="1257" />
         <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="_BPMNShape_StartEvent_2" bpmnElement="StartEvent_1">
-        <dc:Bounds x="-358" y="52" width="36" height="36" />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Activity_0m7do34_di" bpmnElement="Activity_0m7do34">
-        <dc:Bounds x="-270" y="30" width="100" height="80" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Activity_0r2vr4b_di" bpmnElement="Activity_0r2vr4b">
-        <dc:Bounds x="34" y="30" width="100" height="80" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Gateway_1u7tkwc_di" bpmnElement="Gateway_1u7tkwc" isMarkerVisible="true">
-        <dc:Bounds x="199" y="45" width="50" height="50" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="252" y="56" width="85" height="27" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Activity_0b92egj_di" bpmnElement="Activity_0b92egj">
-        <dc:Bounds x="373" y="-70" width="100" height="80" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Activity_0xgj40h_di" bpmnElement="Activity_0xgj40h">
-        <dc:Bounds x="304" y="140" width="100" height="80" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Activity_000j8qd_di" bpmnElement="Activity_000j8qd">
-        <dc:Bounds x="443" y="140" width="100" height="80" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Gateway_1om5qpu_di" bpmnElement="Gateway_1om5qpu">
-        <dc:Bounds x="585" y="45" width="50" height="50" />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Activity_1524ffr_di" bpmnElement="Activity_1524ffr">
-        <dc:Bounds x="794" y="-30" width="100" height="80" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Activity_00a22ir_di" bpmnElement="Activity_00a22ir">
-        <dc:Bounds x="794" y="100" width="100" height="80" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Gateway_1kybsfv_di" bpmnElement="Gateway_1kybsfv" isMarkerVisible="true">
-        <dc:Bounds x="949" y="45" width="50" height="50" />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Activity_143tnjo_di" bpmnElement="Activity_143tnjo">
-        <dc:Bounds x="1054" y="30" width="100" height="80" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Event_14oxtwj_di" bpmnElement="Event_14oxtwj">
-        <dc:Bounds x="1216" y="52" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="1195" y="95" width="79" height="53" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Activity_10yl8cq_di" bpmnElement="Activity_10yl8cq">
-        <dc:Bounds x="-116" y="30" width="100" height="80" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Gateway_1yti5bo_di" bpmnElement="Gateway_1yti5bo" isMarkerVisible="true">
-        <dc:Bounds x="659" y="45" width="50" height="50" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="717" y="56" width="55" height="27" />
-        </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Event_1p7m63o_di" bpmnElement="Event_1p7m63o">
         <dc:Bounds x="-308" y="502" width="36" height="36" />
@@ -865,7 +734,7 @@ Komplexität
       <bpmndi:BPMNShape id="Gateway_1d40pgg_di" bpmnElement="Gateway_1d40pgg" isMarkerVisible="true">
         <dc:Bounds x="142" y="495" width="50" height="50" />
         <bpmndi:BPMNLabel>
-          <dc:Bounds x="133" y="465" width="68" height="27" />
+          <dc:Bounds x="133" y="465" width="68" height="40" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Activity_063e0pm_di" bpmnElement="Activity_063e0pm">
@@ -885,28 +754,6 @@ Komplexität
           <dc:Bounds x="-5" y="1067" width="70" height="14" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Activity_1up0hvk_di" bpmnElement="Activity_1up0hvk">
-        <dc:Bounds x="2260" y="1390" width="100" height="80" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Gateway_1g9nffv_di" bpmnElement="Gateway_1g9nffv" isMarkerVisible="true">
-        <dc:Bounds x="2420" y="1405" width="50" height="50" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="2413" y="1465" width="63" height="27" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Event_0ztcdfu_di" bpmnElement="Event_1hsljzi">
-        <dc:Bounds x="2427" y="1314" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="2410" y="1284" width="70" height="14" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Event_1ccabc5_di" bpmnElement="Event_1ccabc5">
-        <dc:Bounds x="3120" y="1412" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="3094" y="1455" width="89" height="14" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Activity_1pdo86s_di" bpmnElement="Activity_1pdo86s" isExpanded="true">
         <dc:Bounds x="442" y="970" width="712" height="510" />
         <bpmndi:BPMNLabel />
@@ -914,22 +761,15 @@ Komplexität
       <bpmndi:BPMNShape id="Event_1nb0ueo_di" bpmnElement="Event_1nb0ueo">
         <dc:Bounds x="484" y="1212" width="36" height="36" />
         <bpmndi:BPMNLabel>
-          <dc:Bounds x="461" y="1255" width="83" height="66" />
+          <dc:Bounds x="461" y="1255" width="83" height="80" />
         </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Activity_16z3mse_di" bpmnElement="Activity_16z3mse">
-        <dc:Bounds x="820" y="1130" width="100" height="80" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Gateway_03cg92h_di" bpmnElement="Gateway_1uiml6f">
-        <dc:Bounds x="575" y="1205" width="50" height="50" />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_0rzxthi" bpmnElement="Activity_0opq8yz">
-        <dc:Bounds x="660" y="1130" width="100" height="80" />
-        <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Activity_1w4tfno_di" bpmnElement="Activity_1w4tfno">
         <dc:Bounds x="740" y="1010" width="100" height="80" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_16z3mse_di" bpmnElement="Activity_16z3mse">
+        <dc:Bounds x="820" y="1130" width="100" height="80" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Activity_0ee5z57_di" bpmnElement="Activity_0ee5z57">
@@ -940,23 +780,22 @@ Komplexität
         <dc:Bounds x="740" y="1370" width="100" height="80" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Gateway_1hnrsly_di" bpmnElement="Gateway_1hzspe5">
-        <dc:Bounds x="955" y="1205" width="50" height="50" />
-      </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Event_0i9n24c_di" bpmnElement="Event_1bkbxdn">
         <dc:Bounds x="1052" y="1212" width="36" height="36" />
         <bpmndi:BPMNLabel>
           <dc:Bounds x="1033" y="1255" width="74" height="40" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNEdge id="Association_0pqdpys_di" bpmnElement="Association_0pqdpys">
-        <di:waypoint x="837" y="1327" />
-        <di:waypoint x="1071" y="1510" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_0r0kor8_di" bpmnElement="Association_0r0kor8">
-        <di:waypoint x="840" y="1311" />
-        <di:waypoint x="1224" y="1470" />
-      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="BPMNShape_0rzxthi" bpmnElement="Activity_0opq8yz">
+        <dc:Bounds x="660" y="1130" width="100" height="80" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_03cg92h_di" bpmnElement="Gateway_1uiml6f">
+        <dc:Bounds x="575" y="1205" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_1hnrsly_di" bpmnElement="Gateway_1hzspe5">
+        <dc:Bounds x="955" y="1205" width="50" height="50" />
+      </bpmndi:BPMNShape>
       <bpmndi:BPMNEdge id="Flow_0n37pbt_di" bpmnElement="Flow_0n37pbt">
         <di:waypoint x="600" y="1205" />
         <di:waypoint x="600" y="1170" />
@@ -1009,10 +848,18 @@ Komplexität
         <di:waypoint x="760" y="1170" />
         <di:waypoint x="820" y="1170" />
       </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_0pqdpys_di" bpmnElement="Association_0pqdpys">
+        <di:waypoint x="837" y="1327" />
+        <di:waypoint x="1071" y="1510" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_0r0kor8_di" bpmnElement="Association_0r0kor8">
+        <di:waypoint x="840" y="1311" />
+        <di:waypoint x="1224" y="1470" />
+      </bpmndi:BPMNEdge>
       <bpmndi:BPMNShape id="Event_0l58rne_di" bpmnElement="Event_11tjyob">
         <dc:Bounds x="254" y="502" width="36" height="36" />
         <bpmndi:BPMNLabel>
-          <dc:Bounds x="230" y="545" width="85" height="27" />
+          <dc:Bounds x="230" y="545" width="85" height="40" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Gateway_1c13kir_di" bpmnElement="Gateway_1c13kir" isMarkerVisible="true">
@@ -1122,6 +969,16 @@ Komplexität
           <dc:Bounds x="1608" y="1018" width="68" height="14" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_1up0hvk_di" bpmnElement="Activity_1up0hvk">
+        <dc:Bounds x="2260" y="1390" width="100" height="80" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_1g9nffv_di" bpmnElement="Gateway_1g9nffv" isMarkerVisible="true">
+        <dc:Bounds x="2420" y="1405" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="2413" y="1465" width="63" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Activity_0tjmwl0_di" bpmnElement="Activity_0tjmwl0" isExpanded="true">
         <dc:Bounds x="2550" y="1180" width="490" height="500" />
         <bpmndi:BPMNLabel />
@@ -1163,25 +1020,25 @@ Komplexität
         <di:waypoint x="2683" y="1260" />
         <di:waypoint x="2740" y="1260" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_17qmznw_di" bpmnElement="Flow_17qmznw">
-        <di:waypoint x="2840" y="1260" />
-        <di:waypoint x="2897" y="1260" />
-        <di:waypoint x="2897" y="1405" />
-      </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_0yhxsav_di" bpmnElement="Flow_0yhxsav">
         <di:waypoint x="2683" y="1405" />
         <di:waypoint x="2683" y="1370" />
         <di:waypoint x="2740" y="1370" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0wntcxs_di" bpmnElement="Flow_0wntcxs">
+        <di:waypoint x="2683" y="1455" />
+        <di:waypoint x="2683" y="1490" />
+        <di:waypoint x="2740" y="1490" />
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_18t9zqq_di" bpmnElement="Flow_18t9zqq">
         <di:waypoint x="2840" y="1370" />
         <di:waypoint x="2897" y="1370" />
         <di:waypoint x="2897" y="1405" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_0wntcxs_di" bpmnElement="Flow_0wntcxs">
-        <di:waypoint x="2683" y="1455" />
-        <di:waypoint x="2683" y="1490" />
-        <di:waypoint x="2740" y="1490" />
+      <bpmndi:BPMNEdge id="Flow_17qmznw_di" bpmnElement="Flow_17qmznw">
+        <di:waypoint x="2840" y="1260" />
+        <di:waypoint x="2897" y="1260" />
+        <di:waypoint x="2897" y="1405" />
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_0jxekm5_di" bpmnElement="Flow_0jxekm5">
         <di:waypoint x="2840" y="1490" />
@@ -1202,90 +1059,18 @@ Komplexität
         <di:waypoint x="2897" y="1610" />
         <di:waypoint x="2897" y="1455" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_1viu1wn_di" bpmnElement="Flow_1viu1wn">
-        <di:waypoint x="-322" y="70" />
-        <di:waypoint x="-270" y="70" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_0c9u1r5_di" bpmnElement="Flow_0c9u1r5">
-        <di:waypoint x="-170" y="70" />
-        <di:waypoint x="-116" y="70" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_0hgleva_di" bpmnElement="Flow_0hgleva">
-        <di:waypoint x="-16" y="70" />
-        <di:waypoint x="34" y="70" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_17silvk_di" bpmnElement="Flow_17silvk">
-        <di:waypoint x="134" y="70" />
-        <di:waypoint x="199" y="70" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_1cpyzmz_di" bpmnElement="Flow_1cpyzmz">
-        <di:waypoint x="224" y="45" />
-        <di:waypoint x="224" y="-30" />
-        <di:waypoint x="373" y="-30" />
+      <bpmndi:BPMNShape id="Event_0ztcdfu_di" bpmnElement="Event_1hsljzi">
+        <dc:Bounds x="2427" y="1314" width="36" height="36" />
         <bpmndi:BPMNLabel>
-          <dc:Bounds x="338" y="-47" width="12" height="14" />
+          <dc:Bounds x="2410" y="1284" width="70" height="14" />
         </bpmndi:BPMNLabel>
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_0b6kzjy_di" bpmnElement="Flow_0b6kzjy">
-        <di:waypoint x="224" y="95" />
-        <di:waypoint x="224" y="180" />
-        <di:waypoint x="304" y="180" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_1ccabc5_di" bpmnElement="Event_1ccabc5">
+        <dc:Bounds x="3120" y="1412" width="36" height="36" />
         <bpmndi:BPMNLabel>
-          <dc:Bounds x="262" y="183" width="23" height="14" />
+          <dc:Bounds x="3094" y="1455" width="89" height="14" />
         </bpmndi:BPMNLabel>
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_1r4xwsq_di" bpmnElement="Flow_1r4xwsq">
-        <di:waypoint x="473" y="-30" />
-        <di:waypoint x="610" y="-30" />
-        <di:waypoint x="610" y="45" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_1n4qrut_di" bpmnElement="Flow_1n4qrut">
-        <di:waypoint x="404" y="180" />
-        <di:waypoint x="443" y="180" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_1p7pzdx_di" bpmnElement="Flow_1p7pzdx">
-        <di:waypoint x="543" y="180" />
-        <di:waypoint x="610" y="180" />
-        <di:waypoint x="610" y="95" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_1h1n6ym_di" bpmnElement="Flow_1h1n6ym">
-        <di:waypoint x="635" y="70" />
-        <di:waypoint x="659" y="70" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_0yv7u4a_di" bpmnElement="Flow_0yv7u4a">
-        <di:waypoint x="684" y="45" />
-        <di:waypoint x="684" y="10" />
-        <di:waypoint x="794" y="10" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="758" y="-7" width="12" height="14" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_0ulooyv_di" bpmnElement="Flow_0ulooyv">
-        <di:waypoint x="894" y="10" />
-        <di:waypoint x="974" y="10" />
-        <di:waypoint x="974" y="45" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_0a4ushw_di" bpmnElement="Flow_0a4ushw">
-        <di:waypoint x="684" y="100" />
-        <di:waypoint x="684" y="140" />
-        <di:waypoint x="794" y="140" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="752" y="143" width="23" height="14" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_17cdl0p_di" bpmnElement="Flow_17cdl0p">
-        <di:waypoint x="894" y="140" />
-        <di:waypoint x="974" y="140" />
-        <di:waypoint x="974" y="95" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_0poybv5_di" bpmnElement="Flow_0poybv5">
-        <di:waypoint x="999" y="70" />
-        <di:waypoint x="1054" y="70" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_1hpvrl1_di" bpmnElement="Flow_1hpvrl1">
-        <di:waypoint x="1154" y="70" />
-        <di:waypoint x="1216" y="70" />
-      </bpmndi:BPMNEdge>
+      </bpmndi:BPMNShape>
       <bpmndi:BPMNEdge id="Flow_1uih5po_di" bpmnElement="Flow_1uih5po">
         <di:waypoint x="-197" y="545" />
         <di:waypoint x="-197" y="1230" />
@@ -1401,14 +1186,6 @@ Komplexität
         <di:waypoint x="1562" y="1060" />
         <di:waypoint x="1624" y="1060" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_0zbws6g_di" bpmnElement="Association_0zbws6g">
-        <di:waypoint x="30" y="1270" />
-        <di:waypoint x="-37" y="1294" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_0qhgggf_di" bpmnElement="Association_0qhgggf">
-        <di:waypoint x="-14" y="1191" />
-        <di:waypoint x="-76" y="1139" />
-      </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_0cblzn9_di" bpmnElement="Flow_0cblzn9">
         <di:waypoint x="2207" y="1430" />
         <di:waypoint x="2260" y="1430" />
@@ -1435,6 +1212,94 @@ Komplexität
         <di:waypoint x="3040" y="1430" />
         <di:waypoint x="3120" y="1430" />
       </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_0zbws6g_di" bpmnElement="Association_0zbws6g">
+        <di:waypoint x="30" y="1270" />
+        <di:waypoint x="-37" y="1294" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_0qhgggf_di" bpmnElement="Association_0qhgggf">
+        <di:waypoint x="-14" y="1191" />
+        <di:waypoint x="-71" y="1143" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="TextAnnotation_1ooqc6w_di" bpmnElement="TextAnnotation_1ooqc6w">
+        <dc:Bounds x="-272" y="1300" width="470" height="72" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_0o2a0is_di" bpmnElement="TextAnnotation_0o2a0is">
+        <dc:Bounds x="-100" y="620" width="100" height="43" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_1ij3v01_di" bpmnElement="TextAnnotation_1ij3v01">
+        <dc:Bounds x="-240" y="420" width="100" height="40" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_11c1nyg_di" bpmnElement="TextAnnotation_11c1nyg">
+        <dc:Bounds x="-152" y="1100" width="124" height="43" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_1mjmdva_di" bpmnElement="TextAnnotation_1mjmdva">
+        <dc:Bounds x="-120" y="340" width="190" height="72" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_18l3n58_di" bpmnElement="TextAnnotation_18l3n58">
+        <dc:Bounds x="210" y="1100" width="136" height="40" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_0quuov5_di" bpmnElement="TextAnnotation_0quuov5">
+        <dc:Bounds x="210" y="790" width="391" height="57" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_0teci9p_di" bpmnElement="TextAnnotation_0teci9p">
+        <dc:Bounds x="852" y="830" width="100" height="40" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_0gj1ln4_di" bpmnElement="TextAnnotation_0gj1ln4" bioc:stroke="#ff2600" color:border-color="#ff2600">
+        <dc:Bounds x="14" y="600" width="100" height="100" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_1a4829p_di" bpmnElement="TextAnnotation_1a4829p">
+        <dc:Bounds x="535" y="1400" width="195" height="388" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_0616mt8_di" bpmnElement="TextAnnotation_0616mt8">
+        <dc:Bounds x="1040" y="1510" width="100" height="43" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_1omqp3w_di" bpmnElement="TextAnnotation_1omqp3w">
+        <dc:Bounds x="1180" y="1470" width="170" height="158" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TextAnnotation_0lgqfdz_di" bpmnElement="TextAnnotation_0lgqfdz">
+        <dc:Bounds x="480" y="990" width="100" height="129" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Association_0pzcp1m_di" bpmnElement="Association_0pzcp1m">
+        <di:waypoint x="2" y="560" />
+        <di:waypoint x="-39" y="620" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_15f1m7y_di" bpmnElement="Association_15f1m7y">
+        <di:waypoint x="-113" y="507" />
+        <di:waypoint x="-164" y="460" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_1kwerlk_di" bpmnElement="Association_1kwerlk">
+        <di:waypoint x="0" y="480" />
+        <di:waypoint x="-52" y="412" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_1kuwk1h_di" bpmnElement="Association_1kuwk1h">
+        <di:waypoint x="44" y="560" />
+        <di:waypoint x="59" y="600" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_0or6fj5_di" bpmnElement="Association_0or6fj5">
+        <di:waypoint x="289" y="1190" />
+        <di:waypoint x="270" y="1140" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_0khohkj_di" bpmnElement="Association_0khohkj">
+        <di:waypoint x="305" y="1190" />
+        <di:waypoint x="309" y="847" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Association_0qj195i_di" bpmnElement="Association_0qj195i">
+        <di:waypoint x="899" y="970" />
+        <di:waypoint x="901" y="870" />
+      </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Association_0p4tjnf_di" bpmnElement="Association_0p4tjnf">
         <di:waypoint x="667" y="1131" />
         <di:waypoint x="580" y="1051" />
@@ -1443,150 +1308,6 @@ Komplexität
         <di:waypoint x="698" y="1210" />
         <di:waypoint x="623" y="1400" />
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNShape id="TextAnnotation_0i4kxeg_di" bpmnElement="TextAnnotation_0i4kxeg">
-        <dc:Bounds x="894" y="-90" width="100" height="30" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_1fdepu2_di" bpmnElement="TextAnnotation_1fdepu2">
-        <dc:Bounds x="1164" y="-102" width="170" height="53" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_13jqcae_di" bpmnElement="TextAnnotation_13jqcae">
-        <dc:Bounds x="124" y="-90" width="140" height="30" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_0gij2ee_di" bpmnElement="TextAnnotation_0gij2ee">
-        <dc:Bounds x="-26" y="-90" width="140" height="30" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_172feal_di" bpmnElement="TextAnnotation_172feal">
-        <dc:Bounds x="869" y="263" width="150" height="30" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_0t4vgij_di" bpmnElement="TextAnnotation_0t4vgij">
-        <dc:Bounds x="494" y="-90" width="150" height="30" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_030up9g_di" bpmnElement="TextAnnotation_030up9g">
-        <dc:Bounds x="535" y="263" width="150" height="30" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_1ajut2o_di" bpmnElement="TextAnnotation_1ajut2o">
-        <dc:Bounds x="344" y="262" width="160" height="30" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_1ooqc6w_di" bpmnElement="TextAnnotation_1ooqc6w">
-        <dc:Bounds x="-272" y="1300" width="470" height="68" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_0o2a0is_di" bpmnElement="TextAnnotation_0o2a0is">
-        <dc:Bounds x="-100" y="620" width="100" height="39" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_1ij3v01_di" bpmnElement="TextAnnotation_1ij3v01">
-        <dc:Bounds x="-240" y="420" width="100" height="30" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_11c1nyg_di" bpmnElement="TextAnnotation_11c1nyg">
-        <dc:Bounds x="-152" y="1100" width="124" height="39" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_1mjmdva_di" bpmnElement="TextAnnotation_1mjmdva">
-        <dc:Bounds x="-120" y="340" width="190" height="68" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_18l3n58_di" bpmnElement="TextAnnotation_18l3n58">
-        <dc:Bounds x="210" y="1100" width="136" height="30" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_0quuov5_di" bpmnElement="TextAnnotation_0quuov5">
-        <dc:Bounds x="210" y="790" width="391" height="53" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_0teci9p_di" bpmnElement="TextAnnotation_0teci9p">
-        <dc:Bounds x="852" y="830" width="100" height="30" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_0gj1ln4_di" bpmnElement="TextAnnotation_0gj1ln4" bioc:stroke="#ff2600" color:border-color="#ff2600">
-        <dc:Bounds x="14" y="600" width="100" height="96" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNEdge id="Association_1dtvqcv_di" bpmnElement="Association_1dtvqcv">
-        <di:waypoint x="889" y="-28" />
-        <di:waypoint x="926" y="-60" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_0eop8i9_di" bpmnElement="Association_0eop8i9">
-        <di:waypoint x="1134" y="30" />
-        <di:waypoint x="1192" y="-49" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_0b8126w_di" bpmnElement="Association_0b8126w">
-        <di:waypoint x="109" y="30" />
-        <di:waypoint x="165" y="-60" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_1k945uv_di" bpmnElement="Association_1k945uv">
-        <di:waypoint x="-46" y="30" />
-        <di:waypoint x="14" y="-60" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_165azaq_di" bpmnElement="Association_165azaq">
-        <di:waypoint x="869" y="180" />
-        <di:waypoint x="922" y="263" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_1d1qzp2_di" bpmnElement="Association_1d1qzp2">
-        <di:waypoint x="473" y="-49" />
-        <di:waypoint x="504" y="-60" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_05xuy2s_di" bpmnElement="Association_05xuy2s">
-        <di:waypoint x="531" y="220" />
-        <di:waypoint x="571" y="263" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_1f9h0cx_di" bpmnElement="Association_1f9h0cx">
-        <di:waypoint x="370" y="220" />
-        <di:waypoint x="388" y="262" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_0pzcp1m_di" bpmnElement="Association_0pzcp1m">
-        <di:waypoint x="2" y="560" />
-        <di:waypoint x="-39" y="620" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_15f1m7y_di" bpmnElement="Association_15f1m7y">
-        <di:waypoint x="-113" y="507" />
-        <di:waypoint x="-175" y="450" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_1kwerlk_di" bpmnElement="Association_1kwerlk">
-        <di:waypoint x="0" y="480" />
-        <di:waypoint x="-55" y="408" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_1kuwk1h_di" bpmnElement="Association_1kuwk1h">
-        <di:waypoint x="44" y="560" />
-        <di:waypoint x="59" y="600" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_0or6fj5_di" bpmnElement="Association_0or6fj5">
-        <di:waypoint x="289" y="1190" />
-        <di:waypoint x="266" y="1130" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_0khohkj_di" bpmnElement="Association_0khohkj">
-        <di:waypoint x="305" y="1190" />
-        <di:waypoint x="309" y="843" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Association_0qj195i_di" bpmnElement="Association_0qj195i">
-        <di:waypoint x="899" y="970" />
-        <di:waypoint x="902" y="860" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNShape id="TextAnnotation_0616mt8_di" bpmnElement="TextAnnotation_0616mt8">
-        <dc:Bounds x="1040" y="1510" width="100" height="39" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_1omqp3w_di" bpmnElement="TextAnnotation_1omqp3w">
-        <dc:Bounds x="1180" y="1470" width="170" height="154" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_0lgqfdz_di" bpmnElement="TextAnnotation_0lgqfdz">
-        <dc:Bounds x="480" y="990" width="100" height="125" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="TextAnnotation_1a4829p_di" bpmnElement="TextAnnotation_1a4829p">
-        <dc:Bounds x="535" y="1400" width="195" height="384" />
-        <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
     </bpmndi:BPMNPlane>
   </bpmndi:BPMNDiagram>
 </bpmn2:definitions>

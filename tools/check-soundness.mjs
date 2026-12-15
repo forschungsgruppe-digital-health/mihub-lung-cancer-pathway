@@ -34,6 +34,7 @@
 import { readFileSync } from 'node:fs';
 import { resolveBpmnFiles } from './bpmn-files.mjs';
 import { indexFromXml, labelForId } from './element-names.mjs';
+import { routesFor, routeVariant } from './soundness-routes.mjs';
 
 // Default host port 8090 (matches the documented `docker run -p 8090:8080` and avoids
 // colliding with services commonly on 8080). Override with SOUNDNESS_URL.
@@ -48,7 +49,10 @@ if (!files.length) {
 }
 
 async function check(file) {
-  const xml = readFileSync(file, 'utf8');
+  return checkXml(readFileSync(file, 'utf8'));
+}
+
+async function checkXml(xml) {
   // id → editor label, so the analyzer's element ids are locatable by a reviewer.
   let index = new Map();
   try { index = await indexFromXml(xml); } catch { /* malformed model → analyzer reports it below */ }
@@ -69,6 +73,8 @@ async function check(file) {
     if (viol.length)
       return {
         kind: 'VIOLATION',
+        properties: viol.map((v) => v.property),
+        dead: (viol.find((v) => v.property === 'NoDeadActivities')?.problematic_elements || []).map((id) => labelForId(id, index)),
         detail: viol
           .map((v) => {
             const els = (v.problematic_elements || []).slice(0, 4).map((id) => labelForId(id, index));
@@ -83,6 +89,31 @@ async function check(file) {
   } finally {
     clearTimeout(timer);
   }
+}
+
+/**
+ * Alternative entry routes (tools/soundness-routes.json): check each declared route on its own,
+ * in addition to the combined run above. Informational — it never changes the verdict or the
+ * counters. A route is "clean" when nothing but NoDeadActivities is reported; an activity counts
+ * as dead only if it is dead in EVERY route (it may belong to another route).
+ */
+async function checkRoutes(file) {
+  const routes = routesFor(file);
+  if (!routes) return;
+  const xml = readFileSync(file, 'utf8');
+  const results = [];
+  for (const route of routes) {
+    let r;
+    try { r = await checkXml(routeVariant(xml, routes, route)); } catch (e) { r = { kind: 'ERROR', detail: e.message }; }
+    results.push(r);
+    console.log(`    ROUTE "${route.label}" (${route.start}): ${r.kind}: ${r.detail}`);
+  }
+  const verdicts = results.every((r) => r.kind === 'SOUND' || r.kind === 'VIOLATION');
+  if (!verdicts) return console.log('    ROUTES: no verdict for at least one route.');
+  const other = [...new Set(results.flatMap((r) => (r.properties || []).filter((p) => p !== 'NoDeadActivities')))];
+  const deadEverywhere = results.map((r) => new Set(r.dead || [])).reduce((a, b) => new Set([...a].filter((x) => b.has(x))));
+  if (!other.length && !deadEverywhere.size) console.log('    ROUTES: every declared entry route completes properly; no activity is dead in all routes.');
+  else console.log(`    ROUTES: findings remain — ${[...other, ...(deadEverywhere.size ? [`dead in all routes: ${[...deadEverywhere].join(', ')}`] : [])].join('; ')}`);
 }
 
 // Fail fast with guidance if the analyzer is not reachable at all.
@@ -104,7 +135,9 @@ for (const file of files) {
   if (r.kind === 'VIOLATION') violations++;
   if (r.kind === 'INCONCLUSIVE' || r.kind === 'ERROR') inconclusive++;
   console.log(`${icon[r.kind]} ${file}`);
-  console.log(`    ${r.kind}: ${r.detail}\n`);
+  console.log(`    ${r.kind}: ${r.detail}`);
+  await checkRoutes(file);
+  console.log('');
 }
 
 console.log('---------------------------------------------------------------');

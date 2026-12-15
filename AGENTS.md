@@ -9,8 +9,8 @@ acceptance-test gate in `docs/governance/`; do not duplicate them.
 ## What this repo is
 
 A set of **BPMN 2.0 models of the lung-cancer patient pathway** (one overarching
-pathway + nine sub-pathways: initial-entry, screening, diagnostic, patient-consultation, tumor-board,
-molecular-tumor-board, treatment, palliative-care (WIP draft), aftercare — the current
+pathway + eleven sub-pathways: initial-entry, screening, diagnostic, patient-consultation, tumor-board,
+molecular-tumor-board, treatment-planning, treatment, study-inclusion (MASTER programme, from MiHUBx), palliative-care (WIP draft), aftercare — the current
 inventory is `models/README.md`), developed in the MiHUB project (TU Dresden /
 Forschungsgruppe Digital Health). The models live under `models/` (naming convention
 `lung-cancer-<phase>-pathway`, ADR-0004); each `.bpmn` source has a paired `.svg` render. The repository is **model-only**, is **published openly (models CC BY-SA 4.0, documentation CC BY 4.0 — ADR-0005, `REUSE.toml`)**
@@ -28,8 +28,11 @@ There is no application here.
   `models/README.md`, the acceptance-test instrument in `docs/governance/`, `README.md`,
   `LICENSE`, `CITATION.cff`, `DISCLAIMER.md`, `CHANGELOG.md`, `AI_USAGE.md`, `LICENSES/` and `REUSE.toml` — models CC BY-SA 4.0, everything else CC BY 4.0.
   `docs/decisions/`, `docs/model-issues/`, this file, `CONTRIBUTING.md`, `CONVENTIONS.md`,
-  `skills/`, `tools/`, `.github/` and the loose `docs/*.md` research notes at the docs root are
+  `skills/`, `tools/`, `.github/`, `sources/` and the loose `docs/*.md` research notes at the docs root are
   export-ignored (verify with `git archive HEAD | tar -t`).
+- **Upstream source files** (`sources/<publisher>/`): unchanged third-party originals kept for
+  provenance only — not project models, outside the quality gate and the naming convention, added by
+  humans or on explicit maintainer instruction ([`docs/decisions/0006`](docs/decisions/0006-upstream-source-files.md)).
 - **Dev/CI tooling:** a `package.json` (devDependencies only, `private`, `type: module`)
   plus `tools/`. `node_modules/` is **git-ignored and never committed** — so the
   toolchain never pollutes the published artifact. Rationale: [`docs/decisions/0001`](docs/decisions/0001-repo-tooling-and-conformance-gate.md).
@@ -54,14 +57,14 @@ Run `npm ci` once (Node ≥ 18), then `npm run check:conformance`. To register a
 `.bpmn` location, edit `ROOTS` in `tools/bpmn-files.mjs` (the single file-discovery source).
 
 > The CI aggregator currently runs **advisory (warn-only)**: the existing models carry structural
-> defects and 13 `bpmn:InclusiveGateway`s (OR — treatment 2, aftercare 4, palliative-care 7; `npm run check:metrics` is the authoritative count), so the gate **reports** these as warnings but does **not** fail the check or block PRs (env `CONFORMANCE_WARN_ONLY` in `.github/workflows/ci.yml`; local default stays strict). The naming convention (`npm run check:naming`) is enforced as its own **blocking** CI step. Naming and roundtrip are green on every model, the XSD core on all but the overarching model: the `cp:` (BPMN4CP) extension content is modelled by the moddle descriptor `tools/moddle/bpmn4cp.json` (registered via `tools/moddle/descriptors.mjs`) and round-trips losslessly; only `i18n:` attributes pass through as unknown attributes. The `cp:qualityIndicator` elements are direct children of the process **by design** (BPMN4CP clinical-pathway extension; maintainer decision 2026-09-04 — not a defect), so the informational XSD-core layer validates a *core view* with the BPMN4CP elements excluded (`tools/xsd-core-view.mjs`) and a failure there is a genuine BPMN-core deviation — today only the overarching model's un-namespaced DI colour attributes (informational; `docs/model-issues/2026-09-04-xsd-core-extension-placement.md`, Issue X2). Hard enforcement is re-enabled after the remodel. Greening it is tracked work (see `docs/decisions/0001`), and it
+> defects and 10 `bpmn:InclusiveGateway`s (OR — palliative-care 7, study-inclusion 3; `npm run check:metrics` is the authoritative count), so the gate **reports** these as warnings but does **not** fail the check or block PRs (env `CONFORMANCE_WARN_ONLY` in `.github/workflows/ci.yml`; local default stays strict). The naming convention (`npm run check:naming`) is enforced as its own **blocking** CI step. Naming and roundtrip are green on every model, the XSD core on all but the overarching model: the `cp:` (BPMN4CP) extension content is modelled by the moddle descriptor `tools/moddle/bpmn4cp.json` (registered via `tools/moddle/descriptors.mjs`) and round-trips losslessly; only `i18n:` attributes pass through as unknown attributes. The `cp:qualityIndicator` elements are direct children of the process **by design** (BPMN4CP clinical-pathway extension; maintainer decision 2026-09-04 — not a defect), so the informational XSD-core layer validates a *core view* with the BPMN4CP elements excluded (`tools/xsd-core-view.mjs`) and a failure there is a genuine BPMN-core deviation — today only the overarching model's un-namespaced DI colour attributes (informational; `docs/model-issues/2026-09-04-xsd-core-extension-placement.md`, Issue X2). Hard enforcement is re-enabled after the remodel. Greening it is tracked work (see `docs/decisions/0001`), and it
 > requires modelling + clinical judgment — agents must not "fix" pathway logic
 > unilaterally.
 
 ## Acceptance Test (the human + tool gate)
 
 Formal sign-off of a model uses the **Acceptance Test instrument** in
-[`docs/governance/`](docs/governance/) — the Checkliste (the instrument, v0.3.1) plus the Handout (v0.2, same criteria IDs) and the Protokoll template (v1.0, criteria basis: instrument v0.3.1).
+[`docs/governance/`](docs/governance/) — the Checkliste (the instrument, v0.4.0) plus the Handout (v0.2, same criteria IDs) and the Protokoll template (v1.0, criteria basis: instrument v0.4.0).
 Method column: **A** = automatable tool (the gate above), **R** = review, **K** =
 consensus. The automatable criteria (SYN-1/2/4/5, STR-1..4) are tooled; the clinical
 (SEM) and pragmatic (PRA) criteria, the three gates, and the overall decision are
@@ -70,9 +73,15 @@ consensus. The automatable criteria (SYN-1/2/4/5, STR-1..4) are tooled; the clin
 ## Conventions (see `CONVENTIONS.md` for the full reference — link, don't restate)
 
 - **Labels:** verb + object for activities; gateways as questions (SYN-3).
+- **Role and person terms (German labels):** gender-neutral, function or facility instead of person,
+  "Patient:in" as the only person term — `CONVENTIONS.md` § 4.3.
 - **No OR-gateways** (use XOR/AND) — SYN-5 / CONVENTIONS R5; enforced by the gate.
 - **Declared conformance class: Analytic** (minus OR-gateways) — see `docs/decisions/0001`.
 - **Decompose** levels > ~50 elements via Call Activities (SYN-4).
+- **Process ids:** the process a call activity targets is `Process_lung-cancer-<phase>-pathway`
+  (same `<phase>` as the file name). In a model with several pools the maintainer decides per model
+  which pool carries it (so far the patient pool); further pools with their own flow get
+  `Process_lung-cancer-<phase>-pathway_<role>`.
 - **Conventional Commits**; scope = the pathway file (`feat(aftercare)!: …`, `docs(overarching): …`).
 - **Language:** the repo default is **German** (README, CONVENTIONS, governance instrument).
   **Technical documentation is written in English** (ADRs in `docs/decisions/`, this file,
@@ -122,6 +131,14 @@ Claude Code discovers them via `.claude/skills` → `../skills`; Codex/Copilot v
   rename (the ADR-0004 naming convention) is the one operation the hook leaves open —
   the read-only rule above still applies to it. Other tools must honor the same rule.
   (Humans editing models follow `CONTRIBUTING.md`.)
+  **Exception — explicit human instruction (maintainer decision 2026-12-14):** an agent may change
+  a model when a human maintainer explicitly instructs that specific change (in the issue, the PR or
+  the session that produces it). The agent then (1) changes only what was instructed and decides no
+  clinical content itself, (2) states the instruction and the exact scope in the PR description and
+  in `AI_USAGE.md`, (3) runs the quality gate and reports any difference in findings, and (4) leaves
+  the change to a **downstream human review** — the PR is reviewed and merged by a human, and a
+  content change is re-confirmed in the acceptance test (SEM-6). Without such an instruction the
+  read-only rule applies unchanged; the hook stays in place and is not to be bypassed by default.
 - **No real patient data.** Use only synthetic / abstract pathway content. Never
   commit patient data, even realistic-looking.
 - **Keep the AI-usage disclosure current.** [`AI_USAGE.md`](AI_USAGE.md) (EU AI Act Art. 50 / COPE)

@@ -44,6 +44,7 @@ non-blocking via `.github/workflows/soundness.yml` (the analyzer as a service co
 
 ## Hard rules
 
+- **Alternative entry routes:** for models declared in `tools/soundness-routes.json` the wrapper also prints one `ROUTE "<label>" (<start id>)` line per declared route and a closing `ROUTES:` line. Report both the combined verdict and the per-route result; the per-route result is evidence for a justified obligation ("Auflage begründet") in the acceptance record, never a pass (ADR-0003, amendment 2026-12-15).
 - **Never** treat INCONCLUSIVE or ERROR as sound, and never flip the `bpmn-acceptance`
   Protokoll STR rows from `HUMAN-INPUT-NEEDED` to ✓ on an INCONCLUSIVE or ERROR result.
 - As of the 2026-06-25 pilot (run over the seven models then in the set; the set is now

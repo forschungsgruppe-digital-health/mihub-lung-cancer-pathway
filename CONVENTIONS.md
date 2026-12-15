@@ -158,6 +158,36 @@ Intersektorale Patientenpfade umfassen typischerweise mehrere Einrichtungen und 
 
 > _Quelle: BPMN 2.0 Specification (OMG, ISO/IEC 19510) [9]; Trisotech (2022) [8]._
 
+### 4.3 Schreibweise von Rollen und Personen
+
+Die Regeln gelten für die deutschen Beschriftungen von Pools, Lanes, Aktivitäten, Ereignissen, Gateways, Datenobjekten und Anmerkungen. Die englischen Übersetzungen sind nicht betroffen. Bevorzugt wird immer die geschlechtsneutrale Form.
+
+| Nr. | Regel | Beispiel |
+| --- | ----- | -------- |
+| S1 | **Funktion oder Einrichtung statt Person.** Pools und Lanes nennen die Praxis, die Abteilung oder die Tätigkeit | „Hausärztliche Praxis“ statt „Hausarzt“, „Radiologie“ statt „Radiologe“, „Erstbefundung (Radiologie)“ statt „Erstbefunder“ |
+| S2 | **Einzige Personenbezeichnung ist „Patient:in“** (Doppelpunkt). Dafür gibt es kein neutrales Wort, das nicht auch Angehörige meint. Im Screening heißt es „Versicherte Person“, weil dort noch niemand erkrankt ist | „Patient:in aufklären“, „Entscheidung der Patient:in“ |
+| S3 | **Singular, keine Abkürzung** | „Patient:in“ statt „Pat.“ oder „Patient:innen“ |
+| S4 | **Feste Fachbegriffe und Zusammensetzungen bleiben** | Patientengespräch, Patientenaufklärung, Patientenpfad, Arztbrief |
+| S5 | **Zitate bleiben wörtlich.** Leitlinienzitate, Kapiteltitel und Rechtsbegriffe werden nicht umformuliert | „Kap. 11 Psychoonkologische Versorgung von Patienten mit Lungenkarzinomen“ |
+| S6 | **„Pneumologie“** statt „Pulmologie“ | „pneumologische Praxis“ |
+| S7 | **Im Fließtext** die adjektivische Form oder die Einrichtung | „hausärztlich“, „fachärztliche Praxis“, „Behandlungsteam“ statt „Arzt“ |
+
+Einheitliche Bezeichnungen:
+
+| Statt | Einheitlich |
+| ----- | ----------- |
+| Patient, Patienten, Pat., Patient:innen | Patient:in |
+| Hausarzt, Hausarzt:-ärztin, Hausärzt:in, Hausärzt:innen | Hausärztliche Praxis |
+| Facharzt | Fachärztliche Praxis |
+| Zuweiser, Zuweiser:in, Überweisende | Zuweisende Einrichtung |
+| Nachsorger | Nachsorgende Praxis |
+| Onkologe, Pneumologe, Pathologe, Radiologe, Humangenetiker:in | Onkologie, Pneumologie, Pathologie, Radiologie, Humangenetik |
+| Arzt, Ärzt:innen | Behandlungsteam, im Fließtext „ärztlich“ |
+
+**Geltung.** Die Regeln gelten für neue und für im Projekt feinmodellierte Modelle. Modelle, die unverändert aus Vorarbeiten übernommen sind, behalten die Schreibweise der Quelle, damit sie als unverändert übernommen ausgewiesen werden können. In einem abgenommenen Modell ist die Anpassung eine redaktionelle Änderung und wird in der Abnahmedokumentation vermerkt. Ob ein Pool eine Organisation oder eine Phase bezeichnet, regelt Abschnitt 4.2 und nicht diese Schreibweise.
+
+> _Festlegung des Maintainers vom 14.12.2026 auf Grundlage einer Bestandsaufnahme aller Modelle. KI-gestützt formuliert._
+
 ---
 
 ## 5 Klinische Domänenrichtlinien
