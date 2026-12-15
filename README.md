@@ -148,11 +148,7 @@ Alle Modelle liegen im Verzeichnis [`models/`](./models/) (Namenskonvention `lun
 - **BPMN** (`.bpmn`): Maschinenlesbare BPMN-2.0-Quelldatei, direkt bearbeitbar mit gängigen BPMN-Editoren (s. u.)
 - **SVG** (`.svg`): Skalierbare Vektorgrafik zur menschenlesbaren Visualisierung, darstellbar im Browser oder in Vektorgrafik-Software
 
-> **Hinweis zur Anzeige:** Die SVG-Vorschau auf GitHub skaliert jede Grafik auf maximal 600 px Breite. Die großformatigen Modelle (übergreifender Pfad, Früherkennung) sind darin **nicht lesbar**. Für die volle Auflösung auf der Dateiseite die Schaltfläche **„Download raw file“** (Symbol rechts oben) nutzen oder die Grafik in einem eigenen Browser-Tab öffnen und dort zoomen.
-
-**Beispielansicht — Teilpfad Tumorboard** (klein genug für die Vorschau; die übrigen Modelle wie oben beschrieben öffnen):
-
-[![Teilpfad Tumorboard — BPMN-Diagramm](./models/lung-cancer-tumor-board-pathway.svg)](./models/lung-cancer-tumor-board-pathway.svg)
+> **Hinweis zur Anzeige:** Die SVG-Vorschau auf GitHub skaliert jede Grafik auf maximal 600 px Breite. Die großformatigen Modelle, darunter der übergreifende Pfad und alle in MiHUB modellierten Teilpfade, sind darin **nicht lesbar**. Für die volle Auflösung auf der Dateiseite die Schaltfläche **„Download raw file“** (Symbol rechts oben) nutzen oder die Grafik in einem eigenen Browser-Tab öffnen und dort zoomen.
 
 ### Übergreifender Patientenpfad
 
