@@ -209,6 +209,7 @@ ist nicht vorgesehen; die Zuordnung erfolgt über die Commit-Historie.
 | 2026-12-14 | Neue Artefaktklassen „Herkunftsdokumentation der Quelldateien“ (`sources/`, ADR-0006) und „Modell Studieneinschluss“ (KI-gestützte Übersetzung) sowie neue Modellversion Claude Fable 5.2 ergänzt |
 | 2026-12-15 | Artefaktklasse „Teilpfad Nachsorge, Fassung vom 15.12.2026“ ergänzt (Modelländerung auf ausdrückliche Anweisung des Maintainers) |
 | 2026-12-15 | Abnahmedokumentation Nachsorge: Sichtprüfung der Strukturkriterien und Gegenlesen von Kapitel 16 der S3-Leitlinie (Langversion 5.1) KI-gestützt ergänzt (#161). Keine Modelländerung, keine Abnahmeentscheidung |
+| 2026-12-15 | Die übernommenen Modelle Patientengespräch, Tumorboard und Molekulares Tumorboard auf ausdrückliche Anweisung des Maintainers aus `models/` entfernt (KI-gestützt, keine inhaltliche Änderung an verbleibenden Modellen). Neue Commits führen den Maintainer als Autor und Claude in der Zeile `Co-Authored-By`. `.mailmap` bildet den früheren Autoreneintrag „Claude“ in der Anzeige auf den Maintainer ab, die Kennzeichnung der KI-Beiträge über `Co-Authored-By` und dieses Dokument bleibt bestehen |
 
 ## 10. Offene Punkte
 

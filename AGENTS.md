@@ -9,8 +9,7 @@ acceptance-test gate in `docs/governance/`; do not duplicate them.
 ## What this repo is
 
 A set of **BPMN 2.0 models of the lung-cancer patient pathway** (one overarching
-pathway + eleven sub-pathways: initial-entry, screening, diagnostic, patient-consultation, tumor-board,
-molecular-tumor-board, treatment-planning, treatment, study-inclusion (MASTER programme, from MiHUBx), palliative-care (WIP draft), aftercare — the current
+pathway + eight sub-pathways: initial-entry, screening, diagnostic, treatment-planning, treatment, study-inclusion (MASTER programme, from MiHUBx), palliative-care (WIP draft), aftercare; the adopted patient-consultation, tumor-board and molecular-tumor-board models were removed from `models/` on 2026-12-15, last state on branch `archive/adopted-models-0.7.0-rc.2` — the current
 inventory is `models/README.md`), developed in the MiHUB project (TU Dresden /
 Forschungsgruppe Digital Health). The models live under `models/` (naming convention
 `lung-cancer-<phase>-pathway`, ADR-0004); each `.bpmn` source has a paired `.svg` render. The repository is **model-only**, is **published openly (models CC BY-SA 4.0, documentation CC BY 4.0 — ADR-0005, `REUSE.toml`)**

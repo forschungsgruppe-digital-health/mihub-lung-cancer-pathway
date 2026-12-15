@@ -34,7 +34,6 @@ Die Angaben sind keine Rechtsauskunft.
 
 ## Verwendung in MiHUB
 
-Die Modelle `lung-cancer-overarching-`, `-diagnostic-`, `-patient-consultation-`, `-tumor-board-`,
-`-molecular-tumor-board-` und `-treatment-pathway` in [`models/`](../../models/) sind aus der
+Die Modelle `lung-cancer-overarching-`, `-diagnostic-` und `-treatment-pathway` in [`models/`](../../models/) sind aus der
 Vorlage abgeleitet (übersetzt, zusammengeführt, ergänzt). Herkunft je Modell:
 [`models/README.md`](../../models/README.md) und ADR-0005.

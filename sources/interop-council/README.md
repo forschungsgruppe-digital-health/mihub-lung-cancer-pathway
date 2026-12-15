@@ -40,8 +40,8 @@ Prüfsummen (SHA-256) stehen in [`SHA256SUMS`](SHA256SUMS). Prüfen mit
 | `interop-council-facharzt.bpmn` | `facharzt.bpmn` | Facharzt | nicht feinmodelliert, nur Quelle |
 | `interop-council-radiologie.bpmn` | `radiologie.bpmn` | Radiologie | nicht feinmodelliert, nur Quelle |
 | `interop-council-molpath.bpmn` | `molpath.bpmn` | Molekularpathologie | nicht feinmodelliert, nur Quelle |
-| `interop-council-tumorkonferenz.bpmn` | `tumorkonferenz.bpmn` | Tumorkonferenz | in `models/lung-cancer-tumor-board-pathway` teilweise übernommen (ADR-0005) |
-| `interop-council-molekulares-tumorboard.bpmn` | `molekulares-tumorboard.bpmn` | Molekulares Tumorboard | in `models/lung-cancer-molecular-tumor-board-pathway` übernommen (ADR-0005) |
+| `interop-council-tumorkonferenz.bpmn` | `tumorkonferenz.bpmn` | Tumorkonferenz | bis Release 0.7.0-rc.2 in `models/lung-cancer-tumor-board-pathway` teilweise übernommen (ADR-0005), seit 15.12.2026 nicht mehr in `models/` |
+| `interop-council-molekulares-tumorboard.bpmn` | `molekulares-tumorboard.bpmn` | Molekulares Tumorboard | bis Release 0.7.0-rc.2 in `models/lung-cancer-molecular-tumor-board-pathway` übernommen (ADR-0005), seit 15.12.2026 nicht mehr in `models/` |
 | `interop-council-op.bpmn` | `op.bpmn` | Operation | nicht feinmodelliert, nur Quelle |
 | `interop-council-strahlentherapie.bpmn` | `strahlentherapie.bpmn` | Strahlentherapie | nicht feinmodelliert, nur Quelle |
 | `interop-council-systemische-therapie.bpmn` | `systemische-therapie.bpmn` | Systemische Therapie | nicht feinmodelliert, nur Quelle |

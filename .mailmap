@@ -10,6 +10,11 @@
 # Marcel Susky — canonical: the institutional address present in the history.
 Marcel Susky <marcel.susky@tu-dresden.de> M. Susky <31925243+msusky@users.noreply.github.com>
 
+# AI-assisted commits authored as "Claude" (2026-12-14/15) — displayed under the maintainer who
+# instructed and is responsible for them (maintainer decision 2026-12-15). The AI contribution stays
+# disclosed through the `Co-Authored-By: Claude …` trailer of each commit and in AI_USAGE.md.
+Marcel Susky <marcel.susky@tu-dresden.de> Claude <noreply@anthropic.com>
+
 # Rebecca Scheel — no institutional mailbox appears in the history; canonical = the GitHub
 # noreply address of @resc11 (legacy form, recognised by GitHub). Replace with a verified
 # institutional address if one is preferred. The personal address below also appears under the
