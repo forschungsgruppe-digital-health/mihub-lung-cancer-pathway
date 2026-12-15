@@ -11,7 +11,7 @@ Er ist Teil des Release-Archivs.
 - **Pflichtangaben:** Modell, Version mit Commit, Verfahren (Termin oder Kommentierungsverfahren mit Frist), Kriteriengrundlage, Ergebnis je Kriterium, Auswertung der drei Gates, Auflagen mit Maßnahme, Verantwortung und Frist, Entscheidung, Quelle.
 - **Kriteriengrundlage:** [Abnahmetest-Instrument v0.4.0](../abnahme-checkliste-bpmn-patientenpfad.md), Verfahren und Nachweise nach § 3a. Vorlage für Termine: [`../abnahme-protokoll-bpmn-patientenpfad.md`](../abnahme-protokoll-bpmn-patientenpfad.md).
 - **Die Entscheidung treffen Menschen.** Werkzeuge und Agenten liefern Belege und übertragen Dokumentation, sie stempeln keine Abnahme (`AGENTS.md`).
-- **Übernommene Modelle** (Patientengespräch, Tumorboard, molekulares Tumorboard, Studieneinschluss) durchlaufen keinen Abnahmetest und haben hier keine Datei. Für den Studieneinschluss ist als beteiligter Projektpartner vorgemerkt: [PLATZHALTER: NCT Dresden].
+- **Übernommene Modelle** (Patientengespräch, Tumorboard, molekulares Tumorboard, Studieneinschluss) durchlaufen keinen Abnahmetest und haben hier keine Datei. Für den Studieneinschluss ist als beteiligter Projektpartner vorgemerkt: [PLATZHALTER: NCT Dresden (Projektpartner in MiHUB)].
 - **Beteiligte Projektpartner** stehen bis zur Bestätigung als Platzhalter in den einzelnen Dokumenten (Angabe des Maintainers vom 15.12.2026).
 
 ## Stand am 14.12.2026
