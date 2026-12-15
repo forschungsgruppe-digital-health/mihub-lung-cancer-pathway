@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.7.0-rc.2](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/compare/v0.7.0-rc.1...v0.7.0-rc.2) (2026-12-15)
+
+
+### Documentation & governance
+
+* **aftercare:** soundness justification by review and guideline re-read against long version 5.1 ([#161](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/161)) ([d41cf02](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/d41cf0278a13fe99d2fd4d23249705317705cb24))
+* **aftercare:** soundness justification by review and guideline re-read against long version 5.1 ([#161](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/issues/161)) ([1f22827](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/1f22827b66be048a34c88a1e46a8178a8b4cd668))
+* **readme:** remove the example view of the tumor-board sub-pathway ([27b2597](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/27b25978d62e876fd3aa699a28f6bacdab36e845))
+* **readme:** remove the example view of the tumor-board sub-pathway ([08e504c](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/commit/08e504cb06bf68748616bf508e8432d64a648462))
+
 ## [0.7.0-rc.1](https://github.com/forschungsgruppe-digital-health/mihub-lung-cancer-pathway/compare/v0.6.3-rc.1...v0.7.0-rc.1) (2026-12-15)
 
 
