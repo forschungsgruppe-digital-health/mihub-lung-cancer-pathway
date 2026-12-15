@@ -28,7 +28,7 @@
 | SYN-3 | Aktivitäten als Verb + Objekt | ☐ ja ☐ nein | 25 Aufgaben, alle als Verb und Objekt benannt (Sichtprüfung des Modellierungsteams) | |
 | SYN-4 | Höchstens 50 Symbole, sonst dekomponiert | ☐ ja ☐ nein | 42 Knoten auf der Hauptebene, 16 und 10 in den beiden Teilprozessen. `check:metrics` meldet als Hinweis 134 Flusselemente, weil es Sequenzflüsse und Datenobjekte mitzählt | |
 | SYN-5 | Gepaarte Verzweigungen, kein OR-Gateway | ☐ ja ☐ nein | `check:metrics`: kein OR-Gateway (vorher 4). 14 XOR-Verzweigungen mit Frage und beschrifteten Ausgängen, 12 XOR-Zusammenführungen, 2 AND-Paare | |
-| STR-1 | Jeder Durchlauf kann das Ende erreichen | ☐ ja ☐ nein | Lauf von `check:soundness` steht aus (Analysewerkzeug lokal nicht erreichbar). Eigene Zustandsraumprüfung des Modellierungsteams ohne Befund: 68 Knoten, 82 Flüsse, 688 Zustände | |
+| STR-1 | Jeder Durchlauf kann das Ende erreichen | ☐ ja ☐ nein | `check:soundness` im CI-Lauf zum Pull Request #162: INCONCLUSIVE, weil das Werkzeug das Zeitereignis „Warten bis Nachsorgetermin“ (`Event_1lwreze`) nicht unterstützt. Kein gemeldeter Verstoß. Eigene Zustandsraumprüfung des Modellierungsteams ohne Befund: 68 Knoten, 82 Flüsse, 688 Zustände. Sichtprüfung mit Begründung nach Abschnitt 3a steht aus | |
 | STR-2 | Am Ende keine offenen Parallelzweige | ☐ ja ☐ nein | wie STR-1 | |
 | STR-3 | Keine toten oder unerreichbaren Aktivitäten | ☐ ja ☐ nein | wie STR-1 | |
 | STR-4 | Kein Deadlock oder Livelock | ☐ ja ☐ nein | wie STR-1 | |
@@ -55,7 +55,7 @@
 
 | Nr. | Bezug | Punkt | Maßnahme | Verantwortlich | Frist | Status |
 |---|---|---|---|---|---|---|
-| 1 | STR-1 bis STR-4 | Lauf der Strukturprüfung im Repository steht aus | `npm run check:soundness` mit dem Analysewerkzeug ausführen, Befunde begründen | Modellierungsteam | vor der Abnahme | offen |
+| 1 | STR-1 bis STR-4 | Die Strukturprüfung endet mit INCONCLUSIVE (Zeitereignis `Event_1lwreze`, #161) | Sichtprüfung mit dokumentierter Begründung nach Abschnitt 3a | Modellierungsteam | vor der Abnahme | offen |
 | 2 | SEM-2 | Leitlinienanmerkungen sind an der Langversion 5.0 der S3-Leitlinie gelesen | Kapitel 16 der Langversion 5.1 gegenlesen | Modellierungsteam | vor der Abnahme | offen |
 | 3 | SEM-6, PRA-1 | Die Fassung vom 15.12.2026 ändert den Ablauf gegenüber dem kommentierten Stand | Sichtung und Rückmeldung der Projektpartner bis 23.12.2026. Die Frist ist kürzer als die zwei Wochen nach Abschnitt 3a des Instruments | Leitung des Arbeitspakets | 23.12.2026 | offen |
 | 4 | Kommentierung | Die Rückfrage zu „engmaschigere Kontrollen“ aus der Kommentierung ist formal offen. Der betroffene Einstieg ist entfernt | Stand in der Kommentierungstabelle des Projekts nachtragen | Leitung des Arbeitspakets | mit der Abnahme | offen |
