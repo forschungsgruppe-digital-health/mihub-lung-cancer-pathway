@@ -56,7 +56,7 @@ Clinical meaning is added to the BPMN with three small, independent [bpmn.io / b
 
 Each extension is a **moddle descriptor** (defines the typed data + namespace it stores in the BPMN XML) plus a **properties panel** (so a modeller edits it visually in the bpmn-js editor), all built from the shared [`bpmn-extension-template`](https://github.com/forschungsgruppe-digital-health/bpmn-extension-template). Together they turn a plain BPMN diagram into a machine-readable one: the terminology + FHIR-mapping layers supply the **codes and resource types**, the Synthea layer supplies the **probabilities and timing** — exactly the inputs a GMF module needs (§4).
 
-> **Status (July 2026):** these three repos **replace** the earlier single repo `bpmn-js-clinical-semantics`; the split is **in progress** (repos scaffolded from the template, the real `term:`/`fhirmap:` code being ported over), and the old monorepo will be **removed once porting completes**. The three repos are **private during porting** (so their links resolve only for org members for now).
+> **Status (December 2026):** [`bpmn-extension-medical-terminology`](https://github.com/forschungsgruppe-digital-health/bpmn-extension-medical-terminology) is the repo for terminology annotations. It is public and has releases, and it replaces the earlier single repo, which is archived. [`bpmn-extension-synthea-module`](https://github.com/forschungsgruppe-digital-health/bpmn-extension-synthea-module) is public too. `bpmn-extension-fhir-mapping` is still private and only contains the template. The terminology extension now uses the prefix `mt:`. This document still writes `term:`, the prefix of the earlier repo.
 
 ---
 
