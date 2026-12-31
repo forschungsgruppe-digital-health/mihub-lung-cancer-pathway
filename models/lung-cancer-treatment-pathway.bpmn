@@ -311,10 +311,11 @@
         <bpmn:targetRef>Property_Activity_1tnk1np</bpmn:targetRef>
       </bpmn:dataInputAssociation>
     </bpmn:task>
-    <bpmn:task id="Activity_0vb4x4m" name="Radio(chemo)-therapie durchführen">
+    <bpmn:task id="Activity_0vb4x4m" name="Radio(chemo-)&#10;therapie durchführen">
       <bpmn:extensionElements>
         <i18n:translation lang="en">perform radiotherapy [LC SoS 6.1]</i18n:translation>
-        <i18n:translation lang="de">Radiotherapie durchführen [LC SoS 6.1]</i18n:translation>
+        <i18n:translation lang="de">Radio(chemo-)
+therapie durchführen</i18n:translation>
       </bpmn:extensionElements>
       <bpmn:incoming>Flow_RT_Ja</bpmn:incoming>
       <bpmn:outgoing>Flow_RT_M</bpmn:outgoing>
